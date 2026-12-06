@@ -13,6 +13,7 @@ import { site } from "@/lib/site";
 import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
 import { RelatedPosts } from "@/components/RelatedPosts";
+import { WhereWeWork } from "@/components/WhereWeWork";
 
 export const metadata: Metadata = {
   title: "Window Replacement in Lancaster County, PA",
@@ -451,6 +452,8 @@ export default function WindowReplacementPage() {
           "replacing-windows-in-winter",
           "do-new-windows-increase-home-value",
         ]} />
+
+      <WhereWeWork service="Window replacement" />
     </>
   );
 }

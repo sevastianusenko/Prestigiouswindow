@@ -6,6 +6,7 @@ import { Eyebrow, SectionHeading, Divider } from "@/components/ui/Type";
 import { ButtonLink } from "@/components/ui/Button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { TrustBar } from "@/components/TrustBar";
+import { ServiceMenu } from "@/components/ServiceMenu";
 import { counties, getCounty } from "@/lib/counties";
 import { getTownsByCounty } from "@/lib/towns";
 import { site } from "@/lib/site";
@@ -109,6 +110,14 @@ export default async function CountyPage(
             </Link>
           ))}
         </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-5 sm:px-8 pb-16 sm:pb-20">
+        <Eyebrow>What we do in {county.name}</Eyebrow>
+        <SectionHeading as="h2" className="text-xl sm:text-2xl mb-8">
+          Pick the job you have
+        </SectionHeading>
+        <ServiceMenu />
       </section>
 
       {Content && (

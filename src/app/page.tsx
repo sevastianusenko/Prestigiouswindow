@@ -7,7 +7,7 @@ import { QuoteForm } from "@/components/QuoteForm";
 import { BrandMark } from "@/components/BrandMark";
 import { site } from "@/lib/site";
 import { counties } from "@/lib/counties";
-import { getTownsByCounty } from "@/lib/towns";
+import { getTownsByCounty, coreTowns } from "@/lib/towns";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -449,6 +449,16 @@ export default function Home() {
           county line. Berks, Chester, Lebanon, Dauphin, and York Counties all
           meet nearby, and we work into each of them, close enough for the
           same crew that measures the job to be the one that installs it.
+          Closest to the shop:{" "}
+          {coreTowns.map((t, i) => (
+            <span key={t.slug}>
+              {i > 0 && ", "}
+              <Link href={`/service-area/${t.slug}`} className="text-gold underline underline-offset-4">
+                {t.name}
+              </Link>
+            </span>
+          ))}
+          .
         </p>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">

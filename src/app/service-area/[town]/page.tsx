@@ -12,6 +12,7 @@ import { townContentMap } from "@/content/service-area/towns";
 import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
 import { RelatedPosts } from "@/components/RelatedPosts";
+import { ServiceMenu } from "@/components/ServiceMenu";
 
 const photoByFocus = {
   windows: "/photos/window-double-hung.jpg",
@@ -119,21 +120,12 @@ export default async function TownPage(props: PageProps<"/service-area/[town]">)
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-5 sm:px-8 py-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        {[
-          { label: "Window Replacement", href: "/windows/replacement" },
-          { label: "Window Repair", href: "/windows/repair" },
-          { label: "Door Replacement", href: "/doors/replacement" },
-          { label: "Door Repair", href: "/doors/repair" },
-        ].map((s) => (
-          <Link
-            key={s.href}
-            href={s.href}
-            className="rounded-lg border border-line bg-paper p-6 hover:bg-fog transition-colors font-display text-lg font-semibold"
-          >
-            {s.label} →
-          </Link>
-        ))}
+      <section className="mx-auto max-w-7xl px-5 sm:px-8 py-16">
+        <Eyebrow>What we do in {town.name}</Eyebrow>
+        <SectionHeading as="h2" className="text-xl sm:text-2xl mb-8">
+          Pick the job you have
+        </SectionHeading>
+        <ServiceMenu focus={town.focus} />
       </section>
 
       {Content && (

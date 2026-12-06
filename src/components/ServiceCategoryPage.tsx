@@ -13,6 +13,9 @@ import {
 import { site } from "@/lib/site";
 import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
+import { RelatedPosts } from "@/components/RelatedPosts";
+import { WhereWeWork } from "@/components/WhereWeWork";
+import { getPostsForService } from "@/lib/blog";
 
 export function ServiceCategoryPage({
   category,
@@ -136,6 +139,15 @@ export function ServiceCategoryPage({
           </ButtonLink>
         </div>
       </section>
+
+      <RelatedPosts
+        slugs={getPostsForService(category.parent, category.slug).map((p) => p.slug)}
+        heading="Guides on this job"
+      />
+
+      <Divider className="max-w-7xl mx-auto" />
+
+      <WhereWeWork service={category.h1} />
     </>
   );
 }

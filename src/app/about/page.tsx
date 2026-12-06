@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Eyebrow, SectionHeading, Divider } from "@/components/ui/Type";
@@ -79,7 +80,13 @@ export default function AboutPage() {
             </h3>
             <p className="mt-2 text-ink/70 text-sm max-w-xl">
               We do both, so there&apos;s no reason to push the more expensive job
-              when the cheaper one solves it.
+              when the cheaper one solves it. That covers{" "}
+              <Link href="/windows/repair" className="text-gold underline underline-offset-4">window repair</Link>,{" "}
+              <Link href="/windows/replacement" className="text-gold underline underline-offset-4">window replacement</Link>,{" "}
+              <Link href="/doors/repair" className="text-gold underline underline-offset-4">door repair</Link> and{" "}
+              <Link href="/doors/replacement" className="text-gold underline underline-offset-4">door replacement</Link>.
+              Not sure which one you have? Start with{" "}
+              <Link href="/repair-or-replace" className="text-gold underline underline-offset-4">how to tell repair from replacement</Link>.
             </p>
           </div>
           <div className="border-t border-line pt-6">
@@ -88,7 +95,8 @@ export default function AboutPage() {
             </h3>
             <p className="mt-2 text-ink/70 text-sm max-w-xl">
               A number without a measurement is a guess. We&apos;d rather give you a
-              real one.
+              real one, anywhere in{" "}
+              <Link href="/service-area" className="text-gold underline underline-offset-4">the towns we cover</Link>.
             </p>
           </div>
           <div className="border-t border-line pt-6 border-b pb-6">

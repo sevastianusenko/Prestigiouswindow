@@ -13,6 +13,7 @@ import { site } from "@/lib/site";
 import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
 import { RelatedPosts } from "@/components/RelatedPosts";
+import { WhereWeWork } from "@/components/WhereWeWork";
 
 export const metadata: Metadata = {
   title: "Door Replacement in Lancaster County, PA",
@@ -387,6 +388,8 @@ export default function DoorReplacementPage() {
           "choosing-a-window-door-contractor",
           "do-new-windows-increase-home-value",
         ]} />
+
+      <WhereWeWork service="Door replacement" />
     </>
   );
 }

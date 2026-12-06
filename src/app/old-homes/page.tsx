@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Eyebrow, SectionHeading, Divider } from "@/components/ui/Type";
@@ -81,10 +82,29 @@ export default function OldHomesPage() {
           </SectionHeading>
           <p className="mt-5 text-ink/70 max-w-md">
             That&apos;s a common outcome on a pre-1950s Lancaster County home: the
-            original window gets re-glazed and weatherstripped, a proper storm window
+            original window gets re-glazed and{" "}
+            <Link href="/windows/repair/weatherstripping" className="text-gold underline underline-offset-4">
+              weatherstripped
+            </Link>
+            , a proper{" "}
+            <Link href="/windows/repair/storm-windows" className="text-gold underline underline-offset-4">
+              storm window
+            </Link>{" "}
             goes in front of it for the energy performance, and the exterior
             proportions never change. It&apos;s not the only outcome, but it&apos;s
-            the one we check for first.
+            the one we check for first. A sash that drops gets a{" "}
+            <Link href="/windows/repair/sash-balance" className="text-gold underline underline-offset-4">
+              balance or cord repair
+            </Link>
+            , and where a unit is past saving we fit{" "}
+            <Link href="/windows/replacement/wood-clad" className="text-gold underline underline-offset-4">
+              wood-clad replacement windows
+            </Link>{" "}
+            that keep the look. The longer version is in our guide to{" "}
+            <Link href="/blog/replacing-windows-in-an-old-house" className="text-gold underline underline-offset-4">
+              replacing or restoring windows in an older home
+            </Link>
+            .
           </p>
         </div>
         <QuoteForm />

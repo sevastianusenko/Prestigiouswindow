@@ -10,11 +10,15 @@ export type BlogPost = {
   heroImage: string;
   heroAlt: string;
   keywords: string[];
+  /** Narrow service pages this post supports, as `parent/slug`. Drives the
+   *  links from the post to those pages and from those pages back to it. */
+  services: string[];
 };
 
 export const posts: BlogPost[] = [
   {
     slug: "house-window-repair-guide",
+    services: ["windows/repair/fogged-glass", "windows/repair/cracked-glass", "windows/repair/sash-balance", "windows/repair/weatherstripping"],
     title: "House Window Repair: How to Diagnose the Problem Before You Call Anyone",
     seoTitle: "House Window Repair: Diagnose the Problem Before You Call",
     dek: "Five ways a window actually fails, and how to tell which one you've got before you pick up the phone.",
@@ -28,6 +32,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "foggy-window-seal-repair",
+    services: ["windows/repair/fogged-glass", "windows/repair/gas-fill"],
     title: "Foggy or Cloudy Windows: What a Failed Seal Actually Means",
     dek: "The haze between the panes isn't dirt, and it won't wipe off. Here's what's actually happening, and what it costs to fix.",
     description:
@@ -45,6 +50,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "window-wont-stay-up-balance-repair",
+    services: ["windows/repair/sash-balance"],
     title: "Why Your Double-Hung Window Won't Stay Up",
     dek: "It isn't broken. It's unbalanced, and the fix is smaller than you'd think.",
     description:
@@ -61,6 +67,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "cracked-window-glass-repair-cost",
+    services: ["windows/repair/cracked-glass", "doors/repair/door-glass"],
     title: "Cracked Window Glass: What It Actually Costs to Fix, and How Fast",
     seoTitle: "Cracked Window Glass: What It Costs to Fix, and How Fast",
     dek: "A straight answer on price and timeline, plus how to tell a pane swap from a full replacement.",
@@ -79,6 +86,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "window-cost-guide",
+    services: ["windows/replacement/vinyl", "windows/replacement/fiberglass", "windows/replacement/wood-clad", "windows/replacement/double-hung"],
     title: "What Windows Actually Cost: A Straight Answer for Budget-Conscious Homeowners",
     seoTitle: "What Windows Actually Cost: A Straight Answer",
     dek: "Real ranges, the variables that move them, and why nobody serious quotes a number over the phone.",
@@ -93,6 +101,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "single-pane-windows-repair-or-replace",
+    services: ["windows/repair/storm-windows", "windows/repair/weatherstripping"],
     title: "Single-Pane Windows: Repair, Replace, or Add a Storm Window?",
     dek: "Three real options for an original sash, laid out without a sales pitch attached.",
     description:
@@ -106,6 +115,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "replacing-windows-in-an-old-house",
+    services: ["windows/replacement/wood-clad", "windows/repair/storm-windows", "windows/replacement/double-hung"],
     title: "Replacing (or Restoring) Windows in an Older Home",
     dek: "Before you assume the originals have to go, here's how to actually think about it.",
     description:
@@ -123,6 +133,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "basement-window-installation-repair",
+    services: ["windows/replacement/egress"],
     title: "Basement Windows: Installation, Repair, and Window Well Replacement",
     seoTitle: "Basement Windows: Installation, Repair, and Window Wells",
     dek: "Egress code, window wells, and the difference a bedroom makes.",
@@ -141,6 +152,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "window-screens-casings-small-jobs",
+    services: ["windows/repair/screens", "windows/repair/rollers-and-tracks"],
     title: "Window Screens, Casings, and the Small Jobs Bigger Companies Skip",
     seoTitle: "Window Screens, Casings, and Other Small Window Jobs",
     dek: "Not every window problem needs a whole new window. Some of them just need someone willing to show up.",
@@ -159,6 +171,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "patio-sliding-door-repair",
+    services: ["doors/repair/sliding-door-rollers", "doors/replacement/patio-doors", "doors/replacement/vinyl-sliding-doors"],
     title: "Sliding Patio Door Won't Slide? Common Fixes Before You Replace It",
     seoTitle: "Sliding Patio Door Won't Slide? Fixes Before You Replace",
     dek: "Rollers, tracks, and alignment: the usual suspects before you assume the whole door is done.",
@@ -172,6 +185,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "gas-filled-window-panes-explained",
+    services: ["windows/repair/gas-fill", "windows/repair/fogged-glass"],
     title: "Gas-Filled Window Panes: What \"Gas Window Repair\" Actually Means",
     seoTitle: "Gas-Filled Window Panes: What Gas Window Repair Means",
     dek: "Argon, krypton, and the quiet reason a modern window outperforms an old one.",
@@ -186,6 +200,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "attic-window-replacement",
+    services: ["windows/replacement/casement", "windows/replacement/double-hung"],
     title: "Attic Windows: When Replacement Actually Makes Sense",
     dek: "Ventilation, heat, and the header question that doesn't come up in any other room.",
     description:
@@ -199,6 +214,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "choosing-a-window-door-contractor",
+    services: [],
     title: "How to Choose a Window and Door Contractor in Lancaster County",
     seoTitle: "How to Choose a Window Contractor in Lancaster County",
     dek: "Registration, reviews, who actually does the install, and the pressure tactics worth walking away from.",
@@ -216,6 +232,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "window-condensation-ice-inside-winter",
+    services: ["windows/repair/fogged-glass", "windows/repair/weatherstripping", "windows/repair/storm-windows"],
     title: "Condensation and Ice on the Inside of Windows: What It Means",
     dek: "Where the water sits tells you whether it's the house, the window, or both.",
     description:
@@ -232,6 +249,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "replacing-windows-in-winter",
+    services: ["doors/replacement/entry-doors", "doors/replacement/patio-doors", "windows/replacement/vinyl"],
     title: "Can You Replace Windows in Winter? Yes, and Here's How It Works",
     seoTitle: "Can You Replace Windows in Winter? Yes. Here's How",
     dek: "One opening at a time, cold-rated sealants, and why the off-season can be the easier time to do it.",
@@ -249,6 +267,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "entry-door-materials-steel-fiberglass-wood",
+    services: ["doors/replacement/fiberglass-doors", "doors/replacement/steel-doors", "doors/replacement/wood-doors", "doors/replacement/entry-doors", "doors/repair/jamb-rot"],
     title: "Steel vs. Fiberglass vs. Wood Entry Doors: Which Holds Up Best?",
     seoTitle: "Steel vs. Fiberglass vs. Wood Entry Doors: Which Lasts?",
     dek: "How the three compare after a few Pennsylvania winters, and why the frame matters as much as the slab.",
@@ -266,6 +285,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "storm-doors-worth-it",
+    services: ["doors/replacement/storm-doors", "doors/repair/storm-door-hardware"],
     title: "Are Storm Doors Worth It? When They Help and When They Hurt",
     dek: "Great on an exposed wood door, risky on a full-sun entry. Here's how to tell which one you have.",
     description:
@@ -278,6 +298,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "insert-vs-full-frame-window-replacement",
+    services: ["windows/replacement/double-hung", "windows/replacement/casement", "windows/replacement/bay-and-bow"],
     title: "Insert vs. Full-Frame Window Replacement: Which Does Your House Need?",
     seoTitle: "Insert vs. Full-Frame Window Replacement: Which One?",
     dek: "Why two quotes for the same windows can be so far apart, and how to tell which method fits each opening.",
@@ -295,6 +316,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "do-new-windows-increase-home-value",
+    services: ["windows/replacement/vinyl", "windows/replacement/fiberglass", "doors/replacement/entry-doors"],
     title: "Do New Windows Increase Home Value? A Straight Answer",
     dek: "What comes back at resale, what doesn't, and what to fix if you're listing soon.",
     description:
@@ -333,4 +355,37 @@ export function formatPostDate(date: string): string {
     day: "numeric",
     year: "numeric",
   });
+}
+
+/** Posts that support a narrow service page. Topped up with posts about the
+ *  same service group so every page gets at least a couple of guides. */
+export function getPostsForService(parent: string, slug: string, limit = 4): BlogPost[] {
+  const path = `${parent}/${slug}`;
+  const direct = posts.filter((p) => p.services.includes(path));
+  const sameGroup = posts.filter(
+    (p) => !direct.includes(p) && p.services.some((s) => s.startsWith(`${parent}/`)),
+  );
+  const sameTrade = posts.filter(
+    (p) =>
+      !direct.includes(p) &&
+      !sameGroup.includes(p) &&
+      p.services.some((s) => s.startsWith(parent.split("/")[0])),
+  );
+  return [...direct, ...sameGroup, ...sameTrade].slice(0, limit);
+}
+
+/** Posts to show under a post: ones that share a service first, then the
+ *  next posts in order, so links spread across the whole blog instead of
+ *  piling onto the first three. */
+export function getRelatedPosts(slug: string, limit = 3): BlogPost[] {
+  const index = posts.findIndex((p) => p.slug === slug);
+  if (index === -1) return posts.slice(0, limit);
+  const current = posts[index];
+  const shared = posts.filter(
+    (p) => p.slug !== slug && p.services.some((s) => current.services.includes(s)),
+  );
+  const following = posts
+    .map((_, i) => posts[(index + 1 + i) % posts.length])
+    .filter((p) => p.slug !== slug && !shared.includes(p));
+  return [...shared, ...following].slice(0, limit);
 }

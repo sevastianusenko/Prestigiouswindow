@@ -10,6 +10,7 @@ import { site } from "@/lib/site";
 import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
 import { RelatedPosts } from "@/components/RelatedPosts";
+import { WhereWeWork } from "@/components/WhereWeWork";
 
 export const metadata: Metadata = {
   title: "Door Repair in Lancaster County, PA",
@@ -359,6 +360,8 @@ export default function DoorRepairPage() {
           "window-screens-casings-small-jobs",
           "choosing-a-window-door-contractor",
         ]} />
+
+      <WhereWeWork service="Door repair" />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8 pb-20">
         <p className="text-xs text-ink/50">{site.license} · {site.serviceCounty}</p>

@@ -2,7 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Divider, Eyebrow, SectionHeading } from "@/components/ui/Type";
 import { ButtonLink } from "@/components/ui/Button";
-import { formatPostDate, posts, type BlogPost } from "@/lib/blog";
+import { formatPostDate, getPost, getRelatedPosts, type BlogPost } from "@/lib/blog";
+import { serviceCategories } from "@/lib/services";
 
 function PostCard({ post }: { post: BlogPost }) {
   return (
@@ -30,10 +31,39 @@ function PostCard({ post }: { post: BlogPost }) {
 }
 
 export function PostFooterNav({ currentSlug }: { currentSlug: string }) {
-  const others = posts.filter((p) => p.slug !== currentSlug).slice(0, 3);
+  const others = getRelatedPosts(currentSlug);
+  const covered = (getPost(currentSlug)?.services ?? [])
+    .map((path) => serviceCategories.find((c) => `${c.parent}/${c.slug}` === path))
+    .filter((c) => c !== undefined);
 
   return (
     <>
+      {covered.length > 0 && (
+        <>
+          <Divider className="max-w-7xl mx-auto" />
+          <section className="mx-auto max-w-7xl px-5 sm:px-8 py-16 sm:py-20">
+            <Eyebrow>The work behind this guide</Eyebrow>
+            <SectionHeading as="h2" className="text-xl sm:text-2xl max-w-2xl">
+              If this is what your house needs, here is how we handle it
+            </SectionHeading>
+            <ul className="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              {covered.map((c) => (
+                <li key={`${c.parent}/${c.slug}`}>
+                  <Link
+                    href={`/${c.parent}/${c.slug}`}
+                    className="group block h-full rounded-lg border border-line bg-paper p-6 hover:border-gold transition-colors"
+                  >
+                    <span className="font-display text-lg font-semibold leading-snug group-hover:text-gold transition-colors">
+                      {c.h1}
+                    </span>
+                    <p className="mt-2 text-sm text-ink/65">{c.cardDetail}</p>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </>
+      )}
       <Divider className="max-w-7xl mx-auto" />
       <section className="mx-auto max-w-7xl px-5 sm:px-8 py-16 sm:py-20">
         <Eyebrow>Keep reading</Eyebrow>
