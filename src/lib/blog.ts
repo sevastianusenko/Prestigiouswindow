@@ -173,6 +173,7 @@ export const posts: BlogPost[] = [
   {
     slug: "gas-filled-window-panes-explained",
     title: "Gas-Filled Window Panes: What \"Gas Window Repair\" Actually Means",
+    seoTitle: "Gas-Filled Window Panes: What Gas Window Repair Means",
     dek: "Argon, krypton, and the quiet reason a modern window outperforms an old one.",
     description:
       "What the gas fill between window panes actually does, what happens when it leaks, and whether \"gas window repair\" is even a real repair.",
