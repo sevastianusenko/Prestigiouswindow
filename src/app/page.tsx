@@ -17,14 +17,14 @@ const stages = [
   {
     icon: "/icons/gold-window.png",
     title: "Find your window or door",
-    body: "Just getting started — help me see what fits my house.",
+    body: "Just getting started. Help me see what fits my house.",
     href: "/windows/replacement",
     cta: "See options",
   },
   {
     icon: "/icons/gold-door.png",
     title: "Repair or replace?",
-    body: "Something's wrong with one — not sure which one I need.",
+    body: "Something's wrong with one. Not sure which one I need.",
     href: "/repair-or-replace",
     cta: "Find out",
   },
@@ -33,7 +33,7 @@ const stages = [
     title: "Looking for a quote",
     body: "Ready to connect and get a real, measured number.",
     href: "/contact",
-    cta: "Request a quote",
+    cta: "Request a free estimate",
   },
 ];
 
@@ -125,9 +125,9 @@ const reviews = [
 
 const products = [
   {
-    label: "Doors first — shorter cycle, less contested market",
+    label: "Doors first: shorter cycle, less contested market",
     title: "Doors",
-    body: "A door gets used more than almost anything else in a house — opened, slammed, leaned on, left in the sun. Entry, patio, sliding, and storm doors, fitted so they still close right in five years.",
+    body: "A door gets used more than almost anything else in a house: opened, slammed, leaned on, left in the sun. Entry, patio, sliding, and storm doors, fitted so they still close right in five years.",
     image: "/photos/door-glass-decorative.jpg",
     alt: "A white entry door with a decorative glass panel, installed and trimmed",
     links: [
@@ -138,7 +138,7 @@ const products = [
   {
     label: "Full replacement, or a targeted fix",
     title: "Windows",
-    body: "Full replacement when the frame has failed, targeted repair when it hasn't — fogged glass, broken seals, sashes that won't balance. On older homes, we work with the original opening.",
+    body: "Full replacement when the frame has failed, targeted repair when it hasn't: fogged glass, broken seals, sashes that won't balance. On older homes, we work with the original opening.",
     image: "/photos/window-porch-rockers.webp",
     alt: "Double-hung windows along a covered porch with rocking chairs",
     links: [
@@ -151,7 +151,7 @@ const products = [
 export default function Home() {
   return (
     <>
-      {/* HERO — full-bleed photo, bold caps headline, two pill CTAs */}
+      {/* HERO: full-bleed photo, bold caps headline, two pill CTAs */}
       <section className="relative isolate">
         <div className="relative h-[520px] sm:h-[600px] overflow-hidden">
           <Image
@@ -190,7 +190,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* NEUTRAL INTRO — plain text, no image, no hard CTA */}
+      {/* NEUTRAL INTRO: plain text, no image, no hard CTA */}
       <section className="mx-auto max-w-4xl px-5 sm:px-8 py-16 sm:py-20 text-center">
         <p className="reveal-item text-lg sm:text-xl text-ink/80 leading-relaxed">
           {site.name} installs and repairs windows and
@@ -198,11 +198,15 @@ export default function Home() {
           job starts with an in-person measurement, not a guess over the
           phone. Whether it&apos;s one window, a full house, or a single
           entry door, the crew that measures the job is the crew that
-          installs it.
+          installs it.{" "}
+          <Link href="/about" className="text-gold underline underline-offset-4">
+            More about the company
+          </Link>
+          .
         </p>
       </section>
 
-      {/* STAGE PICKER — icon + heading + body + pill link, 3 columns */}
+      {/* STAGE PICKER: icon + heading + body + pill link, 3 columns */}
       <section className="bg-fog py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <BrandMark className="h-6 w-auto mx-auto mb-6" />
@@ -234,7 +238,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* PRODUCT CARDS — photo top, label, title, body, pill links */}
+      {/* PRODUCT CARDS: photo top, label, title, body, pill links */}
       <section className="mx-auto max-w-7xl px-5 sm:px-8 py-20 sm:py-28">
         <h2 className="font-display font-bold text-2xl sm:text-3xl text-ink text-center mb-14">
           The right fit for your project
@@ -346,9 +350,9 @@ export default function Home() {
             </p>
             <dl className="mt-8 space-y-4 text-sm">
               {[
-                { n: "01", text: "Call or request a quote online" },
+                { n: "01", text: "Call or send photos online" },
                 { n: "02", text: "On-site measurement, no obligation" },
-                { n: "03", text: "Written quote — materials, timeline, price" },
+                { n: "03", text: "Written quote: materials, timeline, price" },
                 { n: "04", text: "Install, cleanup, and a final walkthrough" },
               ].map((step, i, arr) => (
                 <div
@@ -498,7 +502,7 @@ export default function Home() {
                 Old house? The opening usually doesn&apos;t need to change.
               </h2>
               <p className="mt-4 text-white/85 max-w-md">
-                A lot of companies quote older homes like new construction —
+                A lot of companies quote older homes like new construction:
                 resize everything, lose the original proportions. We measure
                 the existing opening first and work with it whenever the
                 structure allows.
@@ -519,7 +523,7 @@ export default function Home() {
             Tell us what&apos;s going on. We&apos;ll tell you what it needs.
           </SectionHeading>
           <p className="mt-5 text-ink/70 max-w-md">
-            No pressure quote, no call-center hand-off — you&apos;ll hear back from
+            No pressure quote, no call-center hand-off. You&apos;ll hear back from
             someone who actually does the work.
           </p>
         </div>

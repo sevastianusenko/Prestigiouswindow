@@ -308,7 +308,7 @@ export default function Content() {
         heading="Have a screen, casing, or aluminum window job that keeps getting brushed off?"
         body="We take on small repair jobs, not just full replacements. Send us a couple of photos or have someone come take a look, and we'll tell you honestly what it actually needs."
         href="/windows/repair"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

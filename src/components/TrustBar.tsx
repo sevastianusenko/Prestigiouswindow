@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 const items = [
   { k: "Licensed", v: site.license },
   { k: "Insured", v: "General liability & workers' comp on file" },
-  { k: "Based", v: `${site.baseTown} — ${site.serviceCounty}` },
+  { k: "Based", v: `${site.baseTown}, ${site.serviceCounty}` },
   { k: "Estimates", v: "In-person, measured on site, no upsell script" },
 ];
 

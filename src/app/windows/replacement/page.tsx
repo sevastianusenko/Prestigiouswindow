@@ -33,7 +33,7 @@ const materials = getCategoriesFor("windows/replacement", "material");
 
 const signs = [
   "Windows feel cold to stand near, even with the heat on",
-  "Condensation or fog between the panes — the seal has failed",
+  "Condensation or fog between the panes: the seal has failed",
   "Sashes are painted shut, won't stay up, or are hard to operate",
   "Visible rot or soft spots in the frame or sill",
   "Your energy bill jumped and nothing else in the house changed",
@@ -147,7 +147,7 @@ const glassOptions = [
 const faqs = [
   {
     q: "How much does window replacement cost?",
-    a: "It depends on the material, the size and number of openings, insert versus full-frame work, and whether the crew finds rot once the old unit is out. We break down what actually moves the price in our window cost guide on the blog — the honest answer is we measure first and give you a real written number, not a phone estimate.",
+    a: "It depends on the material, the size and number of openings, insert versus full-frame work, and whether the crew finds rot once the old unit is out. We break down what actually moves the price in our window cost guide on the blog, the honest answer is we measure first and give you a real written number, not a phone estimate.",
   },
   {
     q: "How long does a typical window replacement take?",
@@ -159,11 +159,11 @@ const faqs = [
   },
   {
     q: "What's the difference between insert and full-frame replacement?",
-    a: "Insert replacement fits a new window inside your existing frame, which stays in place — faster and less invasive. Full-frame replacement removes everything down to the rough opening, which is what rot, a size change, or older construction usually requires. We decide which one applies during the on-site measurement.",
+    a: "Insert replacement fits a new window inside your existing frame, which stays in place. It is faster and less invasive. Full-frame replacement removes everything down to the rough opening, which is what rot, a size change, or older construction usually requires. We decide which one applies during the on-site measurement.",
   },
   {
     q: "Can you match the style of my existing windows?",
-    a: "In most cases, yes — grille pattern, frame color, and glass tint can all be matched or coordinated, especially useful when you're replacing a few windows now and the rest later.",
+    a: "In most cases, yes. Grille pattern, frame color, and glass tint can all be matched or coordinated, which helps when you're replacing a few windows now and the rest later.",
   },
   {
     q: "Do you install energy-efficient, Low-E windows?",
@@ -187,13 +187,13 @@ export default function WindowReplacementPage() {
             Window replacement, measured for the house you actually have.
           </SectionHeading>
           <p className="mt-6 text-lg text-ink/75 max-w-lg">
-            When a window&apos;s problem is the frame itself — failed seals, rot, a
-            unit that was never installed square — repair isn&apos;t the honest
+            When a window&apos;s problem is the frame itself (failed seals, rot, a
+            unit that was never installed square), repair isn&apos;t the honest
             answer. We replace one window or a whole house, vinyl or wood-clad,
             measured on site before anything is ordered.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <ButtonLink href="/contact">Get a Quote</ButtonLink>
+            <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
             <ButtonLink href="/windows/repair" variant="ghost-dark">
               Might just need repair? →
             </ButtonLink>
@@ -222,13 +222,13 @@ export default function WindowReplacementPage() {
         <ul className="mt-10 grid sm:grid-cols-2 gap-x-10 gap-y-4">
           {signs.map((s) => (
             <li key={s} className="flex gap-3 text-ink/75 border-t border-line pt-4">
-              <span className="text-gold font-sans">—</span>
+              <span className="text-gold font-sans" aria-hidden="true">&bull;</span>
               {s}
             </li>
           ))}
         </ul>
         <p className="mt-8 text-sm text-ink/60 max-w-2xl">
-          Only one or two? It might be a seal or balance issue —{" "}
+          Only one or two? It might be a seal or balance issue,{" "}
           <Link href="/windows/repair" className="text-gold underline underline-offset-4">
             worth checking repair first
           </Link>
@@ -421,16 +421,16 @@ export default function WindowReplacementPage() {
           <div>
             <Eyebrow>What it costs</Eyebrow>
             <SectionHeading as="h2" className="text-2xl sm:text-3xl text-white">
-              We don&apos;t post prices — here&apos;s why
+              We don&apos;t post prices. Here&apos;s why
             </SectionHeading>
             <p className="mt-4 text-white/70 max-w-md">
               Two houses with &quot;the same&quot; window can price differently
               depending on the opening, the trim work, and whether the old unit
               comes out clean. A number without a measurement isn&apos;t a real
-              quote — it&apos;s a guess with a phone number attached.
+              quote. It&apos;s a guess with a phone number attached.
             </p>
             <p className="mt-4 text-white/70 max-w-md">
-              We measure on site, first — that quote is free, in {site.serviceCounty},
+              We measure on site, first. That quote is free, in {site.serviceCounty},
               no obligation attached. A written quote is good for 30 days.
             </p>
           </div>

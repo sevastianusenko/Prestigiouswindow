@@ -287,7 +287,7 @@ export default function Content() {
         heading="Get an honest look at your cracked window"
         body="Send us a couple of photos or have us come measure it. We'll tell you straight whether it's a glass swap or something bigger."
         href="/windows/repair"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

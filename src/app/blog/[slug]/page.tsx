@@ -20,9 +20,9 @@ export async function generateMetadata(
   const post = getPost(slug);
   if (!post) return {};
   return {
-    // Post titles already run 60–75 characters; the brand suffix would only
-    // get truncated, so blog pages drop it.
-    title: { absolute: post.title },
+    // The brand suffix would only get truncated, so blog pages drop it.
+    // Long headlines carry a shorter seoTitle that fits in a search result.
+    title: { absolute: post.seoTitle ?? post.title },
     description: post.description,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: { type: "article", images: [{ url: post.heroImage }] },

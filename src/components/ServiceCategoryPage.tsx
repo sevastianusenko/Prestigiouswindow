@@ -65,7 +65,7 @@ export function ServiceCategoryPage({
             </SectionHeading>
             <p className="mt-6 text-lg text-ink/75 max-w-lg">{category.dek}</p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <ButtonLink href="/contact">Get a Quote</ButtonLink>
+              <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
               <ButtonLink href={counterpartHref} variant="ghost-dark">
                 {counterpartLabel} →
               </ButtonLink>
@@ -101,7 +101,7 @@ export function ServiceCategoryPage({
             Measured on site, quoted in writing.
           </SectionHeading>
           <p className="mt-5 text-ink/70 max-w-md">
-            {site.license} — licensed and insured across {site.serviceCounty} and
+            {site.license}, licensed and insured across {site.serviceCounty} and
             five neighboring counties. The crew that measures the job is usually
             the crew that does it, and a written quote is good for 30 days.
           </p>

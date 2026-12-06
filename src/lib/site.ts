@@ -15,7 +15,7 @@ export const site = {
     region: "PA",
     zip: "17519",
   },
-  hoursDisplay: "Mon–Sat 7am–6pm",
+  hoursDisplay: "Mon to Sat, 7am to 6pm",
   // Official profiles — all emitted as schema sameAs so Google ties them to the business.
   // `social` ones also get footer icons; `listings` are schema-only.
   social: {
@@ -34,6 +34,8 @@ export const site = {
   // Pin from the Google Business Profile listing.
   geo: { lat: 40.171555, lng: -76.025324 },
   license: "PA HIC #PA227671",
+  // State lookup where anyone can check the registration number.
+  licenseUrl: "https://hicsearch.attorneygeneral.gov/",
   owner: "Timofey Fomin",
   serviceCounty: "Lancaster County, PA",
   baseTown: "East Earl, PA",

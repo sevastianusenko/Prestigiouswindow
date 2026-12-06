@@ -67,7 +67,7 @@ export default async function CountyPage(
           </SectionHeading>
           <p className="mt-6 text-lg text-ink/75 max-w-lg">{county.blurb}</p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <ButtonLink href="/contact">Get a Quote</ButtonLink>
+            <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
             <ButtonLink href="/repair-or-replace" variant="ghost-dark">
               Repair or Replace?
             </ButtonLink>
@@ -129,9 +129,16 @@ export default async function CountyPage(
             {county.distanceNote}
           </SectionHeading>
           <p className="mt-5 text-ink/70 max-w-md">
-            {site.license} — licensed and insured to work throughout {county.name}.
+            <a href={site.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+              {site.license}
+            </a>
+            , licensed and insured to work throughout {county.name}.
             We measure on site before quoting, and the crew that quotes the job is
-            usually the crew that shows up to do it.
+            usually the crew that shows up to do it.{" "}
+            <Link href="/about" className="text-gold underline underline-offset-4">
+              More about who we are
+            </Link>
+            .
           </p>
         </div>
         <QuoteForm compact />

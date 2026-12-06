@@ -189,7 +189,7 @@ export default function Content() {
         heading="Deciding on a new front door?"
         body="We'll look at your entry, how much weather it takes, and the frame it hangs in, then tell you which material we'd actually put there."
         href="/doors/replacement"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

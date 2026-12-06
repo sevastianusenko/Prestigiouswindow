@@ -36,7 +36,7 @@ export async function generateMetadata(
   return {
     title: `Window & Door Replacement in ${town.name}, PA`,
     alternates: { canonical: `/service-area/${slug}` },
-    description: `Window and door replacement and repair in ${town.name}, PA, ${distance}. Measured in person, installed by the same licensed crew. Free estimates.`,
+    description: `Window and door replacement and repair in ${town.name}, PA, ${distance}. Measured in person, one licensed crew. Free estimates.`,
   };
 }
 
@@ -101,7 +101,7 @@ export default async function TownPage(props: PageProps<"/service-area/[town]">)
             {town.name} is {town.character}
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <ButtonLink href="/contact">Get a Quote</ButtonLink>
+            <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
             <ButtonLink href="/repair-or-replace" variant="ghost-dark">
               Repair or Replace?
             </ButtonLink>
@@ -156,9 +156,16 @@ export default async function TownPage(props: PageProps<"/service-area/[town]">)
               : `${town.minutesFromBase} minutes from our shop in ${site.baseTown}.`}
           </SectionHeading>
           <p className="mt-5 text-ink/70 max-w-md">
-            {site.license} — licensed and insured to work in {town.county}. We
+            <a href={site.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+              {site.license}
+            </a>
+            , licensed and insured to work in {town.county}. We
             measure on site before quoting, and the crew that quotes the job is
-            usually the crew that shows up to do it.
+            usually the crew that shows up to do it.{" "}
+            <Link href="/about" className="text-gold underline underline-offset-4">
+              More about who we are
+            </Link>
+            .
           </p>
         </div>
         <QuoteForm compact />

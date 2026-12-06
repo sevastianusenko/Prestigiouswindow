@@ -16,6 +16,25 @@ const limits = {
   page: 200,
 };
 
+const MAX_PHOTOS = 4;
+const MAX_PHOTO_BYTES = 800 * 1024;
+
+// The form shrinks photos to JPEG in the browser. Anything else that arrives
+// here did not come from the form, so it is dropped rather than forwarded.
+async function photoAttachments(formData: FormData) {
+  const files = formData
+    .getAll("photos")
+    .filter((p): p is File => p instanceof File && p.size > 0)
+    .filter((p) => p.type === "image/jpeg" && p.size <= MAX_PHOTO_BYTES)
+    .slice(0, MAX_PHOTOS);
+  return Promise.all(
+    files.map(async (file, i) => ({
+      filename: `photo-${i + 1}.jpg`,
+      content: Buffer.from(await file.arrayBuffer()).toString("base64"),
+    })),
+  );
+}
+
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function field(formData: FormData, key: keyof typeof limits) {
@@ -51,7 +70,7 @@ export async function submitQuote(_prev: QuoteState, formData: FormData): Promis
     return { status: "error", message: "Please enter your name and a phone number we can reach you on." };
   }
   if (email && !emailPattern.test(email)) {
-    return { status: "error", message: "That email address doesn't look right — please check it." };
+    return { status: "error", message: "That email address doesn't look right. Please check it." };
   }
 
   const apiKey = process.env.RESEND_API_KEY;
@@ -61,6 +80,8 @@ export async function submitQuote(_prev: QuoteState, formData: FormData): Promis
     console.error("Quote form: RESEND_API_KEY, QUOTE_FROM_EMAIL or QUOTE_TO_EMAIL is not set");
     return { status: "error", message: `Something went wrong on our end. Please call ${site.phoneDisplay}.` };
   }
+
+  const attachments = await photoAttachments(formData);
 
   const optional: [string, string][] = [
     ["Email", email],
@@ -72,9 +93,10 @@ export async function submitQuote(_prev: QuoteState, formData: FormData): Promis
     ["Name", name],
     ["Phone", phone],
     ...optional.filter(([, v]) => v),
-    ["Town", town || "—"],
-    ["Message", message || "—"],
-    ["Page", page || "—"],
+    ["Town", town || "-"],
+    ["Message", message || "-"],
+    ["Page", page || "-"],
+    ["Photos", attachments.length ? `${attachments.length} attached` : "none"],
   ];
 
   const html = `
@@ -96,11 +118,12 @@ export async function submitQuote(_prev: QuoteState, formData: FormData): Promis
       body: JSON.stringify({
         from: `${site.name} <${from}>`,
         to: to.split(",").map((s) => s.trim()),
-        subject: `Quote request: ${name}${service ? ` — ${service}` : ""}${town ? `, ${town}` : ""}`,
+        subject: `Quote request: ${name}${service ? `, ${service}` : ""}${town ? `, ${town}` : ""}`,
         // Hitting Reply in the inbox answers the homeowner directly.
         ...(email && { reply_to: email }),
         html,
         text,
+        ...(attachments.length && { attachments }),
       }),
     });
     if (!res.ok) {

@@ -23,7 +23,7 @@ const repairs = [
     slug: "fogged-glass",
     name: "Fogged or cloudy glass",
     detail:
-      "The seal between the panes has failed and moisture got in — what's called a window seal repair. The haze sits on the inside faces of the glass, which is why it never wipes off. In most modern windows we replace the insulated glass unit inside the existing sash and frame, so the trim, the operation, and the exterior stay exactly as they are.",
+      "The seal between the panes has failed and moisture got in. This is what's called a window seal repair. The haze sits on the inside faces of the glass, which is why it never wipes off. In most modern windows we replace the insulated glass unit inside the existing sash and frame, so the trim, the operation, and the exterior stay exactly as they are.",
   },
   {
     slug: "cracked-glass",
@@ -47,7 +47,7 @@ const repairs = [
     slug: "rollers-and-tracks",
     name: "Sliding or double-hung roller and track wear",
     detail:
-      "Hardware replacement — a fraction of the cost of a new unit. Rollers flat-spot and tracks pack with grit, and a window that's been forced for a year usually needs the track straightened as well as the roller swapped.",
+      "Hardware replacement at a fraction of the cost of a new unit. Rollers flat-spot and tracks pack with grit, and a window that's been forced for a year usually needs the track straightened as well as the roller swapped.",
   },
   {
     slug: "screens",
@@ -59,13 +59,13 @@ const repairs = [
     slug: "storm-windows",
     name: "Storm windows that won't open, close, or seal",
     detail:
-      "Storm windows get painted shut and lose their seals the same way the primary window does — we service them as their own repair, not an afterthought. On older homes a working storm window plus fresh weatherstripping often does more for comfort than replacing the sash behind it.",
+      "Storm windows get painted shut and lose their seals the same way the primary window does. We service them as their own repair, not an afterthought. On older homes a working storm window plus fresh weatherstripping often does more for comfort than replacing the sash behind it.",
   },
   {
     slug: "gas-fill",
     name: "A window that's lost its gas fill",
     detail:
-      "If an insulated unit has lost its argon or krypton fill, that's the same seal failure as fogged glass — it just hasn't fogged yet. It's a glass job, not something that gets \"recharged.\" Nobody can top the gas back up through a sealed unit, and we'll say so rather than sell a service that doesn't hold.",
+      "If an insulated unit has lost its argon or krypton fill, that's the same seal failure as fogged glass. It just hasn't fogged yet. It's a glass job, not something that gets \"recharged.\" Nobody can top the gas back up through a sealed unit, and we'll say so rather than sell a service that doesn't hold.",
   },
 ];
 
@@ -106,7 +106,7 @@ const materials = [
   {
     name: "Aluminum",
     detail:
-      "Common on mid-century homes and additions. Doesn't rot, but corrodes and pits over time, and conducts cold more than vinyl — repair has to account for that.",
+      "Common on mid-century homes and additions. Doesn't rot, but corrodes and pits over time, and conducts cold more than vinyl, so repair has to account for that.",
   },
   {
     name: "Fiberglass",
@@ -118,22 +118,22 @@ const materials = [
 const process = [
   {
     n: "01",
-    text: "Diagnose on site — most issues are visible or testable in a few minutes: glass, hardware, weatherstripping, or frame.",
+    text: "Diagnose on site. Most issues are visible or testable in a few minutes: glass, hardware, weatherstripping, or frame.",
   },
   {
     n: "02",
-    text: "Parts ordered if needed — glass is custom-cut to your opening, most hardware is in stock.",
+    text: "Parts ordered if needed. Glass is custom-cut to your opening, most hardware is in stock.",
   },
   {
     n: "03",
-    text: "Fixed, usually in one visit — a second trip only if custom glass or a specific part has to come in first.",
+    text: "Fixed, usually in one visit. A second trip only if custom glass or a specific part has to come in first.",
   },
 ];
 
 const faqs = [
   {
     q: "How much does window repair typically cost?",
-    a: "It depends entirely on what's actually wrong. A hardware fix like a balance or roller is a fraction of a glass replacement, and glass is always custom-cut to your exact opening. We give you a real number after looking at it, not a phone estimate — most of the same cost factors from our window replacement pricing guide apply here too, just at a smaller scale.",
+    a: "It depends entirely on what's actually wrong. A hardware fix like a balance or roller is a fraction of a glass replacement, and glass is always custom-cut to your exact opening. We give you a real number after looking at it, not a phone estimate, most of the same cost factors from our window replacement pricing guide apply here too, just at a smaller scale.",
   },
   {
     q: "Do you repair windows you didn't originally install?",
@@ -141,7 +141,7 @@ const faqs = [
   },
   {
     q: "Can a window with a foggy or failed seal actually be fixed?",
-    a: "Usually, yes — by replacing the insulated glass unit inside the existing sash and frame rather than the whole window. It's a more involved job than a hardware fix, but it's still a repair, not a replacement.",
+    a: "Usually, yes, by replacing the insulated glass unit inside the existing sash and frame rather than the whole window. It's a more involved job than a hardware fix, but it's still a repair, not a replacement.",
   },
   {
     q: "What if you get here and the window actually needs replacing?",
@@ -173,12 +173,12 @@ export default function WindowRepairPage() {
             Most window problems aren&apos;t window replacements.
           </SectionHeading>
           <p className="mt-6 text-lg text-ink/75 max-w-lg">
-            Fogged glass, a stuck sash, a draft you can feel with your hand — most of
+            Fogged glass, a stuck sash, a draft you can feel with your hand: most of
             what sends people looking for &quot;replacement windows&quot; is
             actually a repair. We tell you which one it is before we quote either.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <ButtonLink href="/contact">Get a Quote</ButtonLink>
+            <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
             <ButtonLink href="/windows/replacement" variant="ghost-dark">
               Frame&apos;s actually failed? →
             </ButtonLink>
@@ -201,7 +201,7 @@ export default function WindowRepairPage() {
       <section className="mx-auto max-w-7xl px-5 sm:px-8 py-20">
         <Eyebrow>What we actually fix</Eyebrow>
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-2xl">
-          If it&apos;s on this list, it&apos;s a repair — not a full replacement.
+          If it&apos;s on this list, it&apos;s a repair, not a full replacement.
         </SectionHeading>
         <div className="mt-10 divide-y divide-line">
           {repairs.map((r) => (
@@ -350,7 +350,7 @@ export default function WindowRepairPage() {
           </SectionHeading>
           <p className="mt-5 text-ink/70 max-w-md">
             Original wood sashes on an older Lancaster County home are frequently
-            better built than a big-box replacement unit — the wood is usually
+            better built than a big-box replacement unit. The wood is usually
             old-growth and denser than what&apos;s sold today. Where it makes sense,
             we restore rather than replace.
           </p>

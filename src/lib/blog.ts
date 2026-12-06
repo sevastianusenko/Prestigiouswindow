@@ -1,6 +1,8 @@
 export type BlogPost = {
   slug: string;
   title: string;
+  /** Shorter <title> for search results when the headline runs past 60 characters. */
+  seoTitle?: string;
   dek: string;
   description: string;
   date: string; // YYYY-MM-DD
@@ -14,6 +16,7 @@ export const posts: BlogPost[] = [
   {
     slug: "house-window-repair-guide",
     title: "House Window Repair: How to Diagnose the Problem Before You Call Anyone",
+    seoTitle: "House Window Repair: Diagnose the Problem Before You Call",
     dek: "Five ways a window actually fails, and how to tell which one you've got before you pick up the phone.",
     description:
       "A homeowner's guide to diagnosing window problems yourself: failed seals, bad balances, cracked glass, rot, and stuck screens, explained plainly.",
@@ -59,6 +62,7 @@ export const posts: BlogPost[] = [
   {
     slug: "cracked-window-glass-repair-cost",
     title: "Cracked Window Glass: What It Actually Costs to Fix, and How Fast",
+    seoTitle: "Cracked Window Glass: What It Costs to Fix, and How Fast",
     dek: "A straight answer on price and timeline, plus how to tell a pane swap from a full replacement.",
     description:
       "What it actually costs to fix a cracked window, how long it takes, and how to tell whether you need a new pane or a whole new unit.",
@@ -76,6 +80,7 @@ export const posts: BlogPost[] = [
   {
     slug: "window-cost-guide",
     title: "What Windows Actually Cost: A Straight Answer for Budget-Conscious Homeowners",
+    seoTitle: "What Windows Actually Cost: A Straight Answer",
     dek: "Real ranges, the variables that move them, and why nobody serious quotes a number over the phone.",
     description:
       "Real window replacement price ranges and the specific things that move them, from a company that measures before it quotes anything.",
@@ -119,6 +124,7 @@ export const posts: BlogPost[] = [
   {
     slug: "basement-window-installation-repair",
     title: "Basement Windows: Installation, Repair, and Window Well Replacement",
+    seoTitle: "Basement Windows: Installation, Repair, and Window Wells",
     dek: "Egress code, window wells, and the difference a bedroom makes.",
     description:
       "Basement window installation and repair explained, including when egress code applies and what a window well replacement actually involves.",
@@ -136,6 +142,7 @@ export const posts: BlogPost[] = [
   {
     slug: "window-screens-casings-small-jobs",
     title: "Window Screens, Casings, and the Small Jobs Bigger Companies Skip",
+    seoTitle: "Window Screens, Casings, and Other Small Window Jobs",
     dek: "Not every window problem needs a whole new window. Some of them just need someone willing to show up.",
     description:
       "Window screen repair, casing installation, and other small window jobs that many replacement-only companies won't take on.",
@@ -153,6 +160,7 @@ export const posts: BlogPost[] = [
   {
     slug: "patio-sliding-door-repair",
     title: "Sliding Patio Door Won't Slide? Common Fixes Before You Replace It",
+    seoTitle: "Sliding Patio Door Won't Slide? Fixes Before You Replace",
     dek: "Rollers, tracks, and alignment: the usual suspects before you assume the whole door is done.",
     description:
       "The most common reasons a sliding patio door sticks or comes off track, and which ones are a repair instead of a full replacement.",
@@ -191,9 +199,10 @@ export const posts: BlogPost[] = [
   {
     slug: "choosing-a-window-door-contractor",
     title: "How to Choose a Window and Door Contractor in Lancaster County",
+    seoTitle: "How to Choose a Window Contractor in Lancaster County",
     dek: "Registration, reviews, who actually does the install, and the pressure tactics worth walking away from.",
     description:
-      "A practical checklist for choosing a window or door contractor in Lancaster County, PA: HIC registration, reviews, written quotes, deposits and lead-safe work.",
+      "A checklist for choosing a window or door contractor in Lancaster County, PA: HIC registration, reviews, written quotes, deposits, lead-safe work.",
     date: "2026-10-13",
     readMinutes: 8,
     heroImage: "/photos/window-arched-shutters.jpg",
@@ -223,6 +232,7 @@ export const posts: BlogPost[] = [
   {
     slug: "replacing-windows-in-winter",
     title: "Can You Replace Windows in Winter? Yes, and Here's How It Works",
+    seoTitle: "Can You Replace Windows in Winter? Yes. Here's How",
     dek: "One opening at a time, cold-rated sealants, and why the off-season can be the easier time to do it.",
     description:
       "How window and door replacement works in cold weather, what changes in winter, and why it can be a better time to schedule than spring.",
@@ -239,6 +249,7 @@ export const posts: BlogPost[] = [
   {
     slug: "entry-door-materials-steel-fiberglass-wood",
     title: "Steel vs. Fiberglass vs. Wood Entry Doors: Which Holds Up Best?",
+    seoTitle: "Steel vs. Fiberglass vs. Wood Entry Doors: Which Lasts?",
     dek: "How the three compare after a few Pennsylvania winters, and why the frame matters as much as the slab.",
     description:
       "An honest comparison of steel, fiberglass and wood front doors: cost, maintenance, insulation, weather exposure, and which to choose for your entry.",
@@ -257,7 +268,7 @@ export const posts: BlogPost[] = [
     title: "Are Storm Doors Worth It? When They Help and When They Hurt",
     dek: "Great on an exposed wood door, risky on a full-sun entry. Here's how to tell which one you have.",
     description:
-      "What a storm door actually does, the heat-buildup problem on sunny entries, the main styles, and when repairing your existing storm door makes more sense.",
+      "What a storm door actually does, the heat problem on sunny entries, the main styles, and when repairing the one you have makes more sense.",
     date: "2026-10-13",
     readMinutes: 7,
     heroImage: "/photos/door-porch-white.jpg",
@@ -267,6 +278,7 @@ export const posts: BlogPost[] = [
   {
     slug: "insert-vs-full-frame-window-replacement",
     title: "Insert vs. Full-Frame Window Replacement: Which Does Your House Need?",
+    seoTitle: "Insert vs. Full-Frame Window Replacement: Which One?",
     dek: "Why two quotes for the same windows can be so far apart, and how to tell which method fits each opening.",
     description:
       "The difference between insert (pocket) and full-frame window replacement, the pros and cons of each, and when an old frame can't be trusted.",

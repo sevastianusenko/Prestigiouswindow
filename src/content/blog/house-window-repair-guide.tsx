@@ -300,7 +300,7 @@ export default function Content() {
         heading="Not sure what's wrong with your window?"
         body="Send us a couple of photos, or have someone come take a look in person. Most of what's covered here gets sorted out in a single visit, and the estimate is free either way."
         href="/windows/repair"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

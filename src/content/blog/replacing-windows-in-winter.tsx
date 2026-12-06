@@ -163,7 +163,7 @@ export default function Content() {
         heading="Thinking about doing it this winter?"
         body="We can measure now and schedule the install for whatever stretch of weather works for you."
         href="/windows/replacement"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

@@ -208,10 +208,10 @@ export default function Content() {
       />
 
       <ArticleCTA
-        heading="Want a second opinion on a quote you already have?"
+        heading="We give second opinions on quotes you already have"
         body="We're happy to look at your windows or doors in person and tell you what we'd do, even if you already have another quote in hand."
         href="/contact"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

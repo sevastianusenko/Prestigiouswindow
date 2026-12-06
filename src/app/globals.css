@@ -7,6 +7,7 @@
   --color-fog-deep: #e6e5e0;
   --color-gold: #a9813f;
   --color-gold-bright: #c6a05c;
+  --color-gold-deep: #86642a;
   --color-line: #d8d6cf;
 
   --font-display: var(--font-jost);
@@ -42,6 +43,16 @@ body {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Brand gold is too light for text on white or fog (3.5:1). Text gets the
+   deeper shade there and the bright one on dark sections. */
+.text-gold {
+  color: var(--color-gold-deep);
+}
+.bg-ink .text-gold,
+.text-white .text-gold {
+  color: var(--color-gold-bright);
 }
 
 .text-balance {

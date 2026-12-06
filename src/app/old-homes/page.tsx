@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Windows & Doors for Older Homes",
   alternates: { canonical: "/old-homes" },
   description:
-    "Window and door work on older Lancaster County homes — restoration where it makes sense, replacement that respects the original opening.",
+    "Window and door work on older Lancaster County homes: restoration where it makes sense, replacement that respects the original opening.",
 };
 
 export default function OldHomesPage() {
@@ -24,7 +24,7 @@ export default function OldHomesPage() {
           <p className="mt-6 text-lg text-ink/75 max-w-lg">
             Restoration specialists won&apos;t touch a full replacement. Replacement
             companies quote every old house like new construction. On an older
-            Lancaster County home, the right answer is usually neither extreme — and
+            Lancaster County home, the right answer is usually neither extreme, and it
             depends on the specific window or door in front of us.
           </p>
         </div>
@@ -49,7 +49,7 @@ export default function OldHomesPage() {
           <div className="rounded-lg border border-line bg-paper p-7">
             <h3 className="font-display text-lg font-semibold">Is the opening original?</h3>
             <p className="mt-2 text-sm text-ink/70">
-              If it is, we measure it and try to match it — resizing a 100-year-old
+              If it is, we measure it and try to match it. Resizing a 100-year-old
               opening to fit a standard unit changes the whole facade.
             </p>
           </div>
@@ -80,7 +80,7 @@ export default function OldHomesPage() {
             Repair the sash, replace the storm, leave the frame alone.
           </SectionHeading>
           <p className="mt-5 text-ink/70 max-w-md">
-            That&apos;s a common outcome on a pre-1950s Lancaster County home — the
+            That&apos;s a common outcome on a pre-1950s Lancaster County home: the
             original window gets re-glazed and weatherstripped, a proper storm window
             goes in front of it for the energy performance, and the exterior
             proportions never change. It&apos;s not the only outcome, but it&apos;s

@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   title: "Repair or Replace?",
   alternates: { canonical: "/repair-or-replace" },
   description:
-    "A straight answer on whether your windows or doors need repair or full replacement — before you get a quote for either.",
+    "A straight answer on whether your windows or doors need repair or full replacement, before you get a quote for either.",
 };
 
 const repairSigns = [
   "The frame is straight and structurally sound",
-  "Glass is intact — the problem is the seal, the hardware, or the weatherstripping",
+  "Glass is intact. The problem is the seal, the hardware, or the weatherstripping",
   "Only one or two units are affected, not the whole house",
   "The issue appeared suddenly, rather than building for years",
 ];
@@ -36,7 +36,7 @@ export default function RepairOrReplacePage() {
         <p className="mt-6 text-lg text-ink/75 max-w-2xl">
           Companies that only sell replacement will tell you to replace. Companies
           that only do repair will tell you to repair. We do both, so here&apos;s the
-          honest version — figure out which camp you&apos;re in, then go straight to
+          honest version: figure out which camp you&apos;re in, then go straight to
           the right page.
         </p>
       </section>
@@ -62,7 +62,7 @@ export default function RepairOrReplacePage() {
             <ul className="mt-6 space-y-3">
               {repairSigns.map((s) => (
                 <li key={s} className="flex gap-3 text-ink/75 text-sm border-t border-line pt-3">
-                  <span className="text-gold font-sans">–</span>
+                  <span className="text-gold font-sans" aria-hidden="true">&bull;</span>
                   {s}
                 </li>
               ))}
@@ -94,7 +94,7 @@ export default function RepairOrReplacePage() {
             <ul className="mt-6 space-y-3">
               {replaceSigns.map((s) => (
                 <li key={s} className="flex gap-3 text-ink/75 text-sm border-t border-line pt-3">
-                  <span className="text-gold font-sans">–</span>
+                  <span className="text-gold font-sans" aria-hidden="true">&bull;</span>
                   {s}
                 </li>
               ))}
@@ -112,11 +112,11 @@ export default function RepairOrReplacePage() {
       <section className="mx-auto max-w-7xl px-5 sm:px-8 py-20">
         <Eyebrow>Still not sure?</Eyebrow>
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
-          That&apos;s normal — most people can&apos;t tell from the inside.
+          That&apos;s normal. Most people can&apos;t tell from the inside.
         </SectionHeading>
         <p className="mt-5 text-ink/70 max-w-2xl">
           Send a couple of photos, or have someone come look. It&apos;s a five-minute
-          call for us to make, and it&apos;s free either way — whether that call
+          call for us to make, and it&apos;s free either way, whether that call
           ends in a repair job or a replacement quote.
         </p>
         <ButtonLink href="/contact" className="mt-8">
@@ -126,8 +126,8 @@ export default function RepairOrReplacePage() {
           Also worth a look:{" "}
           <Link href="/old-homes" className="text-gold underline underline-offset-4">
             windows &amp; doors on older homes
-          </Link>{" "}
-          — the repair-vs-replace math is different there.
+          </Link>
+          . The repair-vs-replace math is different there.
         </p>
       </section>
     </>

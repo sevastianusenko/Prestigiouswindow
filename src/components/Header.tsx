@@ -66,7 +66,7 @@ export function Header() {
                 href="/contact"
                 className="rounded-full border-2 border-gold px-6 py-2.5 text-sm font-semibold text-ink hover:bg-gold transition-colors"
               >
-                Get a Quote
+                Get a Free Estimate
               </Link>
             </div>
 
@@ -123,7 +123,7 @@ export function Header() {
                 onClick={() => setOpen(false)}
                 className="rounded-full border-2 border-gold text-center px-5 py-3 text-sm font-semibold text-ink"
               >
-                Get a Quote
+                Get a Free Estimate
               </Link>
             </nav>
           </div>

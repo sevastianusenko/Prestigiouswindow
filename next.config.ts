@@ -12,6 +12,11 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // The quote form sends up to four browser-compressed photos (about 700 KB
+  // each). Vercel caps a request at 4.5 MB, so this stays under it.
+  experimental: {
+    serverActions: { bodySizeLimit: "4mb" },
+  },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },

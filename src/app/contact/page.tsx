@@ -4,7 +4,7 @@ import { QuoteForm } from "@/components/QuoteForm";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Get a Quote",
+  title: "Get a Free Estimate",
   alternates: { canonical: "/contact" },
   description: `Request a free, on-site window or door quote in ${site.serviceCounty}.`,
 };
@@ -13,12 +13,12 @@ export default function ContactPage() {
   return (
     <section className="mx-auto max-w-7xl px-5 sm:px-8 pt-14 sm:pt-20 pb-24 grid lg:grid-cols-2 gap-12 items-start">
       <div>
-        <Eyebrow>Get a Quote</Eyebrow>
+        <Eyebrow>Get a Free Estimate</Eyebrow>
         <SectionHeading as="h1" className="text-4xl sm:text-5xl">
           Tell us what&apos;s going on.
         </SectionHeading>
         <p className="mt-6 text-lg text-ink/75 max-w-md">
-          Fill this out or call directly — either way, you&apos;ll hear from someone
+          Fill this out or call directly. Either way, you&apos;ll hear from someone
           who actually does the work, not a call center reading a script.
         </p>
 

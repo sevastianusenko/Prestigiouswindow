@@ -46,7 +46,7 @@ export function PostFooterNav({ currentSlug }: { currentSlug: string }) {
           ))}
         </div>
         <div className="mt-10 flex flex-wrap items-center gap-4">
-          <ButtonLink href="/contact">Get a Quote</ButtonLink>
+          <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
           <ButtonLink href="/blog" variant="ghost-dark">
             See all posts
           </ButtonLink>

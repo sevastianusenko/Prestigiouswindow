@@ -160,7 +160,7 @@ export default function Content() {
         heading="Wondering if a storm door makes sense for your entry?"
         body="We'll look at which way it faces, what the main door is made of, and whether the one you have just needs new hardware."
         href="/doors/replacement/storm-doors"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

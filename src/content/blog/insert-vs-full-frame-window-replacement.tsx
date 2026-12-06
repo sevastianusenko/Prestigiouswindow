@@ -166,7 +166,7 @@ export default function Content() {
         heading="Not sure which method your windows need?"
         body="We'll check each frame when we measure and tell you, opening by opening, where an insert is fine and where it isn't."
         href="/windows/replacement"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

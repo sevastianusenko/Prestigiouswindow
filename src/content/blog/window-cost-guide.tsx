@@ -244,7 +244,7 @@ export default function Content() {
         heading="Want a real number instead of a guess?"
         body="We measure every opening on site before we quote it, whether it turns out to be one window or a whole house. The visit and the quote are both free."
         href="/contact"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

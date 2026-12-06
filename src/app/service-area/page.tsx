@@ -7,7 +7,7 @@ import { getTownsByCounty } from "@/lib/towns";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Service Area: Lancaster County & 5 Neighboring Counties",
+  title: "Service Area: Lancaster & 5 Nearby Counties",
   alternates: { canonical: "/service-area" },
   description: `Windows and doors, serving ${site.serviceCounty} and five neighboring counties from our base in ${site.baseTown}.`,
 };
@@ -21,7 +21,7 @@ export default function ServiceAreaPage() {
           Based in East Earl. Working six counties around it.
         </SectionHeading>
         <p className="mt-6 text-lg text-ink/75 max-w-2xl">
-          We started with the towns closest to our shop, on purpose — it&apos;s
+          We started with the towns closest to our shop, on purpose. It&apos;s
           easier to show up fast and stand behind the work when we&apos;re not
           driving an hour each way. That&apos;s still true, and it&apos;s still
           where we&apos;re fastest. But Lancaster County isn&apos;t an island:
@@ -113,7 +113,7 @@ export default function ServiceAreaPage() {
       <section className="mx-auto max-w-7xl px-5 sm:px-8 pb-24">
         <p className="text-sm text-ink/60 max-w-xl">
           Don&apos;t see your town on one of these six county lists? Call{" "}
-          {site.phoneDisplay} and ask — we take jobs outside this list case by
+          {site.phoneDisplay} and ask. We take jobs outside this list case by
           case, especially if you&apos;re close to one of the towns above.
         </p>
       </section>

@@ -66,7 +66,11 @@ export function Footer() {
               </a>
             </li>
             <li className="text-white/60">{site.hoursDisplay}</li>
-            <li className="text-white/60">{site.license}</li>
+            <li className="text-white/60">
+              <a href={site.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-gold">
+                {site.license}
+              </a>
+            </li>
           </ul>
           <div className="mt-5">
             <SocialIcons />
@@ -75,7 +79,7 @@ export function Footer() {
             href="/contact"
             className="inline-block mt-4 rounded-full border-2 border-gold text-gold px-5 py-2.5 text-sm font-semibold hover:bg-gold hover:text-ink transition-colors"
           >
-            Get a Quote
+            Get a Free Estimate
           </Link>
         </div>
       </div>

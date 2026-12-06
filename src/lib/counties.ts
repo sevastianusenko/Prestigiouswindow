@@ -16,8 +16,8 @@ export const counties: County[] = [
     heroImage: "/photos/hero-farmhouse-autumn.webp",
     heroAlt: "A farmhouse in autumn surrounded by Pennsylvania Dutch Country farmland",
     blurb:
-      "Home base. The most productive non-irrigated farmland in the country, three centuries of German, Swiss, and Welsh settlement, and the housing stock to match — stone farmhouses next to new construction, sometimes on the same road.",
-    distanceNote: "0 to 9 minutes from our shop — this is where we started.",
+      "Home base. The most productive non-irrigated farmland in the country, three centuries of German, Swiss, and Welsh settlement, and the housing stock to match: stone farmhouses next to new construction, sometimes on the same road.",
+    distanceNote: "0 to 9 minutes from our shop. This is where we started.",
   },
   {
     slug: "berks",
@@ -26,7 +26,7 @@ export const counties: County[] = [
     heroImage: "/photos/house-multi-gable-blue.jpg",
     heroAlt: "A house exterior with multiple gabled dormers and many double-hung windows",
     blurb:
-      "Southern Berks County is old iron-forge and rail-town country along the Schuylkill corridor, Route 23, and the Turnpike — close enough to East Earl that we treat it as an extension of home base.",
+      "Southern Berks County is old iron-forge and rail-town country along the Schuylkill corridor, Route 23, and the Turnpike, close enough to East Earl that we treat it as an extension of home base.",
     distanceNote: "15 to 37 minutes from our shop, depending on the town.",
   },
   {
@@ -58,7 +58,7 @@ export const counties: County[] = [
     heroAlt: "A traditional entry door with decorative glass and matching sidelights",
     blurb:
       "Dauphin County is the farthest reach of our service area: the state capital, a chocolate company town, and a run of Susquehanna River boroughs built up around 19th-century steel and rail. We're upfront that it's a longer drive, and selective about which jobs out here make sense.",
-    distanceNote: "57 to 73 minutes from our shop — our longest drives.",
+    distanceNote: "57 to 73 minutes from our shop. Our longest drives.",
   },
   {
     slug: "york",
@@ -67,7 +67,7 @@ export const counties: County[] = [
     heroImage: "/photos/window-green-shutters.jpg",
     heroAlt: "A cottage-style home with a covered arched entry and painted wood shutters",
     blurb:
-      "Eastern York County sits just across the Susquehanna from Lancaster County — a historic manufacturing city and a handful of smaller river-valley boroughs that grew up around cigar-making, rail, and industry in the 1800s and early 1900s.",
+      "Eastern York County sits just across the Susquehanna from Lancaster County, a historic manufacturing city and a handful of smaller river-valley boroughs that grew up around cigar-making, rail, and industry in the 1800s and early 1900s.",
     distanceNote: "40 to 56 minutes from our shop, across the river.",
   },
 ];

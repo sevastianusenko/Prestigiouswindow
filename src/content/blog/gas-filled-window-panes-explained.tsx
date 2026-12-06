@@ -357,7 +357,7 @@ export default function Content() {
         heading="Not sure if it's the seal, the gas, or something else?"
         body="Send us a couple of photos or have us take a look in person. We'll tell you honestly whether it's a repair or a replacement before we quote either one."
         href="/windows/repair"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

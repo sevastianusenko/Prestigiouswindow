@@ -232,7 +232,7 @@ export default function Content() {
         heading="Window won't stay up on its own?"
         body="Send us a couple of photos or describe what it's doing, and we'll tell you honestly whether it's a balance repair or something more, then quote it on site."
         href="/windows/repair"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

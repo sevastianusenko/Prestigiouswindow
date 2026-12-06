@@ -295,7 +295,7 @@ export default function Content() {
         heading="Not sure if it's the window or the ventilation?"
         body="Send us a couple of photos or have us take a look in person. We'll tell you honestly which one it actually is before you spend money on either."
         href="/windows/replacement"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

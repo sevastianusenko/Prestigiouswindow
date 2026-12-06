@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   title: "Door Repair in Lancaster County, PA",
   alternates: { canonical: "/doors/repair" },
   description:
-    "Door repair in Lancaster County, PA — sticking doors, rotted jambs, cracked glass panels, sliding door rollers, and storm door hardware.",
+    "Door repair in Lancaster County, PA, sticking doors, rotted jambs, cracked glass panels, sliding door rollers, and storm door hardware.",
 };
 
 const repairs = [
@@ -29,25 +29,25 @@ const repairs = [
     slug: "jamb-rot",
     name: "Rot at the bottom of the jamb or threshold",
     detail:
-      "Common where a door faces weather directly — often repairable if caught before it spreads. Surface rot in the bottom few inches of a jamb can be cut out and pieced in. Rot that's traveled up the leg or into the subfloor underneath is a different conversation, and we'll say which one you have.",
+      "Common where a door faces weather directly. Often repairable if caught before it spreads. Surface rot in the bottom few inches of a jamb can be cut out and pieced in. Rot that's traveled up the leg or into the subfloor underneath is a different conversation, and we'll say which one you have.",
   },
   {
     slug: "sliding-door-rollers",
     name: "Sliding door won't glide, or has come off the track",
     detail:
-      "Rollers and tracks wear out well before the door panel does — usually a hardware fix. The panel's full weight rides on two small wheels, so they flat-spot, and a track packed with grit will chew through a new set in a season if it isn't cleaned out at the same time.",
+      "Rollers and tracks wear out well before the door panel does. Usually a hardware fix. The panel's full weight rides on two small wheels, so they flat-spot, and a track packed with grit will chew through a new set in a season if it isn't cleaned out at the same time.",
   },
   {
     slug: "door-glass",
     name: "Cracked or broken glass in a door or sidelight",
     detail:
-      "Decorative and plain glass inserts are custom-ordered to that door's pattern and size — a glass job, not a new door. Matching an existing decorative pattern isn't always possible on older doors, and when it isn't, we'll tell you that before ordering rather than after.",
+      "Decorative and plain glass inserts are custom-ordered to that door's pattern and size. A glass job, not a new door. Matching an existing decorative pattern isn't always possible on older doors, and when it isn't, we'll tell you that before ordering rather than after.",
   },
   {
     slug: "lock-alignment",
     name: "Lock, deadbolt, or strike plate won't align",
     detail:
-      "Almost always a settled hinge side, not a bad lock — realigning the jamb usually fixes it in one visit. If you're lifting or leaning on the door to get the deadbolt to throw, the lock is fine and the frame has moved.",
+      "Almost always a settled hinge side, not a bad lock. Realigning the jamb usually fixes it in one visit. If you're lifting or leaning on the door to get the deadbolt to throw, the lock is fine and the frame has moved.",
   },
   {
     slug: "french-door-alignment",
@@ -65,7 +65,7 @@ const repairs = [
     slug: "door-weatherstripping",
     name: "Draft around a door that looks fine",
     detail:
-      "Weatherstripping and threshold adjustment — cheap, and often the whole fix. Most adjustable thresholds have screws that raise the sill back up against the sweep after years of compression, and most people never know they're there.",
+      "Weatherstripping and threshold adjustment. Cheap, and often the whole fix. Most adjustable thresholds have screws that raise the sill back up against the sweep after years of compression, and most people never know they're there.",
   },
 ];
 
@@ -95,7 +95,7 @@ const included = [
 const doorTypes = [
   {
     name: "Entry doors",
-    detail: "The door that gets used and judged the most — hinges, locks, and weatherstripping wear fastest here.",
+    detail: "The door that gets used and judged the most. Hinges, locks, and weatherstripping wear fastest here.",
   },
   {
     name: "Patio & sliding doors",
@@ -103,26 +103,26 @@ const doorTypes = [
   },
   {
     name: "Storm doors",
-    detail: "Closers, hinges, and screens — small parts that fail long before the door itself.",
+    detail: "Closers, hinges, and screens: small parts that fail long before the door itself.",
   },
   {
     name: "French & cellar doors",
-    detail: "Paired-door alignment, or hardware on a bulkhead/cellar entry — less common calls, still ones we take.",
+    detail: "Paired-door alignment, or hardware on a bulkhead/cellar entry. Less common calls, still ones we take.",
   },
 ];
 
 const process = [
   {
     n: "01",
-    text: "Look at it — most door problems are diagnosed on sight: the jamb, the hinges, the hardware, or the weather seal.",
+    text: "Look at it. Most door problems are diagnosed on sight: the jamb, the hinges, the hardware, or the weather seal.",
   },
   {
     n: "02",
-    text: "Parts ordered if needed — glass is custom-matched, most hinges and hardware are stock.",
+    text: "Parts ordered if needed. Glass is custom-matched, most hinges and hardware are stock.",
   },
   {
     n: "03",
-    text: "Fixed, usually in one visit — a settled jamb or worn roller rarely needs a second trip.",
+    text: "Fixed, usually in one visit. A settled jamb or worn roller rarely needs a second trip.",
   },
 ];
 
@@ -133,7 +133,7 @@ const faqs = [
   },
   {
     q: "How much does door repair typically cost?",
-    a: "It depends on what's actually wrong — a hinge or roller adjustment costs far less than a glass replacement, and glass is always custom-matched to that door. We give you a real number after we've looked at it.",
+    a: "It depends on what's actually wrong. A hinge or roller adjustment costs far less than a glass replacement, and glass is always custom-matched to that door. We give you a real number after we've looked at it.",
   },
   {
     q: "Do you repair storm doors and screen doors too?",
@@ -141,7 +141,7 @@ const faqs = [
   },
   {
     q: "Can a door that's out of square actually be fixed?",
-    a: "Often, yes. A settled or racked jamb can usually be reset and shimmed so the door hangs and latches correctly again — full replacement is only the answer once the jamb itself has failed structurally.",
+    a: "Often, yes. A settled or racked jamb can usually be reset and shimmed so the door hangs and latches correctly again. Full replacement is only the answer once the jamb itself has failed structurally.",
   },
   {
     q: "Do you repair doors you didn't originally install?",
@@ -170,11 +170,11 @@ export default function DoorRepairPage() {
           </SectionHeading>
           <p className="mt-6 text-lg text-ink/75 max-w-lg">
             A door that sticks or won&apos;t latch is almost never the whole unit
-            failing — it&apos;s a hinge, a settled frame, or a worn roller. We fix
+            failing. It&apos;s a hinge, a settled frame, or a worn roller. We fix
             what&apos;s fixable and say so plainly when it isn&apos;t.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <ButtonLink href="/contact">Get a Quote</ButtonLink>
+            <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
             <ButtonLink href="/doors/replacement" variant="ghost-dark">
               Door&apos;s actually done? →
             </ButtonLink>
@@ -336,7 +336,7 @@ export default function DoorRepairPage() {
             A five-minute look usually tells us which one it is.
           </SectionHeading>
           <p className="mt-5 text-ink/70 max-w-md">
-            Send a couple of photos or have us out for a quick look — most door
+            Send a couple of photos or have us out for a quick look. Most door
             repairs are diagnosed on sight, before any quote is written.
           </p>
         </div>

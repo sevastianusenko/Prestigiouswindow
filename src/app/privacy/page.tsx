@@ -6,7 +6,7 @@ import { LEGAL_EFFECTIVE_DATE } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: `How ${site.name} handles the information you send us. No trackers, no cookies, no data sales.`,
+  description: `How ${site.name} handles the information you send us. No cookies, no ad trackers, no data sales.`,
   alternates: { canonical: "/privacy" },
 };
 
@@ -26,7 +26,8 @@ export default function PrivacyPage() {
         <p className="mt-3 text-sm text-ink/75">
           We collect what you tell us when you ask for a quote, and we use it to
           get back to you about the work. This website sets no cookies and runs
-          no analytics or advertising trackers of any kind. We don&apos;t sell
+          no advertising trackers. We count visits without cookies and without
+          identifying anyone. We don&apos;t sell
           your information, and we don&apos;t add you to a marketing list you
           didn&apos;t ask for. The long version below just says the same thing
           with more precision.
@@ -49,8 +50,8 @@ export default function PrivacyPage() {
         </p>
         <p>
           <strong>What you hand us directly.</strong> If you fill out the quote
-          form, that is your name and phone number, and optionally your town and
-          a description of what needs doing. If you call or email instead, it is
+          form, that is your name and phone number, and optionally your town,
+          a description of what needs doing, and any photos you attach. If you call or email instead, it is
           whatever you choose to tell us. If we come out to look at the job, we
           take measurements, notes and usually photographs of the openings we are
           quoting, because you cannot price a window off a description.
@@ -74,9 +75,16 @@ export default function PrivacyPage() {
             cookie banner here because there is nothing to consent to.
           </li>
           <li>
-            <strong>No analytics or advertising trackers.</strong> There is no
-            Google Analytics, no advertising pixel, no session recorder, no
-            heatmap tool. Nobody is watching you scroll.
+            <strong>No advertising trackers.</strong> There is no Google
+            Analytics, no advertising pixel, no session recorder, no heatmap
+            tool. Nobody is watching you scroll.
+          </li>
+          <li>
+            <strong>Anonymous visit counts only.</strong> Our host, Vercel,
+            counts page views for us, plus how often the phone number is tapped
+            and the form is sent. It uses no cookies, stores nothing on your
+            device, and does not tie a visit to a person. We see totals, not
+            people.
           </li>
           <li>
             <strong>No third-party fonts or embeds.</strong> Our typefaces are

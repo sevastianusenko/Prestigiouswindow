@@ -259,7 +259,7 @@ export default function Content() {
         heading="Not sure if your basement window needs to meet code?"
         body="Tell us how the space is used now, and how you might use it later, and we'll measure the actual opening before quoting anything."
         href="/windows/replacement"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

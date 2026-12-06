@@ -124,11 +124,11 @@ const faqs = [
   },
   {
     q: "What's the difference between a pre-hung door and a full frame replacement?",
-    a: "A pre-hung door arrives already set in its own frame and gets installed into your existing rough opening — faster, and the right call when that opening is still square. A full frame replacement rebuilds the opening itself, needed when there's rot or the size is changing. We determine which one applies during the on-site measurement.",
+    a: "A pre-hung door arrives already set in its own frame and gets installed into your existing rough opening. It is faster, and the right call when that opening is still square. A full frame replacement rebuilds the opening itself, needed when there's rot or the size is changing. We determine which one applies during the on-site measurement.",
   },
   {
     q: "Is a cellar or bulkhead door something you replace?",
-    a: "Yes, we can quote bulkhead and cellar entry replacement alongside standard doors — reach out and we'll take a look.",
+    a: "Yes, we can quote bulkhead and cellar entry replacement alongside standard doors. Reach out and we'll take a look.",
   },
 ];
 
@@ -148,12 +148,12 @@ export default function DoorReplacementPage() {
             A door that closes the same way in July and January.
           </SectionHeading>
           <p className="mt-6 text-lg text-ink/75 max-w-lg">
-            Entry, patio, sliding, and storm doors — replaced and hung so the frame
+            Entry, patio, sliding, and storm doors, replaced and hung so the frame
             stays square through a full range of Pennsylvania weather, not just on
             install day.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <ButtonLink href="/contact">Get a Quote</ButtonLink>
+            <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
             <ButtonLink href="/doors/repair" variant="ghost-dark">
               Just needs a repair? →
             </ButtonLink>
@@ -211,7 +211,7 @@ export default function DoorReplacementPage() {
         <ul className="mt-10 grid sm:grid-cols-2 gap-x-10 gap-y-4">
           {signs.map((s) => (
             <li key={s} className="flex gap-3 text-ink/75 border-t border-line pt-4">
-              <span className="text-gold font-sans">—</span>
+              <span className="text-gold font-sans" aria-hidden="true">&bull;</span>
               {s}
             </li>
           ))}
@@ -269,7 +269,7 @@ export default function DoorReplacementPage() {
           </SectionHeading>
           <p className="mt-4 max-w-2xl text-ink/70">
             We decide which one applies during the on-site measurement, not
-            before — same as we do with windows.
+            before, same as we do with windows.
           </p>
           <div className="mt-10 grid sm:grid-cols-2 gap-5">
             {methods.map((m) => (
@@ -341,7 +341,7 @@ export default function DoorReplacementPage() {
             We treat doors as their own trade, not an add-on to a window job.
           </SectionHeading>
           <p className="mt-5 text-ink/70 max-w-md">
-            A door gets hung, not just installed — the hinge-side jamb has to sit
+            A door gets hung, not just installed. The hinge-side jamb has to sit
             plumb or the door fights you every day after. It&apos;s a smaller job than
             a full window replacement, but getting it wrong is more noticeable, every
             single day.
@@ -355,7 +355,7 @@ export default function DoorReplacementPage() {
           <div>
             <Eyebrow>What it costs</Eyebrow>
             <SectionHeading as="h2" className="text-2xl sm:text-3xl text-white">
-              Same rule as windows — we measure before we price
+              Same rule as windows: we measure before we price
             </SectionHeading>
             <p className="mt-4 text-white/70 max-w-md">
               A door price depends on the material, the hardware, and whether the
@@ -363,12 +363,12 @@ export default function DoorReplacementPage() {
               opening is a guess, not a quote.
             </p>
             <p className="mt-4 text-white/70 max-w-md">
-              We measure on site, first — that quote is free, in {site.serviceCounty},
+              We measure on site, first. That quote is free, in {site.serviceCounty},
               no obligation attached. A written quote is good for 30 days.
             </p>
           </div>
           <ButtonLink href="/contact" variant="ghost-light" className="justify-self-start">
-            Get a Quote
+            Get a Free Estimate
           </ButtonLink>
         </div>
       </section>

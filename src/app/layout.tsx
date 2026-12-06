@@ -5,6 +5,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { RevealObserver } from "@/components/RevealObserver";
+import { Analytics } from "@/components/Analytics";
 import { site } from "@/lib/site";
 import { counties } from "@/lib/counties";
 
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
   // Short brand suffix keeps most titles under ~60 characters so Google
   // shows them whole; deep pages (blog, categories) opt out of it entirely.
   title: {
-    default: `Window & Door Replacement in ${site.serviceCounty} | ${site.shortName}`,
+    default: `Window & Door Replacement in Lancaster County | ${site.shortName}`,
     template: `%s | ${site.shortName}`,
   },
   description:
@@ -112,6 +113,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex-1">{children}</main>
         <Footer />
         <RevealObserver />
+        <Analytics />
       </body>
     </html>
   );

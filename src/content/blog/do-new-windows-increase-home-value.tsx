@@ -158,7 +158,7 @@ export default function Content() {
         heading="Getting a house ready to sell?"
         body="We'll walk through your windows and doors and tell you which ones are worth fixing before listing, and which ones you can leave alone."
         href="/contact"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

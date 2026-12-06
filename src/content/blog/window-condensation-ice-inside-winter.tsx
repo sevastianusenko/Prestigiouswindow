@@ -186,7 +186,7 @@ export default function Content() {
         heading="Water on the glass and not sure which kind?"
         body="Send us a photo of the window on a cold morning. We can usually tell from that whether it's humidity, a failed seal, or an air leak."
         href="/windows/repair"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ServiceCategoryPage } from "@/components/ServiceCategoryPage";
-import { getCategoriesFor, getCategory } from "@/lib/services";
+import { getCategoriesFor, getCategory, categoryTitle } from "@/lib/services";
 import { serviceContentMap } from "@/content/services";
 
 const PARENT = "doors/replacement" as const;
@@ -17,7 +17,7 @@ export async function generateMetadata(
   const category = getCategory(PARENT, slug);
   if (!category) return {};
   return {
-    title: { absolute: `${category.h1} in Lancaster County, PA` },
+    title: { absolute: categoryTitle(category) },
     description: category.description,
     alternates: { canonical: `/doors/replacement/${slug}` },
   };

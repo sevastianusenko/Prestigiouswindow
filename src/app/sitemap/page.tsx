@@ -131,7 +131,7 @@ export default function SitemapPage() {
           <LinkList
             links={[
               { href: "/about", label: "About us" },
-              { href: "/contact", label: "Get a quote" },
+              { href: "/contact", label: "Get a free estimate" },
               { href: "/privacy", label: "Privacy policy" },
               { href: "/terms", label: "Terms of use" },
             ]}

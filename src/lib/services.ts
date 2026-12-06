@@ -125,7 +125,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "type",
     name: "Double-hung",
     cardDetail:
-      "The default for most homes — both sashes move, tilts in for cleaning from inside.",
+      "The default for most homes. Both sashes move, tilts in for cleaning from inside.",
     h1: "Double-hung window replacement",
     dek: "The most common replacement window in this part of Pennsylvania, and the one most houses here were built with in the first place.",
     description:
@@ -153,7 +153,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "type",
     name: "Bay & bow",
     cardDetail:
-      "Multi-panel projection — adds floor space and light. More structural planning up front.",
+      "Multi-panel projection that adds floor space and light. More structural planning up front.",
     h1: "Bay & bow window replacement",
     dek: "The one window type where the structure above the opening matters as much as the window going into it.",
     description:
@@ -171,7 +171,7 @@ export const serviceCategories: ServiceCategory[] = [
     h1: "Egress window installation",
     dek: "The window a finished basement bedroom legally needs, sized to a specific clear opening rather than to whatever fits the existing hole.",
     description:
-      "Egress window installation in Lancaster County, PA. Code-sized clear openings, window wells, and cutting a larger opening where the existing one won't pass.",
+      "Egress window installation in Lancaster County, PA. Code-sized clear openings, window wells, and larger openings cut where the old one won't pass.",
     heroImage: PHOTO.roughOpening.src,
     heroAlt: PHOTO.roughOpening.alt,
   },
@@ -183,11 +183,11 @@ export const serviceCategories: ServiceCategory[] = [
     group: "material",
     name: "Vinyl",
     cardDetail:
-      "The most common choice in this area, and usually the best value — low maintenance, good insulation, no painting.",
+      "The most common choice in this area, and usually the best value: low maintenance, good insulation, no painting.",
     h1: "Vinyl replacement windows",
     dek: "What most people are actually picturing when they price replacement windows, and what most houses around here end up with for good reason.",
     description:
-      "Vinyl replacement windows in Lancaster County, PA. Low maintenance, good insulation value, and the frame material most replacement hardware is built around.",
+      "Vinyl replacement windows in Lancaster County, PA. Low maintenance, good insulation value, and the frame most replacement hardware is built around.",
     heroImage: PHOTO.windowGableTrusses.src,
     heroAlt: PHOTO.windowGableTrusses.alt,
   },
@@ -229,7 +229,7 @@ export const serviceCategories: ServiceCategory[] = [
     h1: "Aluminum window installation",
     dek: "The narrowest frame for the most glass, with one real caveat about cold that an honest quote has to mention.",
     description:
-      "Aluminum window installation in Lancaster County, PA. Slim sightlines for large openings, thermally broken frames, and honest advice on where aluminum fits.",
+      "Aluminum window installation in Lancaster County, PA. Slim sightlines for large openings, thermally broken frames, and honest advice on where it fits.",
     heroImage: PHOTO.constructionSliders.src,
     heroAlt: PHOTO.constructionSliders.alt,
   },
@@ -240,11 +240,11 @@ export const serviceCategories: ServiceCategory[] = [
     parent: "doors/replacement",
     group: "type",
     name: "Entry doors",
-    cardDetail: "Fiberglass, steel, or wood — the door that gets used, and judged, the most.",
+    cardDetail: "Fiberglass, steel, or wood. The door that gets used and judged the most.",
     h1: "Entry door replacement",
     dek: "The door everyone who visits your house touches, and the one that has to seal against weather on the worst day of the year.",
     description:
-      "Entry door replacement in Lancaster County, PA. Fiberglass, steel, and wood entry doors, hung plumb and sealed so they still latch cleanly in five years.",
+      "Entry door replacement in Lancaster County, PA. Fiberglass, steel, and wood doors, hung plumb and sealed so they still latch cleanly in five years.",
     heroImage: PHOTO.sidelights.src,
     heroAlt: PHOTO.sidelights.alt,
   },
@@ -253,7 +253,7 @@ export const serviceCategories: ServiceCategory[] = [
     parent: "doors/replacement",
     group: "type",
     name: "Patio & sliding doors",
-    cardDetail: "Full-panel replacement, track and frame included — not just the glass.",
+    cardDetail: "Full-panel replacement, track and frame included, not just the glass.",
     h1: "Patio & sliding door replacement",
     dek: "The largest moving thing in most houses, riding on two small wheels and a track that has to stay dead straight.",
     description:
@@ -281,11 +281,11 @@ export const serviceCategories: ServiceCategory[] = [
     group: "type",
     name: "Storm doors",
     cardDetail:
-      "Added protection and ventilation ahead of an entry door — sized to match, not generic.",
+      "Added protection and ventilation ahead of an entry door. Sized to match, not generic.",
     h1: "Storm door installation",
     dek: "A second layer in front of the entry door, sized to that specific opening rather than pulled off a shelf in three standard widths.",
     description:
-      "Storm door installation in Lancaster County, PA. Full-view and ventilating storm doors sized to your existing entry opening, with closers set properly.",
+      "Storm door installation in Lancaster County, PA. Full-view and ventilating storm doors sized to your entry opening, with closers set properly.",
     heroImage: PHOTO.blackHardware.src,
     heroAlt: PHOTO.blackHardware.alt,
   },
@@ -315,7 +315,7 @@ export const serviceCategories: ServiceCategory[] = [
     h1: "Steel entry doors",
     dek: "The most security and the least money, with one honest weakness worth knowing about before you pick it.",
     description:
-      "Steel entry door replacement in Lancaster County, PA. Strong, affordable, easy to repaint, with honest guidance on where steel is and isn't the right call.",
+      "Steel entry door replacement in Lancaster County, PA. Strong, affordable, easy to repaint, with honest advice on where steel is the right call.",
     heroImage: PHOTO.blackHardware.src,
     heroAlt: PHOTO.blackHardware.alt,
   },
@@ -339,7 +339,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "material",
     name: "Vinyl-frame sliders",
     cardDetail:
-      "Standard for patio and sliding doors — low maintenance, good insulation, built around common hardware.",
+      "Standard for patio and sliding doors: low maintenance, good insulation, built around common hardware.",
     h1: "Vinyl sliding patio doors",
     dek: "The frame material most sliding patio door hardware is designed around, which makes parts easy to get years later.",
     description:
@@ -355,7 +355,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "repair",
     name: "Fogged or cloudy glass",
     cardDetail:
-      "The seal between the panes has failed and moisture got in — usually a glass unit swap, not a new window.",
+      "The seal between the panes has failed and moisture got in. Usually a glass unit swap, not a new window.",
     h1: "Window seal & fogged glass repair",
     dek: "The haze between the panes that never wipes off, because it is on the two surfaces nobody can reach.",
     description:
@@ -373,7 +373,7 @@ export const serviceCategories: ServiceCategory[] = [
     h1: "Window glass repair & replacement",
     dek: "One cracked pane does not mean one new window. It means one piece of glass, cut to your opening and matched to what is next to it.",
     description:
-      "Window glass repair and pane replacement in Lancaster County, PA. Custom-cut glass matched for thickness, coating, and tempering where code requires it.",
+      "Window glass repair and pane replacement in Lancaster County, PA. Custom-cut glass matched for thickness, coating, and tempering where code needs it.",
     heroImage: PHOTO.porchRockers.src,
     heroAlt: PHOTO.porchRockers.alt,
   },
@@ -387,7 +387,7 @@ export const serviceCategories: ServiceCategory[] = [
     h1: "Window balance & stuck sash repair",
     dek: "A window that falls shut or refuses to move is a hardware problem, and hardware is the cheapest thing on a window to fix.",
     description:
-      "Window balance repair and stuck sash service in Lancaster County, PA. Spiral and constant-force balances, sash cords, and painted-shut windows freed properly.",
+      "Window balance repair and stuck sash service in Lancaster County, PA. Spiral and constant-force balances, sash cords, and painted-shut windows freed.",
     heroImage: PHOTO.doubleHung.src,
     heroAlt: PHOTO.doubleHung.alt,
   },
@@ -401,7 +401,7 @@ export const serviceCategories: ServiceCategory[] = [
     h1: "Window draft & weatherstripping repair",
     dek: "A draft you can feel with your hand is almost never the glass. It is one of three seals, and only one of them is usually the leak.",
     description:
-      "Window draft and weatherstripping repair in Lancaster County, PA. Sash seals, meeting rails, glazing compound, and perimeter caulk diagnosed separately.",
+      "Window draft and weatherstripping repair in Lancaster County, PA. Sash seals, meeting rails, glazing compound, and perimeter caulk, each checked.",
     heroImage: PHOTO.porchPgt.src,
     heroAlt: PHOTO.porchPgt.alt,
   },
@@ -410,7 +410,7 @@ export const serviceCategories: ServiceCategory[] = [
     parent: "windows/repair",
     group: "repair",
     name: "Rollers & tracks",
-    cardDetail: "Hardware replacement — a fraction of the cost of a new unit.",
+    cardDetail: "Hardware replacement at a fraction of the cost of a new unit.",
     h1: "Window roller & track repair",
     dek: "Sliding windows ride on small wheels in a track, and both wear out long before the window around them does.",
     description:
@@ -427,7 +427,7 @@ export const serviceCategories: ServiceCategory[] = [
     h1: "Window screen repair & replacement",
     dek: "One of the smallest jobs we take, and one most replacement-only companies quietly decline.",
     description:
-      "Window screen repair and replacement in Lancaster County, PA. Re-screening existing frames, new frames built to custom sizes, pet-resistant mesh options.",
+      "Window screen repair and replacement in Lancaster County, PA. Re-screening existing frames, new frames in custom sizes, pet-resistant mesh.",
     heroImage: PHOTO.porchRockers.src,
     heroAlt: PHOTO.porchRockers.alt,
   },
@@ -451,7 +451,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "repair",
     name: "Lost gas fill",
     cardDetail:
-      "Argon or krypton that has leaked out is the same seal failure as fogged glass, it just hasn't fogged yet.",
+      "Argon or krypton that has leaked out is the same seal failure as fogged glass. It just hasn't fogged yet.",
     h1: "Gas-filled window repair",
     dek: "Nobody can top the argon back up through a sealed unit. Here is what is actually happening, and what actually fixes it.",
     description:
@@ -471,7 +471,7 @@ export const serviceCategories: ServiceCategory[] = [
     h1: "Sticking & misaligned door repair",
     dek: "Where the door rubs tells you what is wrong with it, and almost none of the answers involve a new door.",
     description:
-      "Sticking and misaligned door repair in Lancaster County, PA. Settled frames, worn hinges, and doors that drag or won't latch, diagnosed by where they bind.",
+      "Sticking and misaligned door repair in Lancaster County, PA. Settled frames, worn hinges, and doors that drag or will not latch, traced to the bind.",
     heroImage: PHOTO.hinge.src,
     heroAlt: PHOTO.hinge.alt,
   },
@@ -481,7 +481,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "repair",
     name: "Jamb & threshold rot",
     cardDetail:
-      "Common where a door faces weather directly — often repairable if caught before it spreads.",
+      "Common where a door faces weather directly. Often repairable if caught before it spreads.",
     h1: "Door jamb & threshold rot repair",
     dek: "Rot in the bottom few inches of a jamb is a repair. Rot that has traveled up the leg is a different conversation, and we will tell you which one you have.",
     description:
@@ -495,7 +495,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "repair",
     name: "Sliding door rollers & tracks",
     cardDetail:
-      "Rollers and tracks wear out well before the door panel does — usually a hardware fix.",
+      "Rollers and tracks wear out well before the door panel does. Usually a hardware fix.",
     h1: "Sliding door roller & track repair",
     dek: "The full weight of a patio door rides on two small wheels. When it stops gliding, that is almost always what you are feeling.",
     description:
@@ -509,7 +509,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "repair",
     name: "Door glass & sidelights",
     cardDetail:
-      "Decorative and plain glass inserts are custom-ordered to that door's pattern and size — a glass job, not a new door.",
+      "Decorative and plain glass inserts are custom-ordered to that door's pattern and size. A glass job, not a new door.",
     h1: "Door glass & sidelight repair",
     dek: "Cracked glass in a door or the panel beside it is a glass order, with one honest caveat about matching older decorative patterns.",
     description:
@@ -523,7 +523,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "repair",
     name: "Locks & latch alignment",
     cardDetail:
-      "Almost always a settled hinge side, not a bad lock — realigning the jamb usually fixes it in one visit.",
+      "Almost always a settled hinge side, not a bad lock. Realigning the jamb usually fixes it in one visit.",
     h1: "Door lock & latch alignment repair",
     dek: "If you are lifting or leaning on the door to throw the deadbolt, the lock is fine. The frame moved.",
     description:
@@ -550,7 +550,7 @@ export const serviceCategories: ServiceCategory[] = [
     parent: "doors/repair",
     group: "repair",
     name: "Storm door hardware",
-    cardDetail: "Closers, hinges, and screens — small parts that fail long before the door itself.",
+    cardDetail: "Closers, hinges, and screens: small parts that fail long before the door itself.",
     h1: "Storm door repair",
     dek: "Storm door closers are the single most common small repair we get called for, and among the cheapest to put right.",
     description:
@@ -564,7 +564,7 @@ export const serviceCategories: ServiceCategory[] = [
     group: "repair",
     name: "Drafts & weatherstripping",
     cardDetail:
-      "Weatherstripping and threshold adjustment — cheap, and often the whole fix.",
+      "Weatherstripping and threshold adjustment. Cheap, and often the whole fix.",
     h1: "Door draft & weatherstripping repair",
     dek: "Most adjustable thresholds have screws that raise the sill back against the sweep, and most homeowners never know they are there.",
     description:
@@ -588,6 +588,12 @@ export function getCategory(
   slug: string
 ): ServiceCategory | undefined {
   return serviceCategories.find((c) => c.parent === parent && c.slug === slug);
+}
+
+/** <title> for a category page, kept within what a search result shows. */
+export function categoryTitle(category: ServiceCategory): string {
+  const full = `${category.h1} in Lancaster County, PA`;
+  return full.length <= 60 ? full : `${category.h1} in Lancaster County`;
 }
 
 export const PARENT_LABEL: Record<ServiceParent, string> = {

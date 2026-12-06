@@ -243,7 +243,7 @@ export default function Content() {
         heading="Not sure if it's the rollers or the whole door?"
         body="Send a couple of photos or have us take a quick look in person. Most sliding door problems are diagnosed on sight, before we ever write a quote."
         href="/doors/repair"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );

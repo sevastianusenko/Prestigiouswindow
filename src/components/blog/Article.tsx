@@ -6,7 +6,7 @@ import { ButtonLink } from "@/components/ui/Button";
  * Building blocks used inside individual post bodies
  * (src/content/blog/<slug>.tsx). Everything else in a post body is plain
  * semantic HTML (h2, h3, p, ul, ol, strong, a) styled globally by the
- * `.article` rules in globals.css — these components cover the pieces
+ * `.article` rules in globals.css. These components cover the pieces
  * that need their own layout.
  */
 

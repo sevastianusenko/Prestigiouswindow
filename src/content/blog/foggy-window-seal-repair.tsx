@@ -110,7 +110,7 @@ export default function Content() {
         heading="Got a window fogging up somewhere in the house?"
         body="Send us a couple of photos or have us take a look in person, and we'll tell you honestly whether it's a glass swap or something bigger."
         href="/windows/repair"
-        label="Get a Quote"
+        label="Get a Free Estimate"
       />
     </>
   );
