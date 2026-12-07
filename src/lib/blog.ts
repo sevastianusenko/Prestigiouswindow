@@ -257,8 +257,8 @@ export const posts: BlogPost[] = [
       "How window and door replacement works in cold weather, what changes in winter, and why it can be a better time to schedule than spring.",
     date: "2026-10-13",
     readMinutes: 7,
-    heroImage: "/photos/hero-farmhouse-autumn.webp",
-    heroAlt: "A two-story colonial-style house with dormers and fall decorations on the porch",
+    heroImage: "/photos/window-green-shutters.jpg",
+    heroAlt: "A stucco Tudor-style house with green shutters and steep gables",
     keywords: [
       "replacing windows in winter",
       "can windows be installed in cold weather",

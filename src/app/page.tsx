@@ -153,7 +153,7 @@ const products = [
 const heroPanes = [
   "/photos/door-glass-sidelights.webp",
   "/photos/door-waverly.jpg",
-  "/photos/hero-farmhouse-autumn.webp",
+  "/photos/window-green-shutters.jpg",
   "/photos/window-blue-shutters-gables.jpg",
   "/photos/window-tree-reflection.jpg",
   "/photos/window-porch-pgt.jpg",

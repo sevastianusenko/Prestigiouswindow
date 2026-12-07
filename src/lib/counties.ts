@@ -13,8 +13,8 @@ export const counties: County[] = [
     slug: "lancaster",
     name: "Lancaster County",
     seat: "City of Lancaster",
-    heroImage: "/photos/hero-farmhouse-autumn.webp",
-    heroAlt: "A farmhouse in autumn surrounded by Pennsylvania Dutch Country farmland",
+    heroImage: "/photos/window-blue-shutters-gables.jpg",
+    heroAlt: "A pale yellow colonial-style house with blue shutters and three dormer windows in the roofline",
     blurb:
       "Home base. The most productive non-irrigated farmland in the country, three centuries of German, Swiss, and Welsh settlement, and the housing stock to match: stone farmhouses next to new construction, sometimes on the same road.",
     distanceNote: "0 to 9 minutes from our shop. This is where we started.",

@@ -48,8 +48,8 @@ export default function Content() {
       </p>
 
       <ArticleFigure
-        src="/photos/hero-farmhouse-autumn.webp"
-        alt="A two-story colonial-style house with dormers and fall decorations on the porch"
+        src="/photos/window-green-shutters.jpg"
+        alt="A stucco Tudor-style house with green shutters and steep gables"
         caption="Late fall and early winter are often the easiest time to get on an installer's schedule."
       />
 
