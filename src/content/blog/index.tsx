@@ -18,6 +18,12 @@ import EntryDoorMaterialsSteelFiberglassWood from "./entry-door-materials-steel-
 import StormDoorsWorthIt from "./storm-doors-worth-it";
 import InsertVsFullFrameWindowReplacement from "./insert-vs-full-frame-window-replacement";
 import DoNewWindowsIncreaseHomeValue from "./do-new-windows-increase-home-value";
+import AluminumVsVinylWindows from "./aluminum-vs-vinyl-windows";
+import FrenchDoorsVsSlidingPatioDoors from "./french-doors-vs-sliding-patio-doors";
+import DoorSticksInSummerHumidity from "./door-sticks-in-summer-humidity";
+import DeadboltWontLineUp from "./deadbolt-wont-line-up";
+import FrenchDoorsGapInTheMiddle from "./french-doors-gap-in-the-middle";
+import FindDraftAroundFrontDoor from "./find-draft-around-front-door";
 
 export const contentMap: Record<string, ComponentType> = {
   "house-window-repair-guide": HouseWindowRepairGuide,
@@ -39,4 +45,10 @@ export const contentMap: Record<string, ComponentType> = {
   "storm-doors-worth-it": StormDoorsWorthIt,
   "insert-vs-full-frame-window-replacement": InsertVsFullFrameWindowReplacement,
   "do-new-windows-increase-home-value": DoNewWindowsIncreaseHomeValue,
+  "aluminum-vs-vinyl-windows": AluminumVsVinylWindows,
+  "french-doors-vs-sliding-patio-doors": FrenchDoorsVsSlidingPatioDoors,
+  "door-sticks-in-summer-humidity": DoorSticksInSummerHumidity,
+  "deadbolt-wont-line-up": DeadboltWontLineUp,
+  "french-doors-gap-in-the-middle": FrenchDoorsGapInTheMiddle,
+  "find-draft-around-front-door": FindDraftAroundFrontDoor,
 };
