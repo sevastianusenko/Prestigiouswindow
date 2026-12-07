@@ -148,21 +148,54 @@ const products = [
   },
 ];
 
+// Panes of the hero window, left to right, top row first. The last two only
+// show from the sm breakpoint up, where the grid is four panes wide.
+const heroPanes = [
+  "/photos/door-glass-sidelights.webp",
+  "/photos/door-waverly.jpg",
+  "/photos/hero-farmhouse-autumn.webp",
+  "/photos/window-blue-shutters-gables.jpg",
+  "/photos/window-tree-reflection.jpg",
+  "/photos/window-porch-pgt.jpg",
+  "/photos/house-multi-gable-blue.jpg",
+  "/photos/door-slider-three-panel-white.jpg",
+];
+
 export default function Home() {
   return (
     <>
       {/* HERO: full-bleed photo, bold caps headline, two pill CTAs */}
       <section className="relative isolate">
-        <div className="relative h-[520px] sm:h-[600px] overflow-hidden">
-          <Image
-            src="/photos/hero-farmhouse-autumn.webp"
-            alt="A two-story home with dormer windows, dark shutters, and a covered porch decorated for fall"
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover hero-breathe"
+        {/* The hero is a wall of job and house photos laid out as the panes of
+            one large window: thin white bars between panes, a thicker rail
+            between the two rows. Decorative, so the photos carry no alt text. */}
+        <div className="relative h-[560px] sm:h-[620px] overflow-hidden bg-paper">
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 grid grid-cols-2 grid-rows-3 sm:grid-cols-4 sm:grid-rows-2 gap-x-1.5 gap-y-3"
+          >
+            {heroPanes.map((src, i) => (
+              <div
+                key={src}
+                className={`relative overflow-hidden bg-ink ${i >= 6 ? "hidden sm:block" : ""}`}
+              >
+                <Image
+                  src={src}
+                  alt=""
+                  fill
+                  priority={i < 2}
+                  loading={i < 2 ? undefined : "eager"}
+                  sizes="(min-width: 640px) 25vw, 50vw"
+                  className="object-cover"
+                  draggable={false}
+                />
+              </div>
+            ))}
+          </div>
+          <div
+            className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/70 to-ink/45 sm:via-ink/55 sm:to-ink/5"
+            aria-hidden
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-ink/35 to-transparent" aria-hidden />
         </div>
         <div className="absolute inset-0 flex items-center">
           <div className="mx-auto max-w-7xl px-5 sm:px-8 w-full">

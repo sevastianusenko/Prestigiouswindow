@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Jost, Open_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -9,16 +9,21 @@ import { Analytics } from "@/components/Analytics";
 import { site } from "@/lib/site";
 import { counties } from "@/lib/counties";
 
-const jost = Jost({
+// Fonts are files in the repo (variable woff2, latin). Fetching them from
+// Google at build time failed on and off, and local files keep the privacy
+// page's promise that no visit touches an outside font service.
+const jost = localFont({
+  src: "../fonts/jost-latin-wght-normal.woff2",
   variable: "--font-jost",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: "500 700",
+  display: "swap",
 });
 
-const openSans = Open_Sans({
+const openSans = localFont({
+  src: "../fonts/open-sans-latin-wght-normal.woff2",
   variable: "--font-open-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: "400 700",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
