@@ -7,7 +7,16 @@ import { ButtonLink } from "@/components/ui/Button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { TrustBar } from "@/components/TrustBar";
 import { Faq } from "@/components/ui/Faq";
-import { DoorIcon, PatioSliderIcon, FrenchDoorIcon, StormDoorIcon } from "@/components/Icons";
+import {
+  DoorIcon,
+  PatioSliderIcon,
+  FrenchDoorIcon,
+  StormDoorIcon,
+  DoubleDoorIcon,
+  BackDoorIcon,
+  SidelightDoorIcon,
+  GarageEntryIcon,
+} from "@/components/Icons";
 import { getCategoriesFor } from "@/lib/services";
 import { site } from "@/lib/site";
 import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
@@ -27,6 +36,10 @@ const typeIcons: Record<string, ComponentType> = {
   "patio-doors": PatioSliderIcon,
   "french-doors": FrenchDoorIcon,
   "storm-doors": StormDoorIcon,
+  "double-entry-doors": DoubleDoorIcon,
+  "side-and-back-doors": BackDoorIcon,
+  "sidelights-and-transoms": SidelightDoorIcon,
+  "garage-entry-doors": GarageEntryIcon,
 };
 
 const doorTypes = getCategoriesFor("doors/replacement", "type");
@@ -179,7 +192,7 @@ export default function DoorReplacementPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
           Doors, by type
         </SectionHeading>
-        <div className="mt-10 grid sm:grid-cols-2 gap-5">
+        <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {doorTypes.map((d) => {
             const Icon = typeIcons[d.slug];
             return (

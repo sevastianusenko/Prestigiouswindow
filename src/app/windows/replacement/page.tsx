@@ -7,7 +7,19 @@ import { ButtonLink } from "@/components/ui/Button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { TrustBar } from "@/components/TrustBar";
 import { Faq } from "@/components/ui/Faq";
-import { WindowIcon, CasementIcon, BayIcon, EgressIcon } from "@/components/Icons";
+import {
+  WindowIcon,
+  CasementIcon,
+  BayIcon,
+  EgressIcon,
+  SingleHungIcon,
+  SlidingWindowIcon,
+  PictureWindowIcon,
+  AwningWindowIcon,
+  GardenWindowIcon,
+  BasementWindowIcon,
+  ArchWindowIcon,
+} from "@/components/Icons";
 import { getCategoriesFor } from "@/lib/services";
 import { site } from "@/lib/site";
 import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
@@ -27,6 +39,13 @@ const typeIcons: Record<string, ComponentType> = {
   casement: CasementIcon,
   "bay-and-bow": BayIcon,
   egress: EgressIcon,
+  "single-hung": SingleHungIcon,
+  sliding: SlidingWindowIcon,
+  picture: PictureWindowIcon,
+  awning: AwningWindowIcon,
+  garden: GardenWindowIcon,
+  basement: BasementWindowIcon,
+  "custom-shapes": ArchWindowIcon,
 };
 
 const options = getCategoriesFor("windows/replacement", "type");
@@ -248,7 +267,7 @@ export default function WindowReplacementPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
           What we install
         </SectionHeading>
-        <div className="mt-10 grid sm:grid-cols-2 gap-5">
+        <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {options.map((o) => {
             const Icon = typeIcons[o.slug];
             return (

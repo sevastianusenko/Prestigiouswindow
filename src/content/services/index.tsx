@@ -31,6 +31,17 @@ import DoorsRepairLockAlignment from "./doors-repair/lock-alignment";
 import DoorsRepairSlidingDoorRollers from "./doors-repair/sliding-door-rollers";
 import DoorsRepairStickingDoors from "./doors-repair/sticking-doors";
 import DoorsRepairStormDoorHardware from "./doors-repair/storm-door-hardware";
+import WindowsReplacementSingleHung from "./windows-replacement/single-hung";
+import WindowsReplacementSliding from "./windows-replacement/sliding";
+import WindowsReplacementPicture from "./windows-replacement/picture";
+import WindowsReplacementAwning from "./windows-replacement/awning";
+import WindowsReplacementGarden from "./windows-replacement/garden";
+import WindowsReplacementBasement from "./windows-replacement/basement";
+import WindowsReplacementCustomShapes from "./windows-replacement/custom-shapes";
+import DoorsReplacementDoubleEntryDoors from "./doors-replacement/double-entry-doors";
+import DoorsReplacementSideAndBackDoors from "./doors-replacement/side-and-back-doors";
+import DoorsReplacementSidelightsAndTransoms from "./doors-replacement/sidelights-and-transoms";
+import DoorsReplacementGarageEntryDoors from "./doors-replacement/garage-entry-doors";
 
 // Keyed by "<parent>/<slug>", e.g. "windows/replacement/double-hung".
 // Every entry in src/lib/services.ts must have a key here.
@@ -67,4 +78,15 @@ export const serviceContentMap: Record<string, ComponentType> = {
   "doors/repair/sliding-door-rollers": DoorsRepairSlidingDoorRollers,
   "doors/repair/sticking-doors": DoorsRepairStickingDoors,
   "doors/repair/storm-door-hardware": DoorsRepairStormDoorHardware,
+  "windows/replacement/single-hung": WindowsReplacementSingleHung,
+  "windows/replacement/sliding": WindowsReplacementSliding,
+  "windows/replacement/picture": WindowsReplacementPicture,
+  "windows/replacement/awning": WindowsReplacementAwning,
+  "windows/replacement/garden": WindowsReplacementGarden,
+  "windows/replacement/basement": WindowsReplacementBasement,
+  "windows/replacement/custom-shapes": WindowsReplacementCustomShapes,
+  "doors/replacement/double-entry-doors": DoorsReplacementDoubleEntryDoors,
+  "doors/replacement/side-and-back-doors": DoorsReplacementSideAndBackDoors,
+  "doors/replacement/sidelights-and-transoms": DoorsReplacementSidelightsAndTransoms,
+  "doors/replacement/garage-entry-doors": DoorsReplacementGarageEntryDoors,
 };

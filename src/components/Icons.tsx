@@ -284,3 +284,114 @@ export function StarIcon() {
     </IconWrap>
   );
 }
+
+export function SingleHungIcon() {
+  return (
+    <IconWrap>
+      <rect x="12" y="6" width="32" height="44" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <line x1="12" y1="28" x2="44" y2="28" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <path d="M28 44 L28 34 M23 38 L28 33 L33 38" stroke="var(--color-ink)" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    </IconWrap>
+  );
+}
+
+export function SlidingWindowIcon() {
+  return (
+    <IconWrap>
+      <rect x="6" y="14" width="44" height="28" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <line x1="28" y1="14" x2="28" y2="42" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <path d="M33 28 L45 28 M41 24 L45 28 L41 32" stroke="var(--color-ink)" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    </IconWrap>
+  );
+}
+
+export function PictureWindowIcon() {
+  return (
+    <IconWrap>
+      <rect x="6" y="12" width="44" height="32" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <path d="M14 32 L24 20 M22 36 L36 20" stroke="var(--color-ink)" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+    </IconWrap>
+  );
+}
+
+export function AwningWindowIcon() {
+  return (
+    <IconWrap>
+      <rect x="8" y="12" width="40" height="32" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <path d="M8 12 L28 36 L48 12" stroke="var(--color-ink)" strokeWidth="2.2" fill="none" strokeLinejoin="round" />
+    </IconWrap>
+  );
+}
+
+export function GardenWindowIcon() {
+  return (
+    <IconWrap>
+      <path d="M12 18 L44 18 L50 26 L50 48 L6 48 L6 26 Z" stroke="var(--color-gold)" strokeWidth="2.5" fill="none" strokeLinejoin="round" />
+      <line x1="6" y1="26" x2="50" y2="26" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <path d="M28 44 L28 34 M28 38 C24 38 22 35 22 32 M28 36 C32 36 34 33 34 30" stroke="var(--color-ink)" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+    </IconWrap>
+  );
+}
+
+export function BasementWindowIcon() {
+  return (
+    <IconWrap>
+      <line x1="4" y1="14" x2="52" y2="14" stroke="var(--color-ink)" strokeWidth="2.2" />
+      <rect x="10" y="22" width="36" height="20" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <path d="M10 22 L28 34 L46 22" stroke="var(--color-ink)" strokeWidth="2.2" fill="none" strokeLinejoin="round" />
+    </IconWrap>
+  );
+}
+
+export function ArchWindowIcon() {
+  return (
+    <IconWrap>
+      <path d="M10 48 L10 26 A18 18 0 0 1 46 26 L46 48 Z" stroke="var(--color-gold)" strokeWidth="2.5" fill="none" strokeLinejoin="round" />
+      <line x1="10" y1="28" x2="46" y2="28" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <path d="M28 28 L28 10 M28 28 L16 15 M28 28 L40 15" stroke="var(--color-ink)" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+    </IconWrap>
+  );
+}
+
+export function DoubleDoorIcon() {
+  return (
+    <IconWrap>
+      <rect x="8" y="6" width="20" height="44" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <rect x="28" y="6" width="20" height="44" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <circle cx="24" cy="28" r="1.8" fill="var(--color-ink)" />
+      <circle cx="32" cy="28" r="1.8" fill="var(--color-ink)" />
+    </IconWrap>
+  );
+}
+
+export function BackDoorIcon() {
+  return (
+    <IconWrap>
+      <rect x="16" y="6" width="24" height="44" rx="1" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <rect x="21" y="11" width="14" height="16" stroke="var(--color-ink)" strokeWidth="2.2" />
+      <circle cx="35" cy="32" r="1.8" fill="var(--color-ink)" />
+    </IconWrap>
+  );
+}
+
+export function SidelightDoorIcon() {
+  return (
+    <IconWrap>
+      <rect x="6" y="6" width="44" height="8" stroke="var(--color-ink)" strokeWidth="2.2" />
+      <rect x="18" y="14" width="20" height="36" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <rect x="6" y="14" width="8" height="36" stroke="var(--color-ink)" strokeWidth="2.2" />
+      <rect x="42" y="14" width="8" height="36" stroke="var(--color-ink)" strokeWidth="2.2" />
+      <circle cx="34" cy="32" r="1.8" fill="var(--color-ink)" />
+    </IconWrap>
+  );
+}
+
+export function GarageEntryIcon() {
+  return (
+    <IconWrap>
+      <rect x="16" y="6" width="24" height="44" rx="1" stroke="var(--color-gold)" strokeWidth="2.5" />
+      <circle cx="35" cy="28" r="1.8" fill="var(--color-ink)" />
+      <path d="M28 16 C31 20 33 22 33 26 A5 5 0 0 1 23 26 C23 23 25 22 26 19 C27 20 27.5 21 28 22 Z" stroke="var(--color-ink)" strokeWidth="2.2" fill="none" strokeLinejoin="round" />
+    </IconWrap>
+  );
+}

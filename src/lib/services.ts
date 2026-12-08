@@ -115,6 +115,26 @@ const PHOTO = {
     src: "/photos/window-framed-wall-new-build.jpg",
     alt: "Large fixed windows and a slider set into a framed exterior wall during construction",
   },
+  modernBasement: {
+    src: "/photos/window-modern-house-2.jpg",
+    alt: "A two-story house with low basement windows set just above the ground under the main floor windows",
+  },
+  greenShutters: {
+    src: "/photos/window-green-shutters.jpg",
+    alt: "A stucco Tudor-style house with green shutters and steep gables",
+  },
+  doubleDoors: {
+    src: "/photos/door-iford-manor.jpg",
+    alt: "A pair of blue paneled entry doors with glass in the upper half, set in a stone surround",
+  },
+  transomDoor: {
+    src: "/photos/door-waverly.jpg",
+    alt: "A paneled wood front door with a decorative transom above it, on a brick rowhouse",
+  },
+  fullLiteDoor: {
+    src: "/photos/door-black-hardware.jpg",
+    alt: "A white full-glass exterior door set in a stucco wall beside a patio",
+  },
 } as const;
 
 export const serviceCategories: ServiceCategory[] = [
@@ -174,6 +194,105 @@ export const serviceCategories: ServiceCategory[] = [
       "Egress window installation in Lancaster County, PA. Code-sized clear openings, window wells, and larger openings cut where the old one won't pass.",
     heroImage: PHOTO.roughOpening.src,
     heroAlt: PHOTO.roughOpening.alt,
+  },
+
+  {
+    slug: "single-hung",
+    parent: "windows/replacement",
+    group: "type",
+    name: "Single-hung",
+    cardDetail:
+      "Only the bottom sash moves. Fewer parts and a lower price. Best on a first floor.",
+    h1: "Single-hung window replacement",
+    dek: "Looks like a double-hung from the street. The top sash is fixed, so there is less to wear out and less to pay for.",
+    description:
+      "Single-hung window replacement in Lancaster County, PA. Fixed top sash, lower cost, and where it fits better than a double-hung.",
+    heroImage: PHOTO.finishedExterior.src,
+    heroAlt: PHOTO.finishedExterior.alt,
+  },
+  {
+    slug: "sliding",
+    parent: "windows/replacement",
+    group: "type",
+    name: "Sliding",
+    cardDetail:
+      "Rolls sideways on a track. Made for openings that are wider than they are tall.",
+    h1: "Sliding window replacement",
+    dek: "The simplest window that opens. One sash rolls past the other, with no crank and no balances.",
+    description:
+      "Sliding window replacement in Lancaster County, PA. Two and three-lite sliders, set dead level so they roll easy and drain right.",
+    heroImage: PHOTO.modernHouse.src,
+    heroAlt: PHOTO.modernHouse.alt,
+  },
+  {
+    slug: "picture",
+    parent: "windows/replacement",
+    group: "type",
+    name: "Picture",
+    cardDetail:
+      "Fixed glass that doesn't open. The clearest view and the tightest seal of any window.",
+    h1: "Picture window replacement",
+    dek: "One sealed pane in a frame and nothing that moves. Usually paired with a window beside it that opens for air.",
+    description:
+      "Picture window replacement in Lancaster County, PA. Large fixed glass, tempered where code calls for it, paired with windows that open.",
+    heroImage: PHOTO.windowFramedWall.src,
+    heroAlt: PHOTO.windowFramedWall.alt,
+  },
+  {
+    slug: "awning",
+    parent: "windows/replacement",
+    group: "type",
+    name: "Awning",
+    cardDetail:
+      "Hinged at the top, swings out at the bottom. Can stay open in a light rain.",
+    h1: "Awning window replacement",
+    dek: "A crank-out window hinged at the top. It suits bathrooms, basements and the spot under a big fixed pane.",
+    description:
+      "Awning window replacement in Lancaster County, PA. Top-hinged crank-out windows for bathrooms, kitchens, basements and under fixed glass.",
+    heroImage: PHOTO.knightWood.src,
+    heroAlt: PHOTO.knightWood.alt,
+  },
+  {
+    slug: "garden",
+    parent: "windows/replacement",
+    group: "type",
+    name: "Garden",
+    cardDetail:
+      "A glass box that projects over the kitchen sink, with shelves for plants.",
+    h1: "Garden window installation",
+    dek: "A small glass box that hangs off the wall, most often over a kitchen sink. Made to order for the opening.",
+    description:
+      "Garden window installation in Lancaster County, PA. Made to fit the opening, supported from below and flashed at the top like a small roof.",
+    heroImage: PHOTO.greenShutters.src,
+    heroAlt: PHOTO.greenShutters.alt,
+  },
+  {
+    slug: "basement",
+    parent: "windows/replacement",
+    group: "type",
+    name: "Basement",
+    cardDetail:
+      "Old steel frames cut out, vinyl hoppers or sliders set in. Often a one day job.",
+    h1: "Basement window replacement",
+    dek: "Rusted steel frames and single pane glass come out. Sealed vinyl windows go in, usually a whole basement in a day.",
+    description:
+      "Basement window replacement in Lancaster County, PA. Rusted steel frames cut out, vinyl hopper or slider windows set in block, concrete or stone.",
+    heroImage: PHOTO.modernBasement.src,
+    heroAlt: PHOTO.modernBasement.alt,
+  },
+  {
+    slug: "custom-shapes",
+    parent: "windows/replacement",
+    group: "type",
+    name: "Arched & custom shapes",
+    cardDetail:
+      "Half-rounds, gable triangles, octagons. Built to order from a template of your opening.",
+    h1: "Arched and custom shape windows",
+    dek: "Half-rounds, quarter-rounds, gable triangles and octagons. Each one is built for a single opening and can't be sent back.",
+    description:
+      "Arched and custom shape window replacement in Lancaster County, PA. Half-rounds, gable shapes and octagons measured by template and built to order.",
+    heroImage: PHOTO.windowGableTrusses.src,
+    heroAlt: PHOTO.windowGableTrusses.alt,
   },
 
   // ---------- WINDOWS / REPLACEMENT — materials ----------
@@ -288,6 +407,63 @@ export const serviceCategories: ServiceCategory[] = [
       "Storm door installation in Lancaster County, PA. Full-view and ventilating storm doors sized to your entry opening, with closers set properly.",
     heroImage: PHOTO.blackHardware.src,
     heroAlt: PHOTO.blackHardware.alt,
+  },
+
+  {
+    slug: "double-entry-doors",
+    parent: "doors/replacement",
+    group: "type",
+    name: "Double entry doors",
+    cardDetail:
+      "A pair of front doors in one frame. The middle joint and the sill are what we get right.",
+    h1: "Double entry door replacement",
+    dek: "Two front doors that meet in the middle of one frame. The hardest entry door to keep tight, so the install matters most.",
+    description:
+      "Double entry door replacement in Lancaster County, PA. Front door pairs with solid bolts, multipoint locks and a fully supported sill.",
+    heroImage: PHOTO.doubleDoors.src,
+    heroAlt: PHOTO.doubleDoors.alt,
+  },
+  {
+    slug: "side-and-back-doors",
+    parent: "doors/replacement",
+    group: "type",
+    name: "Side & back doors",
+    cardDetail:
+      "The door that takes the daily traffic and the weather. Rot-proof frame bottoms, real locks.",
+    h1: "Side and back door replacement",
+    dek: "The door your family uses ten times a day. It wears out first, and it wears out from the bottom of the frame up.",
+    description:
+      "Side and back door replacement in Lancaster County, PA. Prehung steel and fiberglass doors, rot-proof frame bottoms, sill pans and solid locks.",
+    heroImage: PHOTO.fullLiteDoor.src,
+    heroAlt: PHOTO.fullLiteDoor.alt,
+  },
+  {
+    slug: "sidelights-and-transoms",
+    parent: "doors/replacement",
+    group: "type",
+    name: "Sidelights & transoms",
+    cardDetail:
+      "Glass beside and above the door. Usually replaced with the door as one unit.",
+    h1: "Entry doors with sidelights and transoms",
+    dek: "The door, the glass beside it and the glass above it are built as one frame. We help you decide what to replace.",
+    description:
+      "Entry doors with sidelights and transoms in Lancaster County, PA. Full unit replacement, tempered and privacy glass, rot-proof mullion bottoms.",
+    heroImage: PHOTO.transomDoor.src,
+    heroAlt: PHOTO.transomDoor.alt,
+  },
+  {
+    slug: "garage-entry-doors",
+    parent: "doors/replacement",
+    group: "type",
+    name: "Garage-to-house doors",
+    cardDetail:
+      "Has to be solid wood, solid steel or 20 minute fire rated. Many aren't.",
+    h1: "Garage entry door replacement",
+    dek: "The door between the garage and the house has a fire rule. A hollow door or one with a pet flap doesn't meet it.",
+    description:
+      "Garage entry door replacement in Lancaster County, PA. 20 minute fire rated doors with spring hinges and a tight seal against garage fumes.",
+    heroImage: PHOTO.hinge.src,
+    heroAlt: PHOTO.hinge.alt,
   },
 
   // ---------- DOORS / REPLACEMENT — materials ----------

@@ -67,7 +67,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "cracked-window-glass-repair-cost",
-    services: ["windows/repair/cracked-glass", "doors/repair/door-glass"],
+    services: ["windows/repair/cracked-glass", "doors/repair/door-glass", "doors/replacement/sidelights-and-transoms"],
     title: "Cracked Window Glass: What It Actually Costs to Fix, and How Fast",
     seoTitle: "Cracked Window Glass: What It Costs to Fix, and How Fast",
     dek: "A straight answer on price and timeline, plus how to tell a pane swap from a full replacement.",
@@ -86,7 +86,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "window-cost-guide",
-    services: ["windows/replacement/vinyl", "windows/replacement/fiberglass", "windows/replacement/wood-clad", "windows/replacement/double-hung"],
+    services: ["windows/replacement/vinyl", "windows/replacement/fiberglass", "windows/replacement/wood-clad", "windows/replacement/double-hung", "windows/replacement/single-hung", "windows/replacement/picture"],
     title: "What Windows Actually Cost: A Straight Answer for Budget-Conscious Homeowners",
     seoTitle: "What Windows Actually Cost: A Straight Answer",
     dek: "Real ranges, the variables that move them, and why nobody serious quotes a number over the phone.",
@@ -133,7 +133,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "basement-window-installation-repair",
-    services: ["windows/replacement/egress"],
+    services: ["windows/replacement/egress", "windows/replacement/basement"],
     title: "Basement Windows: Installation, Repair, and Window Well Replacement",
     seoTitle: "Basement Windows: Installation, Repair, and Window Wells",
     dek: "Egress code, window wells, and the difference a bedroom makes.",
@@ -152,7 +152,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "window-screens-casings-small-jobs",
-    services: ["windows/repair/screens", "windows/repair/rollers-and-tracks"],
+    services: ["windows/repair/screens", "windows/repair/rollers-and-tracks", "windows/replacement/sliding"],
     title: "Window Screens, Casings, and the Small Jobs Bigger Companies Skip",
     seoTitle: "Window Screens, Casings, and Other Small Window Jobs",
     dek: "Not every window problem needs a whole new window. Some of them just need someone willing to show up.",
@@ -185,7 +185,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "gas-filled-window-panes-explained",
-    services: ["windows/repair/gas-fill", "windows/repair/fogged-glass"],
+    services: ["windows/repair/gas-fill", "windows/repair/fogged-glass", "windows/replacement/picture"],
     title: "Gas-Filled Window Panes: What \"Gas Window Repair\" Actually Means",
     seoTitle: "Gas-Filled Window Panes: What Gas Window Repair Means",
     dek: "Argon, krypton, and the quiet reason a modern window outperforms an old one.",
@@ -200,7 +200,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "attic-window-replacement",
-    services: ["windows/replacement/casement", "windows/replacement/double-hung"],
+    services: ["windows/replacement/casement", "windows/replacement/double-hung", "windows/replacement/custom-shapes"],
     title: "Attic Windows: When Replacement Actually Makes Sense",
     dek: "Ventilation, heat, and the header question that doesn't come up in any other room.",
     description:
@@ -214,7 +214,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "choosing-a-window-door-contractor",
-    services: [],
+    services: ["doors/replacement/garage-entry-doors"],
     title: "How to Choose a Window and Door Contractor in Lancaster County",
     seoTitle: "How to Choose a Window Contractor in Lancaster County",
     dek: "Registration, reviews, who actually does the install, and the pressure tactics worth walking away from.",
@@ -232,7 +232,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "window-condensation-ice-inside-winter",
-    services: ["windows/repair/fogged-glass", "windows/repair/weatherstripping", "windows/repair/storm-windows"],
+    services: ["windows/repair/fogged-glass", "windows/repair/weatherstripping", "windows/repair/storm-windows", "windows/replacement/garden"],
     title: "Condensation and Ice on the Inside of Windows: What It Means",
     dek: "Where the water sits tells you whether it's the house, the window, or both.",
     description:
@@ -267,7 +267,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "entry-door-materials-steel-fiberglass-wood",
-    services: ["doors/replacement/fiberglass-doors", "doors/replacement/steel-doors", "doors/replacement/wood-doors", "doors/replacement/entry-doors", "doors/repair/jamb-rot"],
+    services: ["doors/replacement/fiberglass-doors", "doors/replacement/steel-doors", "doors/replacement/wood-doors", "doors/replacement/entry-doors", "doors/repair/jamb-rot", "doors/replacement/side-and-back-doors", "doors/replacement/double-entry-doors"],
     title: "Steel vs. Fiberglass vs. Wood Entry Doors: Which Holds Up Best?",
     seoTitle: "Steel vs. Fiberglass vs. Wood Entry Doors: Which Lasts?",
     dek: "How the three compare after a few Pennsylvania winters, and why the frame matters as much as the slab.",
@@ -298,7 +298,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "insert-vs-full-frame-window-replacement",
-    services: ["windows/replacement/double-hung", "windows/replacement/casement", "windows/replacement/bay-and-bow"],
+    services: ["windows/replacement/double-hung", "windows/replacement/casement", "windows/replacement/bay-and-bow", "windows/replacement/awning", "windows/replacement/single-hung"],
     title: "Insert vs. Full-Frame Window Replacement: Which Does Your House Need?",
     seoTitle: "Insert vs. Full-Frame Window Replacement: Which One?",
     dek: "Why two quotes for the same windows can be so far apart, and how to tell which method fits each opening.",
@@ -385,7 +385,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "french-doors-gap-in-the-middle",
-    services: ["doors/repair/french-door-alignment"],
+    services: ["doors/repair/french-door-alignment", "doors/replacement/double-entry-doors"],
     title: "French Doors Not Closing Evenly? Read the Gap in the Middle",
     dek: "The shape of the gap tells you which door moved. Check the bolts first.",
     description:
@@ -398,7 +398,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "find-draft-around-front-door",
-    services: ["doors/repair/door-weatherstripping"],
+    services: ["doors/repair/door-weatherstripping", "doors/replacement/side-and-back-doors"],
     title: "How to Find a Draft Around Your Front Door in Ten Minutes",
     dek: "A flashlight and a dollar bill find most leaks. Most fixes are cheap parts.",
     description:
