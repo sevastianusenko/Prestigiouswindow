@@ -132,7 +132,7 @@ const included = [
   {
     name: "Caulk lines you'd look at twice",
     detail:
-      "Customers bring this up in reviews unprompted, which is a strange thing to be known for and also exactly the point.",
+      "Straight, even, and wiped clean. It's a strange thing to want to be known for and also exactly the point.",
   },
   {
     name: "Cleanup and a walkthrough",

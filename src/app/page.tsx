@@ -80,12 +80,12 @@ const reasons = [
   {
     icon: "/icons/gold-crew.png",
     title: "Real crew, not subcontractors",
-    body: "Reviews name our actual installers because they're the same people who show up every time, not a rotating cast of subs.",
+    body: "The people who measure your job are the same people who show up to install it, not a rotating cast of subs.",
   },
   {
     icon: "/icons/gold-detail.png",
     title: "The kind of detail people notice",
-    body: "Customers bring up things like clean caulk lines without being asked. That's not an accident, it's the standard.",
+    body: "Clean caulk lines, a proper cleanup, and a final walkthrough with you. That's not an accident, it's the standard.",
   },
   {
     icon: "/icons/gold-repeat.png",
@@ -94,38 +94,14 @@ const reasons = [
   },
   {
     icon: "/icons/gold-star.png",
-    title: "Five stars, unedited",
-    body: "Every review on our Google profile is five stars. We don't write them and we don't hide the bad ones, because there aren't any yet.",
-  },
-];
-
-
-const reviews = [
-  {
-    name: "Nicholas Obert",
-    time: "5 months ago",
-    text: "From the windows to the doors to the amazing siding and shutters, Tim and his guy's work is absolutely prestigious. Me and my wife couldn't be happier with everything that has been done to make our house a new home.",
-  },
-  {
-    name: "Lois Domanico",
-    time: "4 weeks ago",
-    text: "I just had a new slider door installed and I am so thrilled with the way it turned out. Vlad and Nick were my installers and they did an excellent job. They were friendly, very neat, and paid attention to the small details like the caulking.",
-  },
-  {
-    name: "Lou Sala",
-    time: "1 month ago",
-    text: "After Tim installed new windows and sliders at my home, I used Prestigious Home again on two complete bathroom remodels at my mother's condo and couldn't be happier. As a second time customer, I knew there wouldn't be an issue using him again.",
-  },
-  {
-    name: "Broken Wheel",
-    time: "4 months ago",
-    text: "Tim and his crew have gone above and beyond for me. I couldn't be happier.",
+    title: "A new name in Lancaster County",
+    body: "Our Google reviews will appear here as local customers post them.",
   },
 ];
 
 const products = [
   {
-    label: "Doors first: shorter cycle, less contested market",
+    label: "Entry, patio and storm doors, replaced or repaired",
     title: "Doors",
     body: "A door gets used more than almost anything else in a house: opened, slammed, leaned on, left in the sun. Entry, patio, sliding, and storm doors, fitted so they still close right in five years.",
     image: "/photos/door-glass-decorative.jpg",
@@ -430,36 +406,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
-      <section className="bg-ink py-20 sm:py-28">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <Eyebrow>What people say</Eyebrow>
-          <SectionHeading as="h2" className="text-3xl sm:text-4xl text-white max-w-2xl">
-            Real reviews, straight from Google
-          </SectionHeading>
-          <div className="mt-12 grid sm:grid-cols-2 gap-6">
-            {reviews.map((r, i) => (
-              <div
-                key={r.name}
-                className="reveal-item"
-                style={{ transitionDelay: `${i * 90}ms` }}
-              >
-                <div className="h-full rounded-lg border border-white/15 bg-white/5 p-6 sm:p-8 transition-[transform,border-color,background-color] duration-300 ease-out hover:-translate-y-1 hover:border-white/35 hover:bg-white/[0.07]">
-                  <span className="text-gold tracking-wide" aria-hidden>
-                    ★★★★★
-                  </span>
-                  <p className="mt-4 text-white/85 text-sm leading-relaxed">
-                    &quot;{r.text}&quot;
-                  </p>
-                  <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-white/50">
-                    {r.name} · {r.time}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Divider className="max-w-7xl mx-auto" />
 
       {/* SERVICE AREA TEASER */}
       <section className="mx-auto max-w-7xl px-5 sm:px-8 py-20 sm:py-28">
