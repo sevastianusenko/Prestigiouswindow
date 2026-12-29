@@ -32,10 +32,10 @@ function Block({ title, children }: { title: string; children: ReactNode }) {
 
 function LinkList({ links }: { links: { href: string; label: string }[] }) {
   return (
-    <ul className="space-y-2 text-sm">
+    <ul className="space-y-2 text-base">
       {links.map((l) => (
         <li key={l.href}>
-          <Link href={l.href} className="text-ink/75 hover:text-gold underline-offset-4 hover:underline">
+          <Link href={l.href} className="text-body hover:text-gold underline-offset-4 hover:underline">
             {l.label}
           </Link>
         </li>
@@ -51,7 +51,7 @@ export default function SitemapPage() {
       <SectionHeading as="h1" className="text-4xl sm:text-5xl">
         Everything on this site, in one list.
       </SectionHeading>
-      <p className="mt-6 text-lg text-ink/75 max-w-2xl">
+      <p className="mt-6 text-lg text-body max-w-2xl">
         If you came looking for something specific and the menu didn&apos;t have
         it, it&apos;s almost certainly here. There&apos;s also an{" "}
         <a
@@ -68,7 +68,7 @@ export default function SitemapPage() {
           <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
             {SERVICE_PARENTS.map((parent) => (
               <div key={parent}>
-                <h3 className="font-sans text-xs tracking-[0.2em] uppercase text-gold mb-4">
+                <h3 className="font-sans text-[13px] tracking-[0.2em] uppercase text-gold mb-4">
                   <Link href={`/${parent}`} className="hover:text-ink">
                     {PARENT_LABEL[parent]}
                   </Link>
@@ -94,7 +94,7 @@ export default function SitemapPage() {
         </Block>
 
         <Block title="Where we work">
-          <p className="text-sm text-ink/60 mb-6">
+          <p className="text-base text-body mb-6">
             Based in {site.baseTown}, working across {site.serviceCounty} and the
             counties next to it.
           </p>
@@ -102,7 +102,7 @@ export default function SitemapPage() {
           <div className="mt-8 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
             {counties.map((county) => (
               <div key={county.slug}>
-                <h3 className="font-sans text-xs tracking-[0.2em] uppercase text-gold mb-4">
+                <h3 className="font-sans text-[13px] tracking-[0.2em] uppercase text-gold mb-4">
                   <Link href={`/service-area/county/${county.slug}`} className="hover:text-ink">
                     {county.name}
                   </Link>

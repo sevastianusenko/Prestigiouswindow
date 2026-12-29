@@ -17,13 +17,13 @@ export default function PrivacyPage() {
       <SectionHeading as="h1" className="text-4xl sm:text-5xl">
         What we do with your information.
       </SectionHeading>
-      <p className="mt-4 font-sans text-sm text-ink/50">
+      <p className="mt-4 font-sans text-base text-muted">
         Effective {LEGAL_EFFECTIVE_DATE}
       </p>
 
       <div className="mt-10 rounded-lg border border-line bg-fog p-6 sm:p-8">
         <h2 className="font-display text-xl font-bold text-ink">The short version</h2>
-        <p className="mt-3 text-sm text-ink/75">
+        <p className="mt-3 text-base text-body">
           We collect what you tell us when you ask for a quote, and we use it to
           get back to you about the work. This website sets no cookies and runs
           no advertising trackers. We count visits without cookies and without

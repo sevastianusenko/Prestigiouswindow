@@ -30,7 +30,7 @@ export function RelatedPosts({
               <span className="font-display text-lg font-semibold leading-snug group-hover:text-gold transition-colors">
                 {p.title}
               </span>
-              <p className="mt-3 text-sm text-ink/65">{p.dek}</p>
+              <p className="mt-3 text-base text-body">{p.dek}</p>
             </Link>
           </li>
         ))}

@@ -173,7 +173,7 @@ export default function WindowRepairPage() {
           <SectionHeading as="h1" className="text-4xl sm:text-5xl">
             Most window problems aren&apos;t window replacements.
           </SectionHeading>
-          <p className="mt-6 text-lg text-ink/75 max-w-lg">
+          <p className="mt-6 text-lg text-body max-w-lg">
             Fogged glass, a stuck sash, a draft you can feel with your hand: most of
             what sends people looking for &quot;replacement windows&quot; is
             actually a repair. We tell you which one it is before we quote either.
@@ -215,15 +215,15 @@ export default function WindowRepairPage() {
                 {r.name}
               </h3>
               <div>
-                <p className="text-ink/70 text-sm">{r.detail}</p>
-                <span className="mt-2 inline-block text-sm font-semibold text-gold">
+                <p className="text-body text-base">{r.detail}</p>
+                <span className="mt-2 inline-block text-base font-semibold text-gold">
                   How we fix it →
                 </span>
               </div>
             </Link>
           ))}
         </div>
-        <p className="mt-8 text-sm text-ink/60 max-w-2xl">
+        <p className="mt-8 text-base text-body max-w-2xl">
           Frame rotted through, or you&apos;re updating several windows at once?{" "}
           <Link href="/windows/replacement" className="text-gold underline underline-offset-4">
             That&apos;s a replacement job
@@ -251,7 +251,7 @@ export default function WindowRepairPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
           What we&apos;re repairing changes how we repair it
         </SectionHeading>
-        <p className="mt-4 max-w-2xl text-ink/70">
+        <p className="mt-4 max-w-2xl text-body">
           Glass and hardware behave differently depending on the frame material, so
           the repair approach isn&apos;t identical across a house with a mixed
           window history.
@@ -260,7 +260,7 @@ export default function WindowRepairPage() {
           {materials.map((m) => (
             <div key={m.name} className="rounded-lg border border-line bg-paper p-6 sm:p-8">
               <h3 className="font-display text-xl font-semibold">{m.name}</h3>
-              <p className="mt-2 text-sm text-ink/70">{m.detail}</p>
+              <p className="mt-2 text-base text-body">{m.detail}</p>
             </div>
           ))}
         </div>
@@ -278,7 +278,7 @@ export default function WindowRepairPage() {
             {process.map((step) => (
               <div key={step.n} className="border-t border-line pt-5">
                 <dt className="text-gold font-display font-bold text-2xl">{step.n}</dt>
-                <dd className="mt-2 text-sm text-ink/70">{step.text}</dd>
+                <dd className="mt-2 text-base text-body">{step.text}</dd>
               </div>
             ))}
           </dl>
@@ -291,7 +291,7 @@ export default function WindowRepairPage() {
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
             The parts of a repair nobody quotes, but everybody notices
           </SectionHeading>
-          <p className="mt-4 max-w-xl text-ink/70">
+          <p className="mt-4 max-w-xl text-body">
             The fix itself is usually the short part of the visit. These are the
             rest of it.
           </p>
@@ -299,7 +299,7 @@ export default function WindowRepairPage() {
             {included.map((item) => (
               <div key={item.name} className="py-5">
                 <h3 className="font-display text-lg font-semibold text-ink">{item.name}</h3>
-                <p className="mt-2 text-sm text-ink/70 max-w-xl">{item.detail}</p>
+                <p className="mt-2 text-base text-body max-w-xl">{item.detail}</p>
               </div>
             ))}
           </div>
@@ -322,7 +322,7 @@ export default function WindowRepairPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-2xl">
           When we&apos;ll tell you to replace instead
         </SectionHeading>
-        <p className="mt-5 text-ink/70 max-w-2xl">
+        <p className="mt-5 text-body max-w-2xl">
           We do both jobs, so there&apos;s no reason for us to stretch a repair
           that won&apos;t hold. There are a few situations where we&apos;ll say
           plainly that repair is throwing money at a window that&apos;s already
@@ -333,7 +333,7 @@ export default function WindowRepairPage() {
           at four or five failed seals in the same room and the units are all the
           same age.
         </p>
-        <p className="mt-4 text-ink/70 max-w-2xl">
+        <p className="mt-4 text-body max-w-2xl">
           Two or three individual repairs across a house is normal maintenance.
           Two or three on the same window inside a year is usually the window
           telling you something.
@@ -349,7 +349,7 @@ export default function WindowRepairPage() {
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-md">
             If the window is original to the house, repair is often the better call.
           </SectionHeading>
-          <p className="mt-5 text-ink/70 max-w-md">
+          <p className="mt-5 text-body max-w-md">
             Original wood sashes on an older Lancaster County home are frequently
             better built than a big-box replacement unit. The wood is usually
             old-growth and denser than what&apos;s sold today. Where it makes sense,
@@ -382,7 +382,7 @@ export default function WindowRepairPage() {
       <WhereWeWork service="Window repair" />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8 pb-20">
-        <p className="text-xs text-ink/50">{site.license} · {site.serviceCounty}</p>
+        <p className="text-sm text-muted">{site.license} · {site.serviceCounty}</p>
       </div>
     </>
   );

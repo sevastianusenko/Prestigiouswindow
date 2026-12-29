@@ -23,7 +23,7 @@ export function Faq({ items }: { items: FaqItem[] }) {
       {items.map((item) => (
         <div key={item.q} className="py-6">
           <h3 className="font-display text-lg font-semibold text-ink">{item.q}</h3>
-          <p className="mt-2 text-sm text-ink/70 max-w-2xl leading-relaxed">{item.a}</p>
+          <p className="mt-2 text-base text-body max-w-2xl leading-relaxed">{item.a}</p>
         </div>
       ))}
       <script

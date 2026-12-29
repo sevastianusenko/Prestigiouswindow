@@ -24,7 +24,7 @@ export default function Error({
       <SectionHeading as="h1" className="text-4xl sm:text-5xl">
         That didn&apos;t load properly.
       </SectionHeading>
-      <p className="mt-6 text-lg text-ink/75">
+      <p className="mt-6 text-lg text-body">
         This one is on us, not on you. Try loading it again, and if it still
         won&apos;t behave, call {site.phoneDisplay} and we will sort out whatever
         you needed the old fashioned way.
@@ -33,26 +33,26 @@ export default function Error({
       <div className="mt-10 flex flex-wrap gap-4">
         <button
           onClick={reset}
-          className="rounded-full bg-ink text-white px-6 py-3 text-xs font-semibold tracking-[0.15em] uppercase hover:bg-gold hover:text-ink transition-colors"
+          className="rounded-full bg-ink text-white px-6 py-3 text-base font-semibold hover:bg-gold hover:text-ink transition-colors"
         >
           Try again
         </button>
         <Link
           href="/"
-          className="rounded-full border-2 border-ink px-6 py-3 text-xs font-semibold tracking-[0.15em] uppercase hover:border-gold hover:text-gold transition-colors"
+          className="rounded-full border-2 border-ink px-6 py-3 text-base font-semibold hover:border-gold hover:text-gold transition-colors"
         >
           Back to the homepage
         </Link>
         <a
           href={site.phoneHref}
-          className="rounded-full border-2 border-ink px-6 py-3 text-xs font-semibold tracking-[0.15em] uppercase hover:border-gold hover:text-gold transition-colors"
+          className="rounded-full border-2 border-ink px-6 py-3 text-base font-semibold hover:border-gold hover:text-gold transition-colors"
         >
           Call {site.phoneDisplay}
         </a>
       </div>
 
       {error.digest && (
-        <p className="mt-10 font-sans text-xs text-ink/40">
+        <p className="mt-10 font-sans text-sm text-muted">
           Reference: {error.digest}
         </p>
       )}

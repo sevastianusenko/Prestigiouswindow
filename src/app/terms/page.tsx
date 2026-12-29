@@ -17,13 +17,13 @@ export default function TermsPage() {
       <SectionHeading as="h1" className="text-4xl sm:text-5xl">
         The rules that come with this website.
       </SectionHeading>
-      <p className="mt-4 font-sans text-sm text-ink/50">
+      <p className="mt-4 font-sans text-base text-muted">
         Effective {LEGAL_EFFECTIVE_DATE}
       </p>
 
       <div className="mt-10 rounded-lg border border-line bg-fog p-6 sm:p-8">
         <h2 className="font-display text-xl font-bold text-ink">The short version</h2>
-        <p className="mt-3 text-sm text-ink/75">
+        <p className="mt-3 text-base text-body">
           This website explains what we do and offers general guidance about
           windows and doors. It is not a diagnosis of your particular house, and
           nothing on it is a binding offer. Actual work is agreed in a separate

@@ -17,22 +17,22 @@ export default function ContactPage() {
         <SectionHeading as="h1" className="text-4xl sm:text-5xl">
           Tell us what&apos;s going on.
         </SectionHeading>
-        <p className="mt-6 text-lg text-ink/75 max-w-md">
+        <p className="mt-6 text-lg text-body max-w-md">
           Fill this out or call directly. Either way, you&apos;ll hear from someone
           who actually does the work, not a call center reading a script.
         </p>
 
-        <div className="mt-10 space-y-5 font-sans text-sm">
+        <div className="mt-10 space-y-5 font-sans text-base">
           <div className="flex gap-4 border-t border-line pt-4">
-            <span className="text-gold w-16 shrink-0">Phone</span>
+            <span className="text-gold w-20 shrink-0">Phone</span>
             <a href={site.phoneHref} className="hover:text-gold">{site.phoneDisplay}</a>
           </div>
           <div className="flex gap-4 border-t border-line pt-4">
-            <span className="text-gold w-16 shrink-0">Email</span>
+            <span className="text-gold w-20 shrink-0">Email</span>
             <a href={`mailto:${site.email}`} className="hover:text-gold break-all">{site.email}</a>
           </div>
           <div className="flex gap-4 border-t border-line pt-4">
-            <span className="text-gold w-16 shrink-0">Address</span>
+            <span className="text-gold w-20 shrink-0">Address</span>
             <a
               href={site.social.google}
               target="_blank"
@@ -45,17 +45,19 @@ export default function ContactPage() {
             </a>
           </div>
           <div className="flex gap-4 border-t border-line pt-4">
-            <span className="text-gold w-16 shrink-0">Hours</span>
+            <span className="text-gold w-20 shrink-0">Hours</span>
             <span>{site.hoursDisplay}, closed Sunday</span>
           </div>
           <div className="flex gap-4 border-t border-line pt-4 border-b pb-4">
-            <span className="text-gold w-16 shrink-0">Area</span>
+            <span className="text-gold w-20 shrink-0">Area</span>
             <span>{site.serviceCounty} and five neighboring counties</span>
           </div>
         </div>
       </div>
 
-      <QuoteForm />
+      <div id="estimate" className="scroll-mt-24">
+        <QuoteForm />
+      </div>
     </section>
   );
 }

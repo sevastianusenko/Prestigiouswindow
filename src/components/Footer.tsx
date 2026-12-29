@@ -7,17 +7,17 @@ import { site } from "@/lib/site";
 export function Footer() {
   return (
     <footer className="bg-ink text-white mt-24">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8 py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8 py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-[1fr_0.9fr_0.8fr_1.3fr] lg:gap-8 xl:gap-12">
         <div>
           <Logo className="h-14" />
-          <p className="mt-4 text-sm text-white/70 max-w-xs">
+          <p className="mt-4 text-base text-white/80 max-w-xs">
             Windows &amp; doors, replaced and repaired, in {site.serviceCounty}. Licensed,
             insured, and based in {site.baseTown}.
           </p>
         </div>
 
         <div>
-          <h3 className="font-sans text-xs tracking-[0.2em] uppercase text-gold mb-4">
+          <h3 className="font-sans text-[13px] tracking-[0.18em] uppercase text-gold mb-4">
             Services
           </h3>
           <ul className="space-y-2 text-sm text-white/80">
@@ -31,7 +31,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="font-sans text-xs tracking-[0.2em] uppercase text-gold mb-4">
+          <h3 className="font-sans text-[13px] tracking-[0.18em] uppercase text-gold mb-4">
             Service Area
           </h3>
           <ul className="space-y-2 text-sm text-white/80">
@@ -46,7 +46,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="font-sans text-xs tracking-[0.2em] uppercase text-gold mb-4">
+          <h3 className="font-sans text-[13px] tracking-[0.18em] uppercase text-gold mb-4">
             Contact
           </h3>
           <ul className="space-y-2 text-sm text-white/80">
@@ -57,7 +57,7 @@ export function Footer() {
                 href={site.social.google}
                 target="_blank"
                 rel="noopener"
-                className="text-white/60 hover:text-gold"
+                className="text-white/80 hover:text-gold"
                 title="Open in Google Maps"
               >
                 {site.address.street}
@@ -65,8 +65,8 @@ export function Footer() {
                 {site.address.city}, {site.address.region} {site.address.zip}
               </a>
             </li>
-            <li className="text-white/60">{site.hoursDisplay}</li>
-            <li className="text-white/60">
+            <li className="text-white/80">{site.hoursDisplay}</li>
+            <li className="text-white/80">
               <a href={site.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-gold">
                 {site.license}
               </a>
@@ -77,15 +77,15 @@ export function Footer() {
           </div>
           <Link
             href="/contact"
-            className="inline-block mt-4 rounded-full border-2 border-gold text-gold px-5 py-2.5 text-sm font-semibold hover:bg-gold hover:text-ink transition-colors"
+            className="inline-block mt-5 rounded-full border-2 border-white bg-white px-6 py-2.5 text-base font-semibold text-ink hover:border-gold-bright hover:bg-gold-bright transition-colors"
           >
             Get a Free Estimate
           </Link>
         </div>
       </div>
 
-      <div className="border-t border-white/15">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8 py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-white/50">
+      <div className="border-t border-white/15 max-lg:pb-20">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-white/75">
           <p>© {new Date().getFullYear()} {site.name}. {site.license}.</p>
           <nav className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <Link href="/privacy" className="hover:text-gold">Privacy</Link>

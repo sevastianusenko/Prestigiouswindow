@@ -9,6 +9,9 @@
   --color-gold-bright: #c6a05c;
   --color-gold-deep: #86642a;
   --color-line: #d8d6cf;
+  /* Reading text and small print. Homeowners here are often past 50. */
+  --color-body: #444444;
+  --color-muted: #595959;
 
   --font-display: var(--font-jost);
   --font-sans: var(--font-open-sans);
@@ -21,6 +24,7 @@ html {
 body {
   background: var(--color-paper);
   color: var(--color-ink);
+  overflow-wrap: break-word;
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
 }
 

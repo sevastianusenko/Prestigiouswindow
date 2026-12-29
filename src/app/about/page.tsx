@@ -27,7 +27,7 @@ export default function AboutPage() {
           <SectionHeading as="h1" className="text-4xl sm:text-5xl">
             We&apos;re new here. The standard isn&apos;t.
           </SectionHeading>
-          <p className="mt-6 text-lg text-ink/75 max-w-lg">
+          <p className="mt-6 text-lg text-body max-w-lg">
             {site.name} is a new company name in {site.serviceCounty},
             but the work behind it isn&apos;t a first attempt. We&apos;re licensed,
             insured, and we measure every job on site before we quote it. No
@@ -51,10 +51,10 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {facts.map((f) => (
             <div key={f.k}>
-              <div className="font-sans text-[11px] tracking-[0.2em] uppercase text-gold">
+              <div className="font-sans text-[13px] tracking-[0.2em] uppercase text-gold">
                 {f.k}
               </div>
-              <div className="mt-1.5 text-sm text-white/85">
+              <div className="mt-1.5 text-base text-white/85">
                 {f.k === "License" ? (
                   <a href={site.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
                     {f.v}
@@ -78,7 +78,7 @@ export default function AboutPage() {
             <h3 className="font-display text-lg font-semibold">
               Quote replacement when it&apos;s actually a repair
             </h3>
-            <p className="mt-2 text-ink/70 text-sm max-w-xl">
+            <p className="mt-2 text-body text-base max-w-xl">
               We do both, so there&apos;s no reason to push the more expensive job
               when the cheaper one solves it. That covers{" "}
               <Link href="/windows/repair" className="text-gold underline underline-offset-4">window repair</Link>,{" "}
@@ -93,7 +93,7 @@ export default function AboutPage() {
             <h3 className="font-display text-lg font-semibold">
               Price over the phone without seeing the opening
             </h3>
-            <p className="mt-2 text-ink/70 text-sm max-w-xl">
+            <p className="mt-2 text-body text-base max-w-xl">
               A number without a measurement is a guess. We&apos;d rather give you a
               real one, anywhere in{" "}
               <Link href="/service-area" className="text-gold underline underline-offset-4">the towns we cover</Link>.
@@ -103,7 +103,7 @@ export default function AboutPage() {
             <h3 className="font-display text-lg font-semibold">
               Use &quot;today-only&quot; pricing to rush a decision
             </h3>
-            <p className="mt-2 text-ink/70 text-sm max-w-xl">
+            <p className="mt-2 text-body text-base max-w-xl">
               A written quote from us is good for 30 days. Take the time you need.
             </p>
           </div>

@@ -206,7 +206,7 @@ export default function WindowReplacementPage() {
           <SectionHeading as="h1" className="text-4xl sm:text-5xl">
             Window replacement, measured for the house you actually have.
           </SectionHeading>
-          <p className="mt-6 text-lg text-ink/75 max-w-lg">
+          <p className="mt-6 text-lg text-body max-w-lg">
             When a window&apos;s problem is the frame itself (failed seals, rot, a
             unit that was never installed square), repair isn&apos;t the honest
             answer. We replace one window or a whole house, vinyl or wood-clad,
@@ -241,13 +241,13 @@ export default function WindowReplacementPage() {
         </SectionHeading>
         <ul className="mt-10 grid sm:grid-cols-2 gap-x-10 gap-y-4">
           {signs.map((s) => (
-            <li key={s} className="flex gap-3 text-ink/75 border-t border-line pt-4">
+            <li key={s} className="flex gap-3 text-body border-t border-line pt-4">
               <span className="text-gold font-sans" aria-hidden="true">&bull;</span>
               {s}
             </li>
           ))}
         </ul>
-        <p className="mt-8 text-sm text-ink/60 max-w-2xl">
+        <p className="mt-8 text-base text-body max-w-2xl">
           Only one or two? It might be a seal or balance issue,{" "}
           <Link href="/windows/repair" className="text-gold underline underline-offset-4">
             worth checking repair first
@@ -280,8 +280,8 @@ export default function WindowReplacementPage() {
                 <h3 className="-mt-2 font-display text-xl font-semibold group-hover:text-gold transition-colors">
                   {o.name}
                 </h3>
-                <p className="mt-2 text-sm text-ink/70">{o.cardDetail}</p>
-                <span className="mt-4 inline-block text-sm font-semibold text-gold">
+                <p className="mt-2 text-base text-body">{o.cardDetail}</p>
+                <span className="mt-4 inline-block text-base font-semibold text-gold">
                   More on {o.name.toLowerCase()} →
                 </span>
               </Link>
@@ -297,7 +297,7 @@ export default function WindowReplacementPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
           What it&apos;s made of matters as much as the style
         </SectionHeading>
-        <p className="mt-4 max-w-2xl text-ink/70">
+        <p className="mt-4 max-w-2xl text-body">
           We install all four. What&apos;s right for one opening on your house
           isn&apos;t always right for another.
         </p>
@@ -311,8 +311,8 @@ export default function WindowReplacementPage() {
               <h3 className="font-display text-xl font-semibold group-hover:text-gold transition-colors">
                 {m.name}
               </h3>
-              <p className="mt-2 text-sm text-ink/70">{m.cardDetail}</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-gold">
+              <p className="mt-2 text-base text-body">{m.cardDetail}</p>
+              <span className="mt-4 inline-block text-base font-semibold text-gold">
                 More on {m.name.toLowerCase()} windows →
               </span>
             </Link>
@@ -330,7 +330,7 @@ export default function WindowReplacementPage() {
             <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-2xl">
               What usually goes where
             </SectionHeading>
-            <p className="mt-4 max-w-2xl text-ink/70">
+            <p className="mt-4 max-w-2xl text-body">
               Every house is different, but the room usually points to the
               window type and, on a few rooms, to a code question worth
               settling before we quote.
@@ -351,13 +351,13 @@ export default function WindowReplacementPage() {
             <div key={r.room} className="grid sm:grid-cols-[220px_1fr] gap-2 sm:gap-10 py-7">
               <div>
                 <h3 className="font-display text-lg font-semibold text-ink">{r.room}</h3>
-                <p className="mt-1 text-xs uppercase tracking-wide text-ink/50">{r.typical}</p>
+                <p className="mt-1 text-sm text-muted">{r.typical}</p>
               </div>
-              <p className="text-sm text-ink/70 max-w-xl">{r.detail}</p>
+              <p className="text-base text-body max-w-xl">{r.detail}</p>
             </div>
           ))}
         </div>
-        <p className="mt-6 text-sm text-ink/60 max-w-2xl">
+        <p className="mt-6 text-base text-body max-w-2xl">
           Basement bedroom or full egress dig-out? We cover that in more depth in our{" "}
           <Link href="/blog/basement-window-installation-repair" className="text-gold underline underline-offset-4">
             basement window guide
@@ -373,18 +373,18 @@ export default function WindowReplacementPage() {
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
             Two ways to replace a window
           </SectionHeading>
-          <p className="mt-4 max-w-2xl text-ink/70">
+          <p className="mt-4 max-w-2xl text-body">
             We decide which one applies during the on-site measurement, not
             before.
           </p>
           <div className="mt-10 grid sm:grid-cols-2 gap-5">
             {methods.map((m) => (
               <div key={m.name} className="rounded-lg border border-line bg-paper p-6 sm:p-8">
-                <span className="text-xs font-semibold uppercase tracking-wide text-gold">
+                <span className="text-[13px] font-semibold uppercase tracking-wide text-gold">
                   {m.also}
                 </span>
                 <h3 className="mt-1 font-display text-xl font-semibold">{m.name}</h3>
-                <p className="mt-3 text-sm text-ink/70">{m.detail}</p>
+                <p className="mt-3 text-base text-body">{m.detail}</p>
               </div>
             ))}
           </div>
@@ -396,7 +396,7 @@ export default function WindowReplacementPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
           What&apos;s actually in the glass
         </SectionHeading>
-        <p className="mt-4 max-w-2xl text-ink/70">
+        <p className="mt-4 max-w-2xl text-body">
           Most of a window&apos;s performance comes from the glass package, not
           the frame around it. These are the options worth understanding before
           you compare two quotes.
@@ -405,11 +405,11 @@ export default function WindowReplacementPage() {
           {glassOptions.map((g) => (
             <div key={g.name} className="rounded-lg border border-line bg-paper p-6 sm:p-8">
               <h3 className="font-display text-xl font-semibold">{g.name}</h3>
-              <p className="mt-2 text-sm text-ink/70">{g.detail}</p>
+              <p className="mt-2 text-base text-body">{g.detail}</p>
             </div>
           ))}
         </div>
-        <p className="mt-6 text-sm text-ink/60 max-w-2xl">
+        <p className="mt-6 text-base text-body max-w-2xl">
           More on what a gas fill does, and what happens when one fails, in our{" "}
           <Link href="/blog/gas-filled-window-panes-explained" className="text-gold underline underline-offset-4">
             explainer on gas-filled panes
@@ -429,7 +429,7 @@ export default function WindowReplacementPage() {
           {included.map((item) => (
             <div key={item.name} className="grid sm:grid-cols-[1fr_2fr] gap-3 sm:gap-10 py-6">
               <h3 className="font-display text-lg font-semibold text-ink">{item.name}</h3>
-              <p className="text-sm text-ink/70">{item.detail}</p>
+              <p className="text-base text-body">{item.detail}</p>
             </div>
           ))}
         </div>

@@ -97,8 +97,8 @@ export default async function TownPage(props: PageProps<"/service-area/[town]">)
           <SectionHeading as="h1" className="text-4xl sm:text-5xl">
             Windows &amp; doors in {town.name}, PA
           </SectionHeading>
-          <p className="mt-6 text-lg text-ink/75 max-w-lg">{town.blurb}</p>
-          <p className="mt-4 text-ink/60 max-w-lg">
+          <p className="mt-6 text-lg text-body max-w-lg">{town.blurb}</p>
+          <p className="mt-4 text-body max-w-lg">
             {town.name} is {town.character}
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
@@ -147,7 +147,7 @@ export default async function TownPage(props: PageProps<"/service-area/[town]">)
               ? "Right in our own backyard."
               : `${town.minutesFromBase} minutes from our shop in ${site.baseTown}.`}
           </SectionHeading>
-          <p className="mt-5 text-ink/70 max-w-md">
+          <p className="mt-5 text-body max-w-md">
             <a href={site.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
               {site.license}
             </a>
@@ -168,7 +168,7 @@ export default async function TownPage(props: PageProps<"/service-area/[town]">)
         <SectionHeading as="h2" className="text-xl sm:text-2xl mb-8">
           Also serving
         </SectionHeading>
-        <div className="flex flex-wrap gap-x-8 gap-y-3 font-sans text-sm">
+        <div className="flex flex-wrap gap-x-8 gap-y-3 font-sans text-base">
           {others.map((t) => (
             <Link key={t.slug} href={`/service-area/${t.slug}`} className="text-ink hover:text-gold">
               {t.name}, PA →
@@ -177,7 +177,7 @@ export default async function TownPage(props: PageProps<"/service-area/[town]">)
           {county && (
             <Link
               href={`/service-area/county/${county.slug}`}
-              className="text-ink/60 hover:text-gold"
+              className="text-body hover:text-gold"
             >
               All of {county.name} →
             </Link>

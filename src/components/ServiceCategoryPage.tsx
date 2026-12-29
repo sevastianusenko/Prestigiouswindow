@@ -55,7 +55,7 @@ export function ServiceCategoryPage({
       <section className="mx-auto max-w-7xl px-5 sm:px-8 pt-10 sm:pt-14 pb-16">
         <Link
           href={parentHref}
-          className="font-sans text-xs tracking-[0.2em] uppercase text-ink/50 hover:text-gold transition-colors"
+          className="font-sans text-sm text-muted hover:text-gold transition-colors"
         >
           ← {parentLabel}
         </Link>
@@ -66,7 +66,7 @@ export function ServiceCategoryPage({
             <SectionHeading as="h1" className="text-4xl sm:text-5xl">
               {category.h1}
             </SectionHeading>
-            <p className="mt-6 text-lg text-ink/75 max-w-lg">{category.dek}</p>
+            <p className="mt-6 text-lg text-body max-w-lg">{category.dek}</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
               <ButtonLink href={counterpartHref} variant="ghost-dark">
@@ -103,7 +103,7 @@ export function ServiceCategoryPage({
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-md">
             Measured on site, quoted in writing.
           </SectionHeading>
-          <p className="mt-5 text-ink/70 max-w-md">
+          <p className="mt-5 text-body max-w-md">
             {site.license}, licensed and insured across {site.serviceCounty} and
             five neighboring counties. The crew that measures the job is usually
             the crew that does it, and a written quote is good for 30 days.
@@ -129,7 +129,7 @@ export function ServiceCategoryPage({
               <span className="font-display text-lg font-semibold group-hover:text-gold transition-colors">
                 {s.name}
               </span>
-              <p className="mt-2 text-sm text-ink/65">{s.cardDetail}</p>
+              <p className="mt-2 text-base text-body">{s.cardDetail}</p>
             </Link>
           ))}
         </div>

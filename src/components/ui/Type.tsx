@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 export function Eyebrow({ children }: { children: ReactNode }) {
   return (
-    <span className="block font-sans text-xs tracking-[0.25em] uppercase text-gold mb-3">
+    <span className="block font-sans text-[13px] tracking-[0.2em] uppercase text-gold mb-3">
       {children}
     </span>
   );

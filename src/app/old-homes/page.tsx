@@ -22,7 +22,7 @@ export default function OldHomesPage() {
             Between &quot;restore it&quot; and &quot;replace it,&quot; there&apos;s a
             gap. We work in it.
           </SectionHeading>
-          <p className="mt-6 text-lg text-ink/75 max-w-lg">
+          <p className="mt-6 text-lg text-body max-w-lg">
             Restoration specialists won&apos;t touch a full replacement. Replacement
             companies quote every old house like new construction. On an older
             Lancaster County home, the right answer is usually neither extreme, and it
@@ -49,14 +49,14 @@ export default function OldHomesPage() {
         <div className="mt-10 grid sm:grid-cols-3 gap-5">
           <div className="rounded-lg border border-line bg-paper p-7">
             <h3 className="font-display text-lg font-semibold">Is the opening original?</h3>
-            <p className="mt-2 text-sm text-ink/70">
+            <p className="mt-2 text-base text-body">
               If it is, we measure it and try to match it. Resizing a 100-year-old
               opening to fit a standard unit changes the whole facade.
             </p>
           </div>
           <div className="rounded-lg border border-line bg-paper p-7">
             <h3 className="font-display text-lg font-semibold">Is the wood actually bad?</h3>
-            <p className="mt-2 text-sm text-ink/70">
+            <p className="mt-2 text-base text-body">
               Old-growth wood sashes often outlast their glazing and hardware by
               decades. Rotted glazing putty isn&apos;t the same problem as rotted
               wood.
@@ -64,7 +64,7 @@ export default function OldHomesPage() {
           </div>
           <div className="rounded-lg border border-line bg-paper p-7">
             <h3 className="font-display text-lg font-semibold">What does the house need?</h3>
-            <p className="mt-2 text-sm text-ink/70">
+            <p className="mt-2 text-base text-body">
               A historic-district street front and a back-of-house utility window
               don&apos;t need the same answer, even on the same building.
             </p>
@@ -80,7 +80,7 @@ export default function OldHomesPage() {
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-md">
             Repair the sash, replace the storm, leave the frame alone.
           </SectionHeading>
-          <p className="mt-5 text-ink/70 max-w-md">
+          <p className="mt-5 text-body max-w-md">
             That&apos;s a common outcome on a pre-1950s Lancaster County home: the
             original window gets re-glazed and{" "}
             <Link href="/windows/repair/weatherstripping" className="text-gold underline underline-offset-4">

@@ -21,7 +21,7 @@ function PostCard({ post }: { post: BlogPost }) {
         />
       </div>
       <div className="p-5">
-        <div className="font-sans text-xs text-ink/45">{formatPostDate(post.date)}</div>
+        <div className="font-sans text-sm text-muted">{formatPostDate(post.date)}</div>
         <h3 className="mt-2 font-display text-base font-semibold leading-snug">
           {post.title}
         </h3>
@@ -56,7 +56,7 @@ export function PostFooterNav({ currentSlug }: { currentSlug: string }) {
                     <span className="font-display text-lg font-semibold leading-snug group-hover:text-gold transition-colors">
                       {c.h1}
                     </span>
-                    <p className="mt-2 text-sm text-ink/65">{c.cardDetail}</p>
+                    <p className="mt-2 text-base text-body">{c.cardDetail}</p>
                   </Link>
                 </li>
               ))}

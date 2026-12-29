@@ -8,9 +8,9 @@ import { track } from "@/lib/track";
 
 const initialState: QuoteState = { status: "idle" };
 
-const labelClass = "font-sans text-xs tracking-wide uppercase text-ink/60";
+const labelClass = "font-sans text-[15px] font-semibold text-ink";
 const inputClass =
-  "mt-1.5 w-full rounded-md border border-line bg-paper px-3 py-2.5 text-sm focus:border-gold outline-none";
+  "mt-1.5 w-full rounded-md border border-line bg-paper px-3 py-2.5 text-base focus:border-gold outline-none";
 
 const services = [
   "Window replacement",
@@ -97,7 +97,7 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
     return (
       <div className="rounded-lg border border-line p-8 bg-fog">
         <p className="font-display text-xl text-ink">Request received.</p>
-        <p className="mt-2 text-sm text-ink/70">
+        <p className="mt-2 text-base text-body">
           We&apos;ll call you back within one business day. For anything urgent, call{" "}
           <a href={site.phoneHref} className="text-gold underline underline-offset-4">
             {site.phoneDisplay}
@@ -120,25 +120,25 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
       </div>
       <div className="grid sm:grid-cols-2 gap-5">
         <label className="block">
-          <span className="font-sans text-xs tracking-wide uppercase text-ink/60">
+          <span className="font-sans text-[15px] font-semibold text-ink">
             Name
           </span>
           <input
             required
             name="name"
             type="text"
-            className="mt-1.5 w-full rounded-md border border-line bg-paper px-3 py-2.5 text-sm focus:border-gold outline-none"
+            className="mt-1.5 w-full rounded-md border border-line bg-paper px-3 py-2.5 text-base focus:border-gold outline-none"
           />
         </label>
         <label className="block">
-          <span className="font-sans text-xs tracking-wide uppercase text-ink/60">
+          <span className="font-sans text-[15px] font-semibold text-ink">
             Phone
           </span>
           <input
             required
             name="phone"
             type="tel"
-            className="mt-1.5 w-full rounded-md border border-line bg-paper px-3 py-2.5 text-sm focus:border-gold outline-none"
+            className="mt-1.5 w-full rounded-md border border-line bg-paper px-3 py-2.5 text-base focus:border-gold outline-none"
           />
         </label>
       </div>
@@ -157,7 +157,7 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
           <div className="grid sm:grid-cols-2 gap-5">
             <label className="block">
               <span className={labelClass}>
-                Email <span className="normal-case tracking-normal text-ink/60">(optional)</span>
+                Email <span className="font-normal text-muted">(optional)</span>
               </span>
               <input name="email" type="email" autoComplete="email" className={inputClass} />
             </label>
@@ -204,20 +204,20 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
       )}
       {!compact && (
         <label className="block">
-          <span className="font-sans text-xs tracking-wide uppercase text-ink/60">
+          <span className="font-sans text-[15px] font-semibold text-ink">
             What needs doing?
           </span>
           <textarea
             name="message"
             rows={3}
             placeholder="A few windows, a full replacement, a door that won't latch. Whatever it is, tell us here."
-            className="mt-1.5 w-full rounded-md border border-line bg-paper px-3 py-2.5 text-sm focus:border-gold outline-none resize-none"
+            className="mt-1.5 w-full rounded-md border border-line bg-paper px-3 py-2.5 text-base focus:border-gold outline-none resize-none"
           />
         </label>
       )}
       <label className="block">
         <span className={labelClass}>
-          Photos <span className="normal-case tracking-normal text-ink/60">(optional, up to {MAX_PHOTOS})</span>
+          Photos <span className="font-normal text-muted">(optional, up to {MAX_PHOTOS})</span>
         </span>
         <input
           name="photos"
@@ -225,25 +225,25 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
           accept="image/*"
           multiple
           onChange={handlePhotos}
-          className="mt-1.5 block w-full text-sm text-ink/70 file:mr-3 file:rounded-full file:border-0 file:bg-ink file:px-4 file:py-2 file:text-xs file:font-semibold file:uppercase file:tracking-wide file:text-white hover:file:bg-gold hover:file:text-ink file:cursor-pointer"
+          className="mt-1.5 block w-full text-base text-body file:mr-3 file:rounded-full file:border-0 file:bg-ink file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-gold hover:file:text-ink file:cursor-pointer"
         />
-        <span className="mt-1.5 block text-xs text-ink/60" aria-live="polite">
+        <span className="mt-1.5 block text-sm text-muted" aria-live="polite">
           {photoNote || "A photo of the window or door helps us give you a real answer faster."}
         </span>
       </label>
       {state.status === "error" && (
-        <p role="alert" className="text-sm text-red-700">
+        <p role="alert" className="text-base text-red-700">
           {state.message}
         </p>
       )}
       <button
         type="submit"
         disabled={busy}
-        className="w-full rounded-full bg-ink text-white px-5 py-3.5 text-xs font-semibold tracking-[0.15em] uppercase hover:bg-gold hover:text-ink transition-colors disabled:opacity-60 disabled:pointer-events-none"
+        className="w-full rounded-full bg-ink text-white px-5 py-3.5 text-base font-semibold hover:bg-gold hover:text-ink transition-colors disabled:opacity-60 disabled:pointer-events-none"
       >
         {busy ? "Sending…" : "Request a Free Estimate"}
       </button>
-      <p className="text-xs text-ink/60">
+      <p className="text-sm text-muted">
         No pressure, no obligation. Or call {site.phoneDisplay} directly.
       </p>
     </form>

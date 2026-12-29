@@ -42,7 +42,7 @@ export function ArticleFigure({
         />
       </div>
       {caption && (
-        <figcaption className="mt-3 text-sm text-ink/55 font-sans">
+        <figcaption className="mt-3 text-sm text-muted font-sans">
           {caption}
         </figcaption>
       )}
@@ -59,7 +59,7 @@ export function Opinion({
 }) {
   return (
     <div className="my-10 rounded-lg border border-line bg-fog px-6 py-6 sm:px-8 sm:py-7">
-      <span className="block font-sans text-xs tracking-[0.25em] uppercase text-gold mb-3">
+      <span className="block font-sans text-[13px] tracking-[0.2em] uppercase text-gold mb-3">
         {label}
       </span>
       <div className="text-ink/85 leading-relaxed space-y-3 [&_p]:!mt-0 [&_p+p]:!mt-3">
@@ -92,7 +92,7 @@ export function Faq({ items }: { items: FaqItem[] }) {
         {items.map((item) => (
           <div key={item.q} className="py-5">
             <h3 className="!mt-0 !mb-2">{item.q}</h3>
-            <p className="!mt-0 text-ink/75">{item.a}</p>
+            <p className="!mt-0 text-body">{item.a}</p>
           </div>
         ))}
       </div>
@@ -122,7 +122,7 @@ export function ArticleCTA({
         {heading}
       </h3>
       <p className="mt-3 text-white/75 max-w-lg">{body}</p>
-      <ButtonLink href={href} variant="ghost-light" className="mt-6">
+      <ButtonLink href={href} variant="light" className="mt-6">
         {label}
       </ButtonLink>
     </div>
@@ -131,7 +131,7 @@ export function ArticleCTA({
 
 export function SourceNote({ children }: { children: ReactNode }) {
   return (
-    <p className="mt-10 text-sm text-ink/50 border-t border-line pt-5">
+    <p className="mt-10 text-base text-muted border-t border-line pt-5">
       {children}
     </p>
   );

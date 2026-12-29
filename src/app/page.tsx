@@ -140,7 +140,7 @@ const heroPanes = [
 export default function Home() {
   return (
     <>
-      {/* HERO: full-bleed photo, bold caps headline, two pill CTAs */}
+      {/* HERO: full-bleed photo, bold caps headline, estimate button first */}
       <section className="relative isolate">
         {/* The hero is a wall of job and house photos laid out as the panes of
             one large window: thin white bars between panes, a thicker rail
@@ -188,11 +188,18 @@ export default function Home() {
                 {site.serviceCounty}.
               </p>
               <div
-                className="reveal mt-8 flex flex-wrap gap-4"
+                className="reveal mt-8 flex flex-wrap gap-3 sm:gap-4"
                 style={{ animationDelay: "240ms" }}
               >
-                <ButtonLink href="/windows/replacement">Explore windows</ButtonLink>
-                <ButtonLink href="/doors/replacement">Explore doors</ButtonLink>
+                <ButtonLink href="/contact#estimate" variant="light" className="w-full sm:w-auto">
+                  Get a Free Estimate
+                </ButtonLink>
+                <ButtonLink href="/windows/replacement" variant="ghost-light" className="flex-1 sm:flex-none">
+                  Windows
+                </ButtonLink>
+                <ButtonLink href="/doors/replacement" variant="ghost-light" className="flex-1 sm:flex-none">
+                  Doors
+                </ButtonLink>
               </div>
             </div>
           </div>
@@ -237,8 +244,12 @@ export default function Home() {
                   className="h-20 w-20 object-contain transition-transform duration-300 ease-out group-hover:scale-110"
                 />
                 <h3 className="mt-5 font-display font-bold text-lg text-ink">{s.title}</h3>
-                <p className="mt-2 text-sm text-ink/60 max-w-[220px]">{s.body}</p>
-                <ButtonLink href={s.href} className="mt-6 text-sm">
+                <p className="mt-2 text-base text-body max-w-[220px]">{s.body}</p>
+                <ButtonLink
+                  href={s.href}
+                  variant={s.href === "/contact" ? "primary" : "ghost-dark"}
+                  className="mt-6"
+                >
                   {s.cta}
                 </ButtonLink>
               </div>
@@ -268,14 +279,14 @@ export default function Home() {
                   className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                 />
               </div>
-              <p className="mt-5 text-xs font-semibold uppercase tracking-wide text-ink/50">
+              <p className="mt-5 text-sm font-semibold text-muted">
                 {p.label}
               </p>
               <h3 className="mt-1 font-display font-bold text-2xl text-ink">{p.title}</h3>
-              <p className="mt-3 text-ink/70 max-w-md">{p.body}</p>
+              <p className="mt-3 text-body max-w-md">{p.body}</p>
               <div className="mt-6 flex flex-wrap gap-3">
                 {p.links.map((l) => (
-                  <ButtonLink key={l.href} href={l.href} variant="ghost-dark" className="text-sm">
+                  <ButtonLink key={l.href} href={l.href} variant="ghost-dark">
                     {l.label}
                   </ButtonLink>
                 ))}
@@ -304,7 +315,7 @@ export default function Home() {
             <SectionHeading as="h2" className="text-3xl sm:text-4xl max-w-xl">
               Signs your windows or doors are due for a change
             </SectionHeading>
-            <p className="mt-4 max-w-xl text-ink/70">
+            <p className="mt-4 max-w-xl text-body">
               One or two of these on their own is usually a repair. Several
               at once, on the same window or door, usually means it&apos;s
               time to replace it.
@@ -326,7 +337,7 @@ export default function Home() {
                     />
                   </div>
                   <h3 className="mt-2 font-display font-bold text-lg text-ink">{s.title}</h3>
-                  <p className="mt-2 text-sm text-ink/70">{s.body}</p>
+                  <p className="mt-2 text-base text-body">{s.body}</p>
                 </div>
               ))}
             </div>
@@ -351,13 +362,13 @@ export default function Home() {
             <SectionHeading as="h2" className="text-3xl sm:text-4xl">
               Measured on site. Priced once you&apos;ve seen the number.
             </SectionHeading>
-            <p className="mt-5 text-ink/70 max-w-md">
+            <p className="mt-5 text-body max-w-md">
               We don&apos;t price over the phone, and we don&apos;t do a
               &quot;today-only&quot; discount to force a signature. Someone comes out,
               measures the actual opening, and gives you a written number for the
               actual work.
             </p>
-            <dl className="mt-8 space-y-4 text-sm">
+            <dl className="mt-8 space-y-4 text-base">
               {[
                 { n: "01", text: "Call or send photos online" },
                 { n: "02", text: "On-site measurement, no obligation" },
@@ -400,7 +411,7 @@ export default function Home() {
                 className="-ml-1 h-14 w-14 object-contain transition-transform duration-300 ease-out group-hover:scale-110"
               />
               <h3 className="mt-1 font-display font-bold text-lg text-ink">{r.title}</h3>
-              <p className="mt-2 text-sm text-ink/70">{r.body}</p>
+              <p className="mt-2 text-base text-body">{r.body}</p>
             </div>
           ))}
         </div>
@@ -419,12 +430,12 @@ export default function Home() {
           </div>
           <Link
             href="/service-area"
-            className="text-sm font-semibold text-ink hover:text-gold"
+            className="text-base font-semibold text-ink hover:text-gold"
           >
             Full service area →
           </Link>
         </div>
-        <p className="text-ink/70 max-w-2xl mb-12">
+        <p className="text-body max-w-2xl mb-12">
           Lancaster County is home base, but our reach doesn&apos;t stop at the
           county line. Berks, Chester, Lebanon, Dauphin, and York Counties all
           meet nearby, and we work into each of them, close enough for the
@@ -457,7 +468,7 @@ export default function Home() {
                   <span className="font-display font-bold text-xl text-ink group-hover:text-gold transition-colors">
                     {c.name}
                   </span>
-                  <p className="mt-3 text-xs uppercase tracking-wide text-ink/50">
+                  <p className="mt-3 text-sm text-muted">
                     {townsHere.map((t) => t.name).join(" · ")}
                   </p>
                 </Link>
@@ -480,13 +491,13 @@ export default function Home() {
             className="object-cover"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/40 to-ink/5"
+            className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/70 to-ink/45 sm:from-ink/80 sm:via-ink/65 sm:via-45% sm:to-transparent"
             aria-hidden
           />
         </div>
         <div className="absolute inset-0 flex items-end">
           <div className="mx-auto max-w-7xl px-5 sm:px-8 pb-14 sm:pb-16 w-full">
-            <div className="reveal-item max-w-xl">
+            <div className="reveal-item max-w-xl [&>span]:text-white!">
               <Eyebrow>An honest gap</Eyebrow>
               <h2 className="font-display font-bold text-balance leading-[1.1] text-white text-3xl sm:text-4xl">
                 Old house? The opening usually doesn&apos;t need to change.
@@ -512,7 +523,7 @@ export default function Home() {
           <SectionHeading as="h2" className="text-3xl sm:text-4xl">
             Tell us what&apos;s going on. We&apos;ll tell you what it needs.
           </SectionHeading>
-          <p className="mt-5 text-ink/70 max-w-md">
+          <p className="mt-5 text-body max-w-md">
             No pressure quote, no call-center hand-off. You&apos;ll hear back from
             someone who actually does the work.
           </p>

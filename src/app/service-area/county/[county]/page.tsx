@@ -66,7 +66,7 @@ export default async function CountyPage(
           <SectionHeading as="h1" className="text-4xl sm:text-5xl">
             Windows &amp; doors in {county.name}, PA
           </SectionHeading>
-          <p className="mt-6 text-lg text-ink/75 max-w-lg">{county.blurb}</p>
+          <p className="mt-6 text-lg text-body max-w-lg">{county.blurb}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <ButtonLink href="/contact">Get a Free Estimate</ButtonLink>
             <ButtonLink href="/repair-or-replace" variant="ghost-dark">
@@ -103,10 +103,10 @@ export default async function CountyPage(
               <span className="font-display text-xl font-semibold group-hover:text-gold transition-colors">
                 {t.name}
               </span>
-              <p className="mt-1 text-xs font-sans uppercase tracking-wide text-ink/50">
+              <p className="mt-1 text-sm font-sans text-muted">
                 {t.minutesFromBase} min from East Earl
               </p>
-              <p className="mt-3 text-sm text-ink/70">{t.character}</p>
+              <p className="mt-3 text-base text-body">{t.character}</p>
             </Link>
           ))}
         </div>
@@ -137,7 +137,7 @@ export default async function CountyPage(
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-md">
             {county.distanceNote}
           </SectionHeading>
-          <p className="mt-5 text-ink/70 max-w-md">
+          <p className="mt-5 text-body max-w-md">
             <a href={site.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
               {site.license}
             </a>
@@ -158,7 +158,7 @@ export default async function CountyPage(
         <SectionHeading as="h2" className="text-xl sm:text-2xl mb-8">
           The rest of our service area
         </SectionHeading>
-        <div className="flex flex-wrap gap-x-8 gap-y-3 font-sans text-sm">
+        <div className="flex flex-wrap gap-x-8 gap-y-3 font-sans text-base">
           {otherCounties.map((c) => (
             <Link
               key={c.slug}
@@ -168,7 +168,7 @@ export default async function CountyPage(
               {c.name} →
             </Link>
           ))}
-          <Link href="/service-area" className="text-ink/60 hover:text-gold">
+          <Link href="/service-area" className="text-body hover:text-gold">
             Full service area →
           </Link>
         </div>

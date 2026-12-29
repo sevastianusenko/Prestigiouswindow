@@ -8,7 +8,7 @@ export function PostHero({ post }: { post: BlogPost }) {
     <section className="mx-auto max-w-7xl px-5 sm:px-8 pt-10 sm:pt-14 pb-12">
       <Link
         href="/blog"
-        className="font-sans text-xs tracking-[0.2em] uppercase text-ink/50 hover:text-gold transition-colors"
+        className="font-sans text-sm text-muted hover:text-gold transition-colors"
       >
         ← All posts
       </Link>
@@ -18,8 +18,8 @@ export function PostHero({ post }: { post: BlogPost }) {
         <SectionHeading as="h1" className="text-3xl sm:text-4xl lg:text-[2.75rem]">
           {post.title}
         </SectionHeading>
-        <p className="mt-5 text-lg text-ink/70 max-w-2xl">{post.dek}</p>
-        <div className="mt-6 flex items-center gap-3 font-sans text-sm text-ink/50">
+        <p className="mt-5 text-lg text-body max-w-2xl">{post.dek}</p>
+        <div className="mt-6 flex items-center gap-3 font-sans text-base text-muted">
           <time dateTime={post.date}>{formatPostDate(post.date)}</time>
           <span aria-hidden>·</span>
           <span>{post.readMinutes} min read</span>

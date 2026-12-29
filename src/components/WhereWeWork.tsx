@@ -13,7 +13,7 @@ export function WhereWeWork({ service }: { service: string }) {
       <SectionHeading as="h2" className="text-xl sm:text-2xl max-w-2xl">
         {service} in {towns.length} towns around {site.baseTown}
       </SectionHeading>
-      <p className="mt-4 text-ink/70 max-w-2xl">
+      <p className="mt-4 text-body max-w-2xl">
         Each town page gives the drive time from our shop and notes on the
         houses we see there. Not on the list? Check the{" "}
         <Link href="/service-area" className="text-gold underline underline-offset-4">
@@ -30,12 +30,12 @@ export function WhereWeWork({ service }: { service: string }) {
             >
               {county.name}
             </Link>
-            <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-sm">
+            <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-base">
               {getTownsByCounty(county.slug).map((t) => (
                 <li key={t.slug}>
                   <Link
                     href={`/service-area/${t.slug}`}
-                    className="text-ink/75 underline decoration-line underline-offset-4 hover:text-gold"
+                    className="text-body underline decoration-line underline-offset-4 hover:text-gold"
                   >
                     {t.name}
                   </Link>

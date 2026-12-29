@@ -21,12 +21,12 @@ export function ServiceMenu({ focus = "both" }: { focus?: "windows" | "doors" | 
           >
             {PARENT_LABEL[parent]} →
           </Link>
-          <ul className="mt-4 space-y-2 text-sm">
+          <ul className="mt-4 space-y-2 text-base">
             {getCategoriesFor(parent).map((c) => (
               <li key={c.slug}>
                 <Link
                   href={`/${parent}/${c.slug}`}
-                  className="text-ink/75 underline decoration-line underline-offset-4 hover:text-gold"
+                  className="text-body underline decoration-line underline-offset-4 hover:text-gold"
                 >
                   {c.h1}
                 </Link>

@@ -161,7 +161,7 @@ export default function DoorReplacementPage() {
           <SectionHeading as="h1" className="text-4xl sm:text-5xl">
             A door that closes the same way in July and January.
           </SectionHeading>
-          <p className="mt-6 text-lg text-ink/75 max-w-lg">
+          <p className="mt-6 text-lg text-body max-w-lg">
             Entry, patio, sliding, and storm doors, replaced and hung so the frame
             stays square through a full range of Pennsylvania weather, not just on
             install day.
@@ -205,8 +205,8 @@ export default function DoorReplacementPage() {
                 <h3 className="-mt-2 font-display text-xl font-semibold group-hover:text-gold transition-colors">
                   {d.name}
                 </h3>
-                <p className="mt-2 text-sm text-ink/70">{d.cardDetail}</p>
-                <span className="mt-4 inline-block text-sm font-semibold text-gold">
+                <p className="mt-2 text-base text-body">{d.cardDetail}</p>
+                <span className="mt-4 inline-block text-base font-semibold text-gold">
                   More on {d.name.toLowerCase()} →
                 </span>
               </Link>
@@ -224,13 +224,13 @@ export default function DoorReplacementPage() {
         </SectionHeading>
         <ul className="mt-10 grid sm:grid-cols-2 gap-x-10 gap-y-4">
           {signs.map((s) => (
-            <li key={s} className="flex gap-3 text-ink/75 border-t border-line pt-4">
+            <li key={s} className="flex gap-3 text-body border-t border-line pt-4">
               <span className="text-gold font-sans" aria-hidden="true">&bull;</span>
               {s}
             </li>
           ))}
         </ul>
-        <p className="mt-8 text-sm text-ink/60 max-w-2xl">
+        <p className="mt-8 text-base text-body max-w-2xl">
           Only one of these, or the door mostly works fine?{" "}
           <Link href="/doors/repair" className="text-gold underline underline-offset-4">
             Worth checking repair first
@@ -250,7 +250,7 @@ export default function DoorReplacementPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
           Fiberglass, steel, wood, or vinyl
         </SectionHeading>
-        <p className="mt-4 max-w-2xl text-ink/70">
+        <p className="mt-4 max-w-2xl text-body">
           We install all four. What&apos;s right depends on the opening, the
           house, and how much upkeep you actually want to do.
         </p>
@@ -264,8 +264,8 @@ export default function DoorReplacementPage() {
               <h3 className="font-display text-xl font-semibold group-hover:text-gold transition-colors">
                 {m.name}
               </h3>
-              <p className="mt-2 text-sm text-ink/70">{m.cardDetail}</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-gold">
+              <p className="mt-2 text-base text-body">{m.cardDetail}</p>
+              <span className="mt-4 inline-block text-base font-semibold text-gold">
                 More on {m.name.toLowerCase()} →
               </span>
             </Link>
@@ -281,18 +281,18 @@ export default function DoorReplacementPage() {
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
             Two ways to replace a door
           </SectionHeading>
-          <p className="mt-4 max-w-2xl text-ink/70">
+          <p className="mt-4 max-w-2xl text-body">
             We decide which one applies during the on-site measurement, not
             before, same as we do with windows.
           </p>
           <div className="mt-10 grid sm:grid-cols-2 gap-5">
             {methods.map((m) => (
               <div key={m.name} className="rounded-lg border border-line bg-paper p-6 sm:p-8">
-                <span className="text-xs font-semibold uppercase tracking-wide text-gold">
+                <span className="text-[13px] font-semibold uppercase tracking-wide text-gold">
                   {m.also}
                 </span>
                 <h3 className="mt-1 font-display text-xl font-semibold">{m.name}</h3>
-                <p className="mt-3 text-sm text-ink/70">{m.detail}</p>
+                <p className="mt-3 text-base text-body">{m.detail}</p>
               </div>
             ))}
           </div>
@@ -304,7 +304,7 @@ export default function DoorReplacementPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
           The parts you actually touch every day
         </SectionHeading>
-        <p className="mt-4 max-w-2xl text-ink/70">
+        <p className="mt-4 max-w-2xl text-body">
           A door is a slab, a frame, and a short list of parts that decide how it
           feels to use. These are the ones worth deciding on deliberately.
         </p>
@@ -312,7 +312,7 @@ export default function DoorReplacementPage() {
           {hardware.map((h) => (
             <div key={h.name} className="rounded-lg border border-line bg-paper p-6 sm:p-8">
               <h3 className="font-display text-xl font-semibold">{h.name}</h3>
-              <p className="mt-2 text-sm text-ink/70">{h.detail}</p>
+              <p className="mt-2 text-base text-body">{h.detail}</p>
             </div>
           ))}
         </div>
@@ -330,7 +330,7 @@ export default function DoorReplacementPage() {
             {included.map((item) => (
               <div key={item.name} className="py-5">
                 <h3 className="font-display text-lg font-semibold text-ink">{item.name}</h3>
-                <p className="mt-2 text-sm text-ink/70 max-w-xl">{item.detail}</p>
+                <p className="mt-2 text-base text-body max-w-xl">{item.detail}</p>
               </div>
             ))}
           </div>
@@ -354,7 +354,7 @@ export default function DoorReplacementPage() {
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-md">
             We treat doors as their own trade, not an add-on to a window job.
           </SectionHeading>
-          <p className="mt-5 text-ink/70 max-w-md">
+          <p className="mt-5 text-body max-w-md">
             A door gets hung, not just installed. The hinge-side jamb has to sit
             plumb or the door fights you every day after. It&apos;s a smaller job than
             a full window replacement, but getting it wrong is more noticeable, every
@@ -381,7 +381,7 @@ export default function DoorReplacementPage() {
               no obligation attached. A written quote is good for 30 days.
             </p>
           </div>
-          <ButtonLink href="/contact" variant="ghost-light" className="justify-self-start">
+          <ButtonLink href="/contact" variant="light" className="justify-self-start">
             Get a Free Estimate
           </ButtonLink>
         </div>

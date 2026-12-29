@@ -169,7 +169,7 @@ export default function DoorRepairPage() {
           <SectionHeading as="h1" className="text-4xl sm:text-5xl">
             Before you replace a door, have someone actually look at it.
           </SectionHeading>
-          <p className="mt-6 text-lg text-ink/75 max-w-lg">
+          <p className="mt-6 text-lg text-body max-w-lg">
             A door that sticks or won&apos;t latch is almost never the whole unit
             failing. It&apos;s a hinge, a settled frame, or a worn roller. We fix
             what&apos;s fixable and say so plainly when it isn&apos;t.
@@ -211,15 +211,15 @@ export default function DoorRepairPage() {
                 {r.name}
               </h3>
               <div>
-                <p className="text-ink/70 text-sm">{r.detail}</p>
-                <span className="mt-2 inline-block text-sm font-semibold text-gold">
+                <p className="text-body text-base">{r.detail}</p>
+                <span className="mt-2 inline-block text-base font-semibold text-gold">
                   How we fix it →
                 </span>
               </div>
             </Link>
           ))}
         </div>
-        <p className="mt-8 text-sm text-ink/60 max-w-2xl">
+        <p className="mt-8 text-base text-body max-w-2xl">
           Jamb rotted through completely, or the door&apos;s been out of square for
           years?{" "}
           <Link href="/doors/replacement" className="text-gold underline underline-offset-4">
@@ -248,7 +248,7 @@ export default function DoorRepairPage() {
           {doorTypes.map((d) => (
             <div key={d.name} className="rounded-lg border border-line bg-paper p-6 sm:p-8">
               <h3 className="font-display text-xl font-semibold">{d.name}</h3>
-              <p className="mt-2 text-sm text-ink/70">{d.detail}</p>
+              <p className="mt-2 text-base text-body">{d.detail}</p>
             </div>
           ))}
         </div>
@@ -266,7 +266,7 @@ export default function DoorRepairPage() {
             {process.map((step) => (
               <div key={step.n} className="border-t border-line pt-5">
                 <dt className="text-gold font-display font-bold text-2xl">{step.n}</dt>
-                <dd className="mt-2 text-sm text-ink/70">{step.text}</dd>
+                <dd className="mt-2 text-base text-body">{step.text}</dd>
               </div>
             ))}
           </dl>
@@ -279,7 +279,7 @@ export default function DoorRepairPage() {
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
             The parts of a door repair that don&apos;t show up on a line item
           </SectionHeading>
-          <p className="mt-4 max-w-xl text-ink/70">
+          <p className="mt-4 max-w-xl text-body">
             The adjustment itself is often ten minutes. These are the rest of the
             visit.
           </p>
@@ -287,7 +287,7 @@ export default function DoorRepairPage() {
             {included.map((item) => (
               <div key={item.name} className="py-5">
                 <h3 className="font-display text-lg font-semibold text-ink">{item.name}</h3>
-                <p className="mt-2 text-sm text-ink/70 max-w-xl">{item.detail}</p>
+                <p className="mt-2 text-base text-body max-w-xl">{item.detail}</p>
               </div>
             ))}
           </div>
@@ -310,7 +310,7 @@ export default function DoorRepairPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-2xl">
           When we&apos;ll tell you to replace instead
         </SectionHeading>
-        <p className="mt-5 text-ink/70 max-w-2xl">
+        <p className="mt-5 text-body max-w-2xl">
           We hang new doors and we fix old ones, so there&apos;s nothing in it for
           us in stretching a repair that won&apos;t last. The honest cutoffs: rot
           that has gone through the jamb leg rather than sitting in the bottom few
@@ -320,7 +320,7 @@ export default function DoorRepairPage() {
           doors that have rusted through from the bottom up rather than just at the
           surface.
         </p>
-        <p className="mt-4 text-ink/70 max-w-2xl">
+        <p className="mt-4 text-body max-w-2xl">
           Everything short of that list is usually worth fixing first, and we
           don&apos;t need you to commit to a replacement before we&apos;re willing
           to come look.
@@ -336,7 +336,7 @@ export default function DoorRepairPage() {
           <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-md">
             A five-minute look usually tells us which one it is.
           </SectionHeading>
-          <p className="mt-5 text-ink/70 max-w-md">
+          <p className="mt-5 text-body max-w-md">
             Send a couple of photos or have us out for a quick look. Most door
             repairs are diagnosed on sight, before any quote is written.
           </p>
@@ -364,7 +364,7 @@ export default function DoorRepairPage() {
       <WhereWeWork service="Door repair" />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8 pb-20">
-        <p className="text-xs text-ink/50">{site.license} · {site.serviceCounty}</p>
+        <p className="text-sm text-muted">{site.license} · {site.serviceCounty}</p>
       </div>
     </>
   );

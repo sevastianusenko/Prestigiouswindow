@@ -33,7 +33,7 @@ export default function RepairOrReplacePage() {
         <SectionHeading as="h1" className="text-4xl sm:text-5xl max-w-3xl">
           Repair or replace? Here&apos;s how to tell before you call anyone.
         </SectionHeading>
-        <p className="mt-6 text-lg text-ink/75 max-w-2xl">
+        <p className="mt-6 text-lg text-body max-w-2xl">
           Companies that only sell replacement will tell you to replace. Companies
           that only do repair will tell you to repair. We do both, so here&apos;s the
           honest version: figure out which camp you&apos;re in, then go straight to
@@ -53,7 +53,7 @@ export default function RepairOrReplacePage() {
             />
           </div>
           <div className="p-8 sm:p-12">
-            <span className="font-sans text-xs tracking-[0.25em] uppercase text-gold">
+            <span className="font-sans text-[13px] tracking-[0.2em] uppercase text-gold">
               Lean repair if
             </span>
             <h2 className="font-display text-2xl sm:text-3xl font-semibold mt-3">
@@ -61,15 +61,15 @@ export default function RepairOrReplacePage() {
             </h2>
             <ul className="mt-6 space-y-3">
               {repairSigns.map((s) => (
-                <li key={s} className="flex gap-3 text-ink/75 text-sm border-t border-line pt-3">
+                <li key={s} className="flex gap-3 text-body text-base border-t border-line pt-3">
                   <span className="text-gold font-sans" aria-hidden="true">&bull;</span>
                   {s}
                 </li>
               ))}
             </ul>
             <div className="mt-8 flex flex-wrap gap-3">
-              <ButtonLink href="/windows/repair" className="text-xs">Window Repair</ButtonLink>
-              <ButtonLink href="/doors/repair" variant="ghost-dark" className="text-xs">Door Repair</ButtonLink>
+              <ButtonLink href="/windows/repair" variant="ghost-dark">Window Repair</ButtonLink>
+              <ButtonLink href="/doors/repair" variant="ghost-dark">Door Repair</ButtonLink>
             </div>
           </div>
         </div>
@@ -85,7 +85,7 @@ export default function RepairOrReplacePage() {
             />
           </div>
           <div className="p-8 sm:p-12">
-            <span className="font-sans text-xs tracking-[0.25em] uppercase text-gold">
+            <span className="font-sans text-[13px] tracking-[0.2em] uppercase text-gold">
               Lean replace if
             </span>
             <h2 className="font-display text-2xl sm:text-3xl font-semibold mt-3">
@@ -93,15 +93,15 @@ export default function RepairOrReplacePage() {
             </h2>
             <ul className="mt-6 space-y-3">
               {replaceSigns.map((s) => (
-                <li key={s} className="flex gap-3 text-ink/75 text-sm border-t border-line pt-3">
+                <li key={s} className="flex gap-3 text-body text-base border-t border-line pt-3">
                   <span className="text-gold font-sans" aria-hidden="true">&bull;</span>
                   {s}
                 </li>
               ))}
             </ul>
             <div className="mt-8 flex flex-wrap gap-3">
-              <ButtonLink href="/windows/replacement" className="text-xs">Window Replacement</ButtonLink>
-              <ButtonLink href="/doors/replacement" variant="ghost-dark" className="text-xs">Door Replacement</ButtonLink>
+              <ButtonLink href="/windows/replacement" variant="ghost-dark">Window Replacement</ButtonLink>
+              <ButtonLink href="/doors/replacement" variant="ghost-dark">Door Replacement</ButtonLink>
             </div>
           </div>
         </div>
@@ -114,7 +114,7 @@ export default function RepairOrReplacePage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
           That&apos;s normal. Most people can&apos;t tell from the inside.
         </SectionHeading>
-        <p className="mt-5 text-ink/70 max-w-2xl">
+        <p className="mt-5 text-body max-w-2xl">
           Send a couple of photos, or have someone come look. It&apos;s a five-minute
           call for us to make, and it&apos;s free either way, whether that call
           ends in a repair job or a replacement quote.
@@ -122,7 +122,7 @@ export default function RepairOrReplacePage() {
         <ButtonLink href="/contact" className="mt-8">
           Ask Us Directly
         </ButtonLink>
-        <p className="mt-6 text-sm text-ink/50">
+        <p className="mt-6 text-base text-muted">
           Also worth a look:{" "}
           <Link href="/old-homes" className="text-gold underline underline-offset-4">
             windows &amp; doors on older homes

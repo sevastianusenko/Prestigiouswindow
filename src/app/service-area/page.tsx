@@ -20,7 +20,7 @@ export default function ServiceAreaPage() {
         <SectionHeading as="h1" className="text-4xl sm:text-5xl max-w-2xl">
           Based in East Earl. Working six counties around it.
         </SectionHeading>
-        <p className="mt-6 text-lg text-ink/75 max-w-2xl">
+        <p className="mt-6 text-lg text-body max-w-2xl">
           We started with the towns closest to our shop, on purpose. It&apos;s
           easier to show up fast and stand behind the work when we&apos;re not
           driving an hour each way. That&apos;s still true, and it&apos;s still
@@ -45,10 +45,10 @@ export default function ServiceAreaPage() {
               <span className="font-display text-2xl font-semibold group-hover:text-gold transition-colors">
                 {t.name}
               </span>
-              <p className="mt-1 text-xs font-sans uppercase tracking-wide text-ink/50">
+              <p className="mt-1 text-sm font-sans text-muted">
                 {t.county} · {t.minutesFromBase} min
               </p>
-              <p className="mt-3 text-sm text-ink/70">{t.character}</p>
+              <p className="mt-3 text-base text-body">{t.character}</p>
             </Link>
           ))}
         </div>
@@ -61,7 +61,7 @@ export default function ServiceAreaPage() {
         <SectionHeading as="h2" className="text-2xl sm:text-3xl max-w-xl">
           Six counties, {towns.length} towns
         </SectionHeading>
-        <p className="mt-4 text-ink/70 max-w-2xl">
+        <p className="mt-4 text-body max-w-2xl">
           Every county below has its own page with real drive times and what
           actually makes it different to work in. Every town listed under it
           does too.
@@ -82,12 +82,12 @@ export default function ServiceAreaPage() {
                   >
                     {county.name}
                   </Link>
-                  <span className="font-sans text-xs uppercase tracking-wide text-ink/50">
+                  <span className="font-sans text-sm text-muted">
                     {county.distanceNote}
                   </span>
                 </div>
-                <p className="mt-3 text-sm text-ink/70 max-w-2xl">{county.blurb}</p>
-                <div className="mt-5 flex flex-wrap gap-x-2 gap-y-2 font-sans text-sm">
+                <p className="mt-3 text-base text-body max-w-2xl">{county.blurb}</p>
+                <div className="mt-5 flex flex-wrap gap-x-2 gap-y-2 font-sans text-base">
                   {townsHere.map((t, i) => (
                     <span key={t.slug} className="flex items-center gap-2">
                       <Link
@@ -111,7 +111,7 @@ export default function ServiceAreaPage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-5 sm:px-8 pb-24">
-        <p className="text-sm text-ink/60 max-w-xl">
+        <p className="text-base text-body max-w-xl">
           Don&apos;t see your town on one of these six county lists? Call{" "}
           {site.phoneDisplay} and ask. We take jobs outside this list case by
           case, especially if you&apos;re close to one of the towns above.

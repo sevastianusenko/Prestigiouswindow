@@ -24,7 +24,7 @@ export default function NotFound() {
       <SectionHeading as="h1" className="text-4xl sm:text-5xl">
         That page isn&apos;t here.
       </SectionHeading>
-      <p className="mt-6 text-lg text-ink/75 max-w-xl">
+      <p className="mt-6 text-lg text-body max-w-xl">
         Either the address has a typo in it or we moved something and
         didn&apos;t leave a forwarding note. Both happen. Here is where most
         people are trying to get to.
@@ -40,12 +40,12 @@ export default function NotFound() {
             <span className="font-display text-lg font-bold text-ink group-hover:text-gold transition-colors">
               {r.label}
             </span>
-            <span className="mt-1 block text-sm text-ink/60">{r.note}</span>
+            <span className="mt-1 block text-base text-body">{r.note}</span>
           </Link>
         ))}
       </div>
 
-      <p className="mt-10 text-sm text-ink/70">
+      <p className="mt-10 text-base text-body">
         Still nothing? The <Link href="/sitemap" className="text-gold underline underline-offset-4">full sitemap</Link>{" "}
         lists every page on this site. Or just call{" "}
         <a href={site.phoneHref} className="text-gold underline underline-offset-4">
